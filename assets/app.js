@@ -5,9 +5,9 @@ const PREPRINTS = {
     label: "English",
     file: "downloads/quantum-krump-preprint.pdf",
     filename: "quantum-krump-preprint.pdf",
-    title: "Master Monograph (English · 73 Pages)",
+    title: "Master Monograph (English · 74 Pages)",
     abstract:
-      "Quantum Krump introduces superposition, entanglement, and phase interference through South Central LA Krump street dance, Laban Movement Analysis, DisCoPy Frobenius diagrams (machine-checked across 51/51 zero-sorry theorems in Lean 4.35.0), and the 20-dancer theatrical work 11th Quantum Dimension. Verified across 35 lanes including Quantinuum Helios-1E-lite (99.41% duet fidelity; 0 physical QPU shots), live Moth Quantum Cloud API & Tessa lattice encoding (0 SWAPs, −23.51% fake_fez DRR MAE cut, 89.54% sfwht CX cut vs. 0.051 ms super-pixel floor), exact HiGHS MILP & (w ≥ 66, k_T ≥ 45) classical ceilings, falsifiable Krump SwarmWorld collective evolution (3.64×–3.77× held-out resilience), QK-WM-v2 (88.67% Conformal ACI coverage under 45% mismatch, 3.88 Kraus SLD-QFI; N = 0 human RCT subjects), and standalone KrumpRobot + KrumpFlow-CFM-v2 (−27.1% 1.5s drift, 4/4 generated G1 survival) + Split-Chain CBF-QP (8/8 survival, 4.02 µs) + KR-WM-CEM (19/20 OOD)."
+      "Quantum Krump introduces superposition, entanglement, and phase interference through South Central LA Krump street dance, Laban Movement Analysis, 5-line Benesh Movement Notation (BMN), DisCoPy Frobenius diagrams (machine-checked across 58/58 zero-sorry theorems in Lean 4.35.0), and the 20-dancer theatrical work 11th Quantum Dimension. Verified across 37 lanes including Quantinuum Helios-1E-lite (99.41% duet fidelity; 0 physical QPU shots), sight-readable 5-line Benesh quantum choreology (6/6 Pauli octahedron bijection, 1,296/1,296 two-stave DisCoPy confluence, 140 Bell glyphs/bar at D=20), live Moth Quantum Cloud API & Tessa lattice encoding (0 SWAPs, −23.51% fake_fez DRR MAE cut, 89.54% sfwht CX cut vs. 0.051 ms super-pixel floor), exact HiGHS MILP & (w ≥ 66, k_T ≥ 45) classical ceilings, falsifiable Krump SwarmWorld collective evolution (3.64×–3.77× held-out resilience), QK-WM-v2 (88.67% Conformal ACI coverage, 3.88 Kraus SLD-QFI; N = 0 human RCT subjects), and standalone KrumpRobot + Pose2BMN/BMN2G1 (28.96× compression, 24.22 mm IK, 109.73% BMN×LMA jerk, 6/6 score edits) + KrumpFlow-CFM-v2 + Split-Chain CBF-QP (4.02 µs) + KR-WM-CEM."
   },
   fr: {
     label: "Français",
@@ -15,7 +15,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-fr.pdf",
     title: "Monographie de référence (Français · 53 Pages)",
     abstract:
-      "Quantum Krump enseigne la superposition, l'intrication et l'interférence par le Krump, l'analyse Laban (LMA), les diagrammes de Frobenius DisCoPy (51/51 théorèmes sans sorry dans Lean 4.35.0) et la pièce 11th Quantum Dimension (Dakota Simao). Vérifié sur 35 voies (0 tir QPU physique) : Quantinuum Helios-1E-lite (99,41 %), 9 jobs cloud Moth Quantum API & réseau Tessa (0 SWAP, −23,51 % DRR sur fake_fez, −89,54 % CX sfwht vs plancher CPU 0,051 ms), plafonds HiGHS MILP, Krump SwarmWorld (3,64×–3,77×), QK-WM-v2 (88,67 % ACI) et KrumpRobot + CBF-QP."
+      "Quantum Krump enseigne la superposition, l'intrication et l'interférence par le Krump, l'analyse Laban (LMA), la notation Benesh à 5 lignes (BMN), les diagrammes de Frobenius DisCoPy (58/58 théorèmes sans sorry dans Lean 4.35.0) et la pièce 11th Quantum Dimension (Dakota Simao). Vérifié sur 37 voies (0 tir QPU physique) : Quantinuum Helios-1E-lite (99,41 %), choréologie Benesh (bijection de Pauli 6/6, 1 296/1 296 duos, compression G1 28,96×), 9 jobs cloud Moth Quantum API & réseau Tessa, plafonds HiGHS MILP, Krump SwarmWorld (3,64×–3,77×), QK-WM-v2 (88,67 % ACI) et KrumpRobot + CBF-QP."
   },
   de: {
     label: "Deutsch",
@@ -23,7 +23,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-de.pdf",
     title: "Referenzmonografie (Deutsch · 59 Seiten)",
     abstract:
-      "Quantum Krump vermittelt Superposition, Verschränkung und Phaseninterferenz durch Krump Street Dance, Laban-Bewegungsanalyse (LMA), DisCoPy-Frobenius-Diagramme (51/51 sorry-freie Theoreme in Lean 4.35.0) und das Bühnenwerk 11th Quantum Dimension. Über 35 Benchmark-Lanes verifiziert (0 physische QPU-Shots): Quantinuum Helios-1E-lite (99,41 %), 9 Live-Cloud-Jobs auf der Moth Quantum API & Tessa-Gitterkodierung (0 SWAPs, −23,51 % fake_fez DRR, −89,54 % sfwht CX vs. 0,051 ms Klassikgrenze), HiGHS MILP, Krump SwarmWorld (3,64×–3,77×), QK-WM-v2 (88,67 % ACI) und KrumpRobot + CBF-QP."
+      "Quantum Krump vermittelt Superposition, Verschränkung und Phaseninterferenz durch Krump Street Dance, Laban-Bewegungsanalyse (LMA), 5-Linien-Benesh-Notation (BMN), DisCoPy-Frobenius-Diagramme (58/58 sorry-freie Theoreme in Lean 4.35.0) und das Bühnenwerk 11th Quantum Dimension. Über 37 Benchmark-Lanes verifiziert (0 physische QPU-Shots): Quantinuum Helios-1E-lite (99,41 %), Benesh-Choreologie (6/6 Pauli-Bijektion, 1.296/1.296 Duett-Konfluenz, 28,96× G1-Kompression), 9 Live-Cloud-Jobs auf der Moth Quantum API & Tessa-Gitterkodierung, HiGHS MILP, Krump SwarmWorld (3,64×–3,77×), QK-WM-v2 (88,67 % ACI) und KrumpRobot + CBF-QP."
   },
   nl: {
     label: "Nederlands",
@@ -31,7 +31,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-nl.pdf",
     title: "Referentiemonografie (Nederlands · 56 Pagina's)",
     abstract:
-      "Quantum Krump onderwijst superpositie, verstrengeling en fase-interferentie via Krump, Laban Movement Analysis (LMA), DisCoPy-Frobenius-diagrammen (51/51 sorry-vrije stellingen in Lean 4.35.0) en het theaterwerk 11th Quantum Dimension met Dakota Simao. Gevalideerd over 35 lanes (0 fysieke QPU-shots): Quantinuum Helios-1E-lite (99,41 %), 9 live cloud-jobs op de Moth Quantum API & Tessa-roostercodering (0 SWAPs, −23,51 % fake_fez DRR, −89,54 % sfwht CX vs. 0,051 ms klassieke grens), HiGHS MILP, Krump SwarmWorld (3,64×–3,77×), QK-WM-v2 (88,67 % ACI) en KrumpRobot + CBF-QP."
+      "Quantum Krump onderwijst superpositie, verstrengeling en fase-interferentie via Krump, Laban Movement Analysis (LMA), 5-lijns Benesh-bewegingsnotatie (BMN), DisCoPy-Frobenius-diagrammen (58/58 sorry-vrije stellingen in Lean 4.35.0) en het theaterwerk 11th Quantum Dimension met Dakota Simao. Gevalideerd over 37 lanes (0 fysieke QPU-shots): Quantinuum Helios-1E-lite (99,41 %), Benesh-choreologie (6/6 Pauli-bijectie, 1.296/1.296 duetten, 28,96× G1-compressie), 9 live cloud-jobs op de Moth Quantum API & Tessa-roostercodering, HiGHS MILP, Krump SwarmWorld (3,64×–3,77×), QK-WM-v2 (88,67 % ACI) en KrumpRobot + CBF-QP."
   },
   ja: {
     label: "日本語",
@@ -39,7 +39,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-ja.pdf",
     title: "マスター学術モノグラフ（日本語版・全64頁）",
     abstract:
-      "『Quantum Krump』は、Krumpストリートダンス、ラバン動作解析（LMA）、DisCoPyフロベニウス弦図（Lean 4.35.0にて51/51個のsorryゼロ定理を機械検証）、舞台作品『11th Quantum Dimension』を通じて重ね合わせ・量子もつれ・位相干渉を体現する。全35レーン（実機QPU 0ショット）で検証済み：Quantinuum Helios-1E-lite（忠実度99.41%）、Moth QuantumクラウドAPI上の9件の実行とTessa格子符号化（0 SWAP、fake_fez DRR −23.51%、sfwht CX −89.54% 対 0.051 ms古典下限）、HiGHS MILP、Krump SwarmWorld（3.64×–3.77×）、QK-WM-v2（ACI 88.67%）、およびKrumpRobot + CBF-QP。"
+      "『Quantum Krump』は、Krumpストリートダンス、ラバン動作解析（LMA）、5線ベネシュ舞踊記譜法（BMN）、DisCoPyフロベニウス弦図（Lean 4.35.0にて58/58個のsorryゼロ定理を機械検証）、舞台作品『11th Quantum Dimension』を通じて重ね合わせ・量子もつれ・位相干渉を体現する。全37レーン（実機QPU 0ショット）で検証済み：Quantinuum Helios-1E-lite（忠実度99.41%）、Benesh記譜法（パウリ全単射6/6、1,296/1,296合流性、G1圧縮28.96×）、Moth QuantumクラウドAPI上の9件の実行とTessa格子符号化、HiGHS MILP、Krump SwarmWorld（3.64×–3.77×）、QK-WM-v2（ACI 88.67%）、およびKrumpRobot + CBF-QP。"
   },
   ko: {
     label: "한국어",
@@ -47,7 +47,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-ko.pdf",
     title: "마스터 학술 모노그래프 (한국어판 · 55쪽)",
     abstract:
-      "『Quantum Krump』는 크럼프 스트리트 댄스, 라반 동작 분석(LMA), DisCoPy 프로베니우스 범주론(Lean 4.35.0 51/51개 무-sorry 정리 기계 검증)과 무대 작품 『11th Quantum Dimension』으로 중첩·얽힘·위상 간섭을 교육한다. 총 35개 레인(물리 QPU 0샷) 검증: Quantinuum Helios-1E-lite(99.41%), Moth Quantum 클라우드 API 9건 및 Tessa 격자 인코딩(0 SWAP, fake_fez DRR −23.51%, sfwht CX −89.54% 대 0.051 ms 고전 하한), HiGHS MILP, Krump SwarmWorld(3.64×–3.77×), QK-WM-v2(ACI 88.67%), KrumpRobot + CBF-QP."
+      "『Quantum Krump』는 크럼프 스트리트 댄스, 라반 동작 분석(LMA), 5선 베네시 동작 기보법(BMN), DisCoPy 프로베니우스 범주론(Lean 4.35.0 58/58개 무-sorry 정리 기계 검증)과 무대 작품 『11th Quantum Dimension』으로 중첩·얽힘·위상 간섭을 교육한다. 총 37개 레인(물리 QPU 0샷) 검증: Quantinuum Helios-1E-lite(99.41%), Benesh 기보법(파울리 전단사 6/6, 1,296/1,296 듀엣 합류성, G1 압축 28.96×), Moth Quantum 클라우드 API 9건 및 Tessa 격자 인코딩, HiGHS MILP, Krump SwarmWorld(3.64×–3.77×), QK-WM-v2(ACI 88.67%), KrumpRobot + CBF-QP."
   },
   zh: {
     label: "中文",
@@ -55,7 +55,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-zh.pdf",
     title: "完整学术专著预印本（中文版 · 52 页）",
     abstract:
-      "《量子克朗普》(Quantum Krump) 结合 Krump 街舞、拉班动作分析 (LMA)、DisCoPy 弗罗贝尼乌斯弦图（Lean 4.35.0 完成 51/51 条零 sorry 定理验证）与剧场作品《第 11 量子维度》，具身化讲授叠加、纠缠与干涉。跨越 35 条基准通道（0 次物理 QPU 采样）：Quantinuum Helios-1E-lite（保真度 99.41%）、Moth Quantum 云端 API 9 项作业与 Tessa 棋盘晶格编码（0 SWAP，fake_fez DRR −23.51%，sfwht CX −89.54% 对比 0.051 ms 经典下界）、HiGHS MILP、Krump SwarmWorld（3.64×–3.77×）、QK-WM-v2（ACI 88.67%）及 KrumpRobot + CBF-QP。"
+      "《量子克朗普》(Quantum Krump) 结合 Krump 街舞、拉班动作分析 (LMA)、五线贝内什动作记谱法 (BMN)、DisCoPy 弗罗贝尼乌斯弦图（Lean 4.35.0 完成 58/58 条零 sorry 定理验证）与剧场作品《第 11 量子维度》，具身化讲授叠加、纠缠与干涉。跨越 37 条基准通道（0 次物理 QPU 采样）：Quantinuum Helios-1E-lite（保真度 99.41%）、Benesh 五线舞谱（泡利双射 6/6，1,296/1,296 双人舞合流，G1 压缩 28.96×）、Moth Quantum 云端 API 9 项作业与 Tessa 棋盘晶格编码、HiGHS MILP、Krump SwarmWorld（3.64×–3.77×）、QK-WM-v2（ACI 88.67%）及 KrumpRobot + CBF-QP。"
   },
   fil: {
     label: "Filipino",
@@ -63,23 +63,23 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-fil.pdf",
     title: "Master Preprint Monograph (Filipino · 60 Pahina)",
     abstract:
-      "Itinuturo ng Quantum Krump ang superposition, entanglement, at interference sa pamamagitan ng Krump, Laban Movement Analysis, DisCoPy Frobenius diagrams (51/51 zero-sorry na teorema sa Lean 4.35.0), at 11th Quantum Dimension kasama si Dakota Simao. Napatunayan sa 35 lanes (0 pisikal na QPU shots): Quantinuum Helios-1E-lite (99.41%), 9 live cloud jobs sa Moth Quantum API at Tessa lattice encoding (0 SWAPs, −23.51% fake_fez DRR, −89.54% sfwht CX laban sa 0.051 ms CPU floor), HiGHS MILP, Krump SwarmWorld (3.64×–3.77×), QK-WM-v2 (88.67% ACI), at KrumpRobot + CBF-QP."
+      "Itinuturo ng Quantum Krump ang superposition, entanglement, at interference sa pamamagitan ng Krump, Laban Movement Analysis, 5-line Benesh Movement Notation (BMN), DisCoPy Frobenius diagrams (58/58 zero-sorry na teorema sa Lean 4.35.0), at 11th Quantum Dimension kasama si Dakota Simao. Napatunayan sa 37 lanes (0 pisikal na QPU shots): Quantinuum Helios-1E-lite (99.41%), Benesh choreology (6/6 Pauli bijection, 1,296/1,296 duet confluence, 28.96× G1 compression), 9 live cloud jobs sa Moth Quantum API at Tessa lattice encoding, HiGHS MILP, Krump SwarmWorld (3.64×–3.77×), QK-WM-v2 (88.67% ACI), at KrumpRobot + CBF-QP."
   },
   hi: {
     label: "हिन्दी",
     file: "downloads/quantum-krump-preprint-hi.pdf",
     filename: "quantum-krump-preprint-hi.pdf",
-    title: "मुख्य शोध मोनोग्राफ (हिन्दी संस्करण · 53 पृष्ठ)",
+    title: "मुख्य शोध मोनोग्राफ (हिन्दी संस्करण · 54 पृष्ठ)",
     abstract:
-      "Quantum Krump लॉस एंजेलिस के Krump स्ट्रीट डांस, लाबान मूवमेंट एनालिसिस (LMA), DisCoPy श्रेणी सिद्धांत (Lean 4.35.0 में 51/51 शून्य-sorry प्रमेय) और 11th Quantum Dimension रंगमंच कृति के माध्यम से अध्यारोपण, उलझाव और व्यतिकरण सिखाता है। 35 बेंचमार्क लेनों (0 भौतिक QPU शॉट्स) पर सत्यापित: Quantinuum Helios-1E-lite (99.41%), Moth Quantum क्लाउड API के 9 लाइव जॉब्स व Tessa जालक एनकोडिंग (0 SWAPs, fake_fez DRR −23.51%, sfwht CX −89.54% बनाम 0.051 ms सीपीयू सीमा), HiGHS MILP, Krump SwarmWorld (3.64×–3.77×), QK-WM-v2 (88.67% ACI) तथा KrumpRobot + CBF-QP।"
+      "Quantum Krump लॉस एंजेलिस के Krump स्ट्रीट डांस, लाबान मूवमेंट एनालिसिस (LMA), 5-रेखा बेनेश गति संकेतन (BMN), DisCoPy श्रेणी सिद्धांत (Lean 4.35.0 में 58/58 शून्य-sorry प्रमेय) और 11th Quantum Dimension रंगमंच कृति के माध्यम से अध्यारोपण, उलझाव और व्यतिकरण सिखाता है। 37 बेंचमार्क लेनों (0 भौतिक QPU शॉट्स) पर सत्यापित: Quantinuum Helios-1E-lite (99.41%), Benesh कोरियोलॉजी (6/6 पाउली एकैकी संगति, 1,296/1,296 युगल संगमन, 28.96× G1 संपीड़न), Moth Quantum क्लाउड API के 9 लाइव जॉब्स व Tessa जालक एनकोडिंग, HiGHS MILP, Krump SwarmWorld (3.64×–3.77×), QK-WM-v2 (88.67% ACI) तथा KrumpRobot + CBF-QP।"
   },
   ta: {
     label: "தமிழ்",
     file: "downloads/quantum-krump-preprint-ta.pdf",
     filename: "quantum-krump-preprint-ta.pdf",
-    title: "முதன்மை ஆராய்ச்சி நூல் (தமிழ் பதிப்பு · 64 பக்கங்கள்)",
+    title: "முதன்மை ஆராய்ச்சி நூல் (தமிழ் பதிப்பு · 65 பக்கங்கள்)",
     abstract:
-      "Quantum Krump என்பது Krump நடனம், லாபன் இயக்கப் பகுப்பாய்வு (LMA), DisCoPy வகைமைக் கோட்பாடு (Lean 4.35.0 இல் 51/51 பூஜ்ஜிய-sorry தேற்றங்கள்) மற்றும் 11th Quantum Dimension நாடக ஆக்கத்தின் வழி மேற்பொருந்துதல், பிணைப்பு, குறுக்கீடு ஆகியவற்றைக் கற்பிக்கிறது. 35 தடங்களில் (0 இயற்பியல் QPU ஷாட்கள்) சரிபார்க்கப்பட்டது: Quantinuum Helios-1E-lite (99.41%), நேரடி Moth Quantum கிளவுட் API 9 பணிகள் & Tessa கட்டக் குறியீட்டாக்கம் (0 SWAPs, fake_fez DRR −23.51%, sfwht CX −89.54% எதிர் 0.051 ms CPU வரம்பு), HiGHS MILP, Krump SwarmWorld (3.64×–3.77×), QK-WM-v2 (88.67% ACI) மற்றும் KrumpRobot + CBF-QP."
+      "Quantum Krump என்பது Krump நடனம், லாபன் இயக்கப் பகுப்பாய்வு (LMA), 5-கோடு பெனேஷ் இயக்கக் குறியீட்டியல் (BMN), DisCoPy வகைமைக் கோட்பாடு (Lean 4.35.0 இல் 58/58 பூஜ்ஜிய-sorry தேற்றங்கள்) மற்றும் 11th Quantum Dimension நாடக ஆக்கத்தின் வழி மேற்பொருந்துதல், பிணைப்பு, குறுக்கீடு ஆகியவற்றைக் கற்பிக்கிறது. 37 தடங்களில் (0 இயற்பியல் QPU ஷாட்கள்) சரிபார்க்கப்பட்டது: Quantinuum Helios-1E-lite (99.41%), Benesh குறியீட்டியல் (6/6 பௌலி இருவழி, 1,296/1,296 இரட்டையர் ஒருங்கமைவு, 28.96× G1 சுருக்கம்), நேரடி Moth Quantum கிளவுட் API 9 பணிகள் & Tessa கட்டக் குறியீட்டாக்கம், HiGHS MILP, Krump SwarmWorld (3.64×–3.77×), QK-WM-v2 (88.67% ACI) மற்றும் KrumpRobot + CBF-QP."
   }
 };
 
@@ -201,7 +201,7 @@ const BIBTEX = {
   author  = {Nadarasa, Arun and Simao, Dakota},
   year    = {2026},
   month   = {November},
-  note    = {73-page Master Reference Monograph in 10 languages; Lean 4.35.0 (51/51 zero-sorry), Quantinuum Nexus Helios-1E-lite, Live Moth Quantum API \\& Tessa Lattice Encoding, HiGHS MILP \\& (w, k_T) Classical Ceiling, Krump SwarmWorld, DisCoPy, TypeSafe Jev 1.14, QK-WM-v2 (Conformal ACI \\& CPTP Kraus), AlphaGenome 2, Modal Cloud, and KrumpRobot},
+  note    = {74-page Master Reference Monograph in 10 languages; Lean 4.35.0 (58/58 zero-sorry), 5-Line Benesh Movement Notation (BMN), Quantinuum Nexus Helios-1E-lite, Live Moth Quantum API \\& Tessa Lattice Encoding, HiGHS MILP \\& (w, k_T) Classical Ceiling, Krump SwarmWorld, DisCoPy, TypeSafe Jev 1.14, QK-WM-v2, AlphaGenome 2, Modal Cloud, and KrumpRobot},
   url     = {https://arunnadarasa.github.io/quantumkrump/downloads/quantum-krump-preprint.pdf}
 }`,
   category: `@article{nadarasa2026functorialkrump,
@@ -209,7 +209,7 @@ const BIBTEX = {
   author  = {Nadarasa, Arun and Simao, Dakota},
   year    = {2026},
   month   = {November},
-  note    = {18-page Standalone Applied Category Theory Preprint (Lean 4.35.0 51/51 zero-sorry formal proof, Tessa Lattice Encoding \\& Moth Cloud API, HiGHS MILP D=2..32 \\& 2D (w, k_T) Classical Ceiling)},
+  note    = {20-page Standalone Applied Category Theory Preprint (Lean 4.35.0 58/58 zero-sorry formal proof, 5-Line Benesh Quantum Choreology, Tessa Lattice Encoding \\& Moth Cloud API, HiGHS MILP D=2..32 \\& 2D (w, k_T) Classical Ceiling)},
   url     = {https://arunnadarasa.github.io/quantumkrump/downloads/categorical-krump-choreography-paper.pdf}
 }`,
   swarmworld: `@article{nadarasa2026swarmworld,
@@ -225,7 +225,7 @@ const BIBTEX = {
   author  = {Nadarasa, Arun and Simao, Dakota},
   year    = {2026},
   month   = {November},
-  note    = {16-page Focused Embodied Pedagogy Companion Preprint with QK-WM-v2 Conformal ACI Curriculum POMDP \\& Kraus Open-System Choreography},
+  note    = {17-page Focused Embodied Pedagogy Companion Preprint with 5-Line Benesh Stave Rehearsal Cards, QK-WM-v2 Conformal ACI Curriculum POMDP \\& Kraus Open-System Choreography},
   url     = {https://arunnadarasa.github.io/quantumkrump/downloads/quantum-krump-pedagogy-paper.pdf}
 }`,
   krumprobot: `@article{nadarasa2026krumprobot,
@@ -233,7 +233,7 @@ const BIBTEX = {
   author  = {Nadarasa, Arun},
   year    = {2026},
   month   = {November},
-  note    = {29-page Standalone Physical AI \\& Humanoid Robotics Preprint (KrumpFlow-CFM-v2 SO(3) Consistency Flow Matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM, KR-WM-ResPPO \\& Unitree G1 Nonlinear QDD Actuator Physics)},
+  note    = {31-page Standalone Physical AI \\& Humanoid Robotics Preprint (Pose2BMN/BMN2G1 5-Line Benesh Stave Compiler, KrumpFlow-CFM-v2 SO(3) Consistency Flow Matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM, KR-WM-ResPPO \\& Unitree G1 Nonlinear QDD Actuator Physics)},
   url     = {https://arunnadarasa.github.io/quantumkrump/downloads/krumprobot-physical-ai-paper.pdf}
 }`
 };
@@ -342,9 +342,9 @@ const PAPER_DOCS = {
       { label: "p.3 CatKS & Yoneda", page: 3 },
       { label: "p.5 Delooped C_Krump", page: 5 },
       { label: "p.7 Dual-Channel Theorem", page: 7 },
-      { label: "p.10 Stage & Lean 4 (51/51)", page: 10 },
-      { label: "p.13 Classical Ceiling & Tessa", page: 13 },
-      { label: "p.17 References", page: 17 }
+      { label: "p.10 Stage & Lean 4 (58/58)", page: 10 },
+      { label: "p.14 Tessa & Benesh Stave", page: 14 },
+      { label: "p.18 References", page: 18 }
     ]
   },
   swarmworld: {
@@ -472,7 +472,7 @@ function initPreprintAndModals() {
   let activeDoc = "monograph";
   let zoomFactor = 1.0;
   let currentPdfDoc = null;
-  let currentNumPages = 73;
+  let currentNumPages = 74;
   let currentPage = 1;
   let activeBookmarks = [];
   let pageObserver = null;
@@ -1223,6 +1223,285 @@ function initLkqMapper() {
       effortWrap.appendChild(chip);
     });
   }
+}
+
+// ── 3B. Interactive 5-Line Benesh Movement Notation (BMN) Sight-Reader ──
+const BMN_PRESETS = [
+  {
+    id: "stomp",
+    label: "1. STOMP (BUCK)",
+    level: "BUCK",
+    effort: "Strong · Sudden · Direct (Punch)",
+    discopy: "H (Hadamard Superposition / Collapse)",
+    pauli: "|1⟩ ↔ |+⟩ Kick",
+    thetaDeg: 145,
+    phiDeg: 0,
+    lh: { s: 1.55, u: -0.95, sig: 0 },
+    rh: { s: 1.55, u: 0.95, sig: 0 },
+    lf: { s: 0.0, u: -0.75, sig: 0 },
+    rf: { s: 0.42, u: 0.78, sig: 1 },
+    pelvisS: 1.72,
+    g1Desc: "Grounded wide crouch · Right foot strike (+3.82× BW) · 29.79 mm closed-loop G1 MPJPE"
+  },
+  {
+    id: "jab",
+    label: "2. JAB (Line-4/5)",
+    level: "KRUMP → LIVE",
+    effort: "Strong · Sudden · Direct (Jab)",
+    discopy: "X (Pauli-X Bit Flip)",
+    pauli: "|+⟩ / L5 Overhead Edit",
+    thetaDeg: 38,
+    phiDeg: 0,
+    lh: { s: 2.85, u: -0.62, sig: 0 },
+    rh: { s: 4.15, u: 0.85, sig: 1 },
+    lf: { s: 0.0, u: -0.58, sig: 0 },
+    rf: { s: 0.0, u: 0.62, sig: -1 },
+    pelvisS: 2.02,
+    g1Desc: "Ballistic right-hand anterior punch above L4/L5 (+155.5 mm overhead G1 lift · 27.53 mm MPJPE)"
+  },
+  {
+    id: "chest_pop",
+    label: "3. CHEST POP (LIVE)",
+    level: "LIVE",
+    effort: "Strong · Sudden · Bound (Arrest)",
+    discopy: "Z (Pauli-Z Phase Flip)",
+    pauli: "|0⟩ → −|1⟩ Phase",
+    thetaDeg: 22,
+    phiDeg: 180,
+    lh: { s: 2.95, u: -1.05, sig: -1 },
+    rh: { s: 2.95, u: 1.05, sig: -1 },
+    lf: { s: 0.0, u: -0.52, sig: 0 },
+    rf: { s: 0.0, u: 0.52, sig: 0 },
+    pelvisS: 2.15,
+    g1Desc: "Anterior sternum snap + scapular retraction (`—` behind coronal plane · 109.73% p99 jerk restored)"
+  },
+  {
+    id: "arm_swing",
+    label: "4. ARM SWING (KRUMP)",
+    level: "KRUMP",
+    effort: "Strong · Sustained · Free (Slash)",
+    discopy: "Rx(π/2) Continuous Foil",
+    pauli: "|+i⟩ / |−i⟩ Equator",
+    thetaDeg: 90,
+    phiDeg: 90,
+    lh: { s: 2.35, u: -1.35, sig: 0 },
+    rh: { s: 3.15, u: 1.48, sig: 1 },
+    lf: { s: 0.0, u: -0.68, sig: 0 },
+    rf: { s: 0.0, u: 0.68, sig: 0 },
+    pelvisS: 1.96,
+    g1Desc: "Wide centrifugal whip arc across L3–L4 (24.22 mm BMN-Ext5 IK accuracy in 1.28 ms)"
+  },
+  {
+    id: "buck_hop",
+    label: "5. BUCK HOP (d_H=3)",
+    level: "BUCK",
+    effort: "Strong · Sudden · Rebound",
+    discopy: "S = Rz(π/2) Quarter Phase",
+    pauli: "CatKS Disambiguated (≠ STOMP)",
+    thetaDeg: 132,
+    phiDeg: 90,
+    lh: { s: 2.15, u: -1.18, sig: 1 },
+    rh: { s: 2.15, u: 1.18, sig: -1 },
+    lf: { s: 0.55, u: -0.82, sig: 1 },
+    rf: { s: 0.55, u: 0.82, sig: -1 },
+    pelvisS: 1.68,
+    g1Desc: "Airborne low rebound · Resolves pure-level BUCK ambiguity vs STOMP (Hamming d_H = 3)"
+  },
+  {
+    id: "pauli_octa",
+    label: "6. Pauli |+⟩ / |−⟩ Pair",
+    level: "KRUMP Equator",
+    effort: "Balanced Equatorial Stave",
+    discopy: "(H ⊗ Z·H) Bell Stave Seed",
+    pauli: "|+⟩ (L3 |) & |−⟩ (L3 —)",
+    thetaDeg: 90,
+    phiDeg: 0,
+    lh: { s: 2.0, u: -1.15, sig: 0 },
+    rh: { s: 2.0, u: 1.15, sig: -1 },
+    lf: { s: 0.0, u: -0.5, sig: 0 },
+    rf: { s: 0.0, u: 0.5, sig: 0 },
+    pelvisS: 2.0,
+    g1Desc: "Exact 6/6 Pauli-octahedron stave bijection (diagonal fidelity 1.000000 · Klein V₄ err 4.4×10⁻¹⁶)"
+  }
+];
+
+function initBeneshSightReader() {
+  const pillsEl = document.getElementById("bmn-preset-pills");
+  const svgEl = document.getElementById("bmn-stave-svg");
+  const qkBox = document.getElementById("bmn-quantum-readout");
+  const rbBox = document.getElementById("bmn-robotics-readout");
+  const mirrorBtn = document.getElementById("bmn-mirror-btn");
+  const daggerBtn = document.getElementById("bmn-dagger-btn");
+  if (!pillsEl || !svgEl || !qkBox || !rbBox) return;
+
+  const G1_LINES = [
+    { idx: 1, s: 0, name: "L1 Floor", z: -0.0019 },
+    { idx: 2, s: 1, name: "L2 Knee", z: 0.3407 },
+    { idx: 3, s: 2, name: "L3 Waist", z: 0.8240 },
+    { idx: 4, s: 3, name: "L4 Shoulder", z: 1.0718 },
+    { idx: 5, s: 4, name: "L5 Headtop", z: 1.3068 }
+  ];
+
+  let activeIdx = 1; // Default to JAB so L5 overhead + anterior dot pop visually
+  let mirrored = false;
+  let daggered = false;
+
+  function staveZ(sVal) {
+    const clamped = Math.max(0, Math.min(4.4, sVal));
+    const lo = Math.min(3, Math.floor(clamped));
+    const frac = clamped - lo;
+    return G1_LINES[lo].z + frac * (G1_LINES[lo + 1].z - G1_LINES[lo].z);
+  }
+
+  function transformLimb(limb) {
+    return {
+      s: limb.s,
+      u: mirrored ? -limb.u : limb.u,
+      sig: daggered ? -limb.sig : limb.sig
+    };
+  }
+
+  function glyphSvg(cx, cy, sig, color, label) {
+    let shape = "";
+    if (sig === 1) {
+      // • In front of coronal plane
+      shape = `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="5.6" fill="${color}" stroke="#091214" stroke-width="1.5" />`;
+    } else if (sig === -1) {
+      // — Behind coronal plane
+      shape = `<line x1="${(cx - 8).toFixed(1)}" y1="${cy.toFixed(1)}" x2="${(cx + 8).toFixed(1)}" y2="${cy.toFixed(1)}" stroke="${color}" stroke-width="3.6" stroke-linecap="round" />`;
+    } else {
+      // | Level with coronal plane
+      shape = `<line x1="${cx.toFixed(1)}" y1="${(cy - 8).toFixed(1)}" x2="${cx.toFixed(1)}" y2="${(cy + 8).toFixed(1)}" stroke="${color}" stroke-width="3.4" stroke-linecap="round" />`;
+    }
+    const symTxt = sig === 1 ? "• front" : sig === -1 ? "— behind" : "| level";
+    return `${shape}<text x="${cx.toFixed(1)}" y="${(cy - 12).toFixed(1)}" fill="${color}" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" text-anchor="middle">${label} (${symTxt})</text>`;
+  }
+
+  function render() {
+    const base = BMN_PRESETS[activeIdx] || BMN_PRESETS[0];
+    pillsEl.querySelectorAll(".lang-btn").forEach((b, i) => b.classList.toggle("active", i === activeIdx));
+    mirrorBtn?.classList.toggle("btn-primary", mirrored);
+    daggerBtn?.classList.toggle("btn-amber", daggered);
+
+    // Mirror swaps anatomical L<->R and negates u; dagger flips sagittal front<->back
+    const rawLH = mirrored ? base.rh : base.lh;
+    const rawRH = mirrored ? base.lh : base.rh;
+    const rawLF = mirrored ? base.rf : base.lf;
+    const rawRF = mirrored ? base.lf : base.rf;
+    const lh = transformLimb(rawLH);
+    const rh = transformLimb(rawRH);
+    const lf = transformLimb(rawLF);
+    const rf = transformLimb(rawRF);
+
+    const yOfS = (s) => 172 - s * 32; // L1=172, L5=44
+    const centerX = 395;
+    const xOfU = (u) => centerX + u * 68;
+
+    let parts = [];
+    // Ledger Effort header
+    parts.push(
+      `<text x="148" y="20" fill="#38d6c4" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">5-LINE BENESH STAVE (DORSAL VIEW · LEFT = LEFT, RIGHT = RIGHT)</text>`
+    );
+    parts.push(
+      `<text x="742" y="20" fill="#f4ae42" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="end">LMA Ledger: ${base.effort}</text>`
+    );
+
+    // Draw 5 stave lines
+    G1_LINES.forEach((ln) => {
+      const y = yOfS(ln.s);
+      parts.push(
+        `<line x1="145" y1="${y}" x2="742" y2="${y}" stroke="rgba(216,235,232,0.34)" stroke-width="1.35" />` +
+          `<text x="136" y="${y + 3.5}" fill="#9eb7b4" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="end">${ln.name} (${ln.z.toFixed(2)}m)</text>`
+      );
+    });
+
+    // Barlines & dorsal spine centerline
+    parts.push(`<line x1="145" y1="44" x2="145" y2="172" stroke="#eef7f5" stroke-width="2.2" />`);
+    parts.push(`<line x1="742" y1="44" x2="742" y2="172" stroke="#eef7f5" stroke-width="2.2" />`);
+    parts.push(`<line x1="736" y1="44" x2="736" y2="172" stroke="rgba(238,247,245,0.55)" stroke-width="1.1" />`);
+    parts.push(
+      `<line x1="${centerX}" y1="36" x2="${centerX}" y2="180" stroke="rgba(56,214,196,0.25)" stroke-width="1.2" stroke-dasharray="4 4" />`
+    );
+
+    // Subtle dorsal torso reference silhouette between pelvis and shoulder
+    const yPelvis = yOfS(base.pelvisS);
+    const yShoulder = yOfS(3.0);
+    parts.push(`<circle cx="${centerX}" cy="${yOfS(3.65)}" r="9" fill="none" stroke="rgba(158,183,180,0.28)" stroke-width="1.5" />`);
+    parts.push(`<line x1="${centerX}" y1="${yShoulder}" x2="${centerX}" y2="${yPelvis}" stroke="rgba(158,183,180,0.28)" stroke-width="2" />`);
+    parts.push(
+      `<path d="M ${centerX - 18} ${yShoulder} Q ${(xOfU(lh.u) + centerX) * 0.5} ${(yShoulder + yOfS(lh.s)) * 0.5} ${xOfU(lh.u)} ${yOfS(lh.s)}" fill="none" stroke="rgba(56,214,196,0.35)" stroke-width="1.8" />`
+    );
+    parts.push(
+      `<path d="M ${centerX + 18} ${yShoulder} Q ${(xOfU(rh.u) + centerX) * 0.5} ${(yShoulder + yOfS(rh.s)) * 0.5} ${xOfU(rh.u)} ${yOfS(rh.s)}" fill="none" stroke="rgba(244,174,66,0.35)" stroke-width="1.8" />`
+    );
+
+    // Limb glyphs
+    parts.push(glyphSvg(xOfU(lh.u), yOfS(lh.s), lh.sig, "#38d6c4", "LH"));
+    parts.push(glyphSvg(xOfU(rh.u), yOfS(rh.s), rh.sig, "#f4ae42", "RH"));
+    parts.push(glyphSvg(xOfU(lf.u), yOfS(lf.s), lf.sig, "#a78bfa", "LF"));
+    parts.push(glyphSvg(xOfU(rf.u), yOfS(rf.s), rf.sig, "#ff9a76", "RF"));
+
+    // Symmetry badge on stave
+    const symMode =
+      mirrored && daggered
+        ? "Klein V₄: ★ ∘ † Applied"
+        : mirrored
+          ? "Coronal Mirror ★ (u ↦ −u)"
+          : daggered
+            ? "Sagittal Flip † (• ↔ —)"
+            : "Canonical Stave Frame";
+    parts.push(
+      `<rect x="556" y="179" width="180" height="20" rx="4" fill="rgba(20,37,41,0.92)" stroke="rgba(56,214,196,0.35)" />` +
+        `<text x="646" y="192.5" fill="#d8ebe8" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle">${symMode}</text>`
+    );
+
+    svgEl.innerHTML = parts.join("");
+
+    // Compute Quantum & Robotics readouts
+    const effPhi = ((mirrored ? 360 - base.phiDeg : base.phiDeg) + (daggered ? 180 : 0)) % 360;
+    const thRad = (base.thetaDeg * Math.PI) / 180;
+    const c0 = Math.cos(thRad / 2).toFixed(3);
+    const s1 = Math.sin(thRad / 2).toFixed(3);
+
+    const rhX = (rh.sig * 0.22).toFixed(2);
+    const rhY = (-rh.u * 0.12).toFixed(2);
+    const rhZ = staveZ(rh.s).toFixed(3);
+
+    qkBox.innerHTML =
+      `<span style="color:var(--signal);font-weight:700">Lane K327 · Quantum Choreology (C_BMN×LMA → FHilb)</span>\n` +
+      `Bloch State : |ψ⟩ = ${c0}|0⟩ + e^(i·${effPhi}°)·${s1}|1⟩  (θ=${base.thetaDeg}°, φ=${effPhi}°)\n` +
+      `Operator    : ${base.discopy}  ·  ${base.pauli}\n` +
+      `Guarantees  : 58/58 Lean 4 theorems · 1,296/1,296 duet confluence · 0 physical QPU shots`;
+
+    rbBox.innerHTML =
+      `<span style="color:var(--amber);font-weight:700">Lane K326 · Pure-Robotics Unitree G1 (BMN2G1 + CBF-QP)</span>\n` +
+      `RH 3D Target: (x_sag = ${rhX} m, y_cor = ${rhY} m, z_stave = ${rhZ} m) · Level ${base.level}\n` +
+      `Kinematics  : ${base.g1Desc}\n` +
+      `Compression : 28.96× full-track · 24.22 mm BMN-Ext5 IK (1.28 ms) · 6/6 score edits PASS`;
+  }
+
+  BMN_PRESETS.forEach((p, idx) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "lang-btn";
+    btn.textContent = p.label;
+    btn.addEventListener("click", () => {
+      activeIdx = idx;
+      render();
+    });
+    pillsEl.appendChild(btn);
+  });
+
+  mirrorBtn?.addEventListener("click", () => {
+    mirrored = !mirrored;
+    render();
+  });
+  daggerBtn?.addEventListener("click", () => {
+    daggered = !daggered;
+    render();
+  });
+
+  render();
 }
 
 // ── 4. DisCoPy String-Diagram Stepper (With Direct Layer Pills + Auto-Play) ──
@@ -2301,10 +2580,10 @@ function initKnowledgeGraph() {
       b.classList.toggle("active", b.dataset.kgDomain === "all");
     });
     selectNode(
-      nodeById.has("node_krumprobot_cbf_closedloop_cfm")
-        ? "node_krumprobot_cbf_closedloop_cfm"
-        : nodeById.has("node_krumpflow_actuator")
-          ? "node_krumpflow_actuator"
+      nodeById.has("node_benesh_quantum_choreology")
+        ? "node_benesh_quantum_choreology"
+        : nodeById.has("node_krumprobot_cbf_closedloop_cfm")
+          ? "node_krumprobot_cbf_closedloop_cfm"
           : "node_krwm_mpc",
       false
     );
@@ -3429,6 +3708,121 @@ function initWorldModelCharts() {
     instances.push(ch);
   }
 
+  // 12. Lane K326: Pose2BMN / BMN2G1 Stave Compression, MPJPE & Mirzabekiantz Jerk Ablation
+  const elBmnG1 = document.getElementById("echart-wm-bmn-g1");
+  if (elBmnG1) {
+    const ch = window.echarts.init(elBmnG1, null, { renderer: "canvas" });
+    ch.setOption({
+      backgroundColor: "transparent",
+      textStyle: baseTextStyle,
+      tooltip: { ...baseTooltip, axisPointer: { type: "shadow" } },
+      legend: { top: 4, textStyle: { color: "#d8ebe8", fontSize: 9.4 }, itemWidth: 11, itemHeight: 8 },
+      grid: { top: 44, right: 48, bottom: 44, left: 48 },
+      xAxis: {
+        type: "category",
+        axisLabel: { color: "#d8ebe8", fontSize: 9.0, interval: 0 },
+        axisLine: { lineStyle: { color: "rgba(158,183,180,0.28)" } },
+        data: ["BMN-Static\nMin-Jerk", "BMN-Tern.\nQuarter", "BMN-Tern.\n16th×LMA", "BMN-Ext5\n16th×LMA", "Closed-Loop\nG1+CBF"]
+      },
+      yAxis: [
+        {
+          type: "value",
+          name: "MPJPE (mm)",
+          min: 0,
+          max: 68,
+          nameTextStyle: { color: "#9eb7b4", fontSize: 10 },
+          splitLine: { lineStyle: { color: "rgba(158,183,180,0.1)", type: "dashed" } }
+        },
+        {
+          type: "value",
+          name: "p99 Jerk (%)",
+          min: 0,
+          max: 125,
+          nameTextStyle: { color: "#9eb7b4", fontSize: 10 },
+          splitLine: { show: false }
+        }
+      ],
+      series: [
+        {
+          name: "Held-Out / G1 MPJPE (mm)",
+          type: "bar",
+          barWidth: "32%",
+          data: [
+            { value: 44.42, itemStyle: { color: "rgba(240,106,59,0.78)", borderRadius: [3, 3, 0, 0] } },
+            { value: 58.89, itemStyle: { color: "#4e79a7", borderRadius: [3, 3, 0, 0] } },
+            { value: 40.23, itemStyle: { color: "#38d6c4", borderRadius: [3, 3, 0, 0] } },
+            { value: 24.22, itemStyle: { color: "#2dd4bf", borderRadius: [3, 3, 0, 0] }, label: { show: true, position: "top", color: "#2dd4bf", fontSize: 9.5, formatter: "24.2 mm" } },
+            { value: 29.79, itemStyle: { color: "#f4ae42", borderRadius: [3, 3, 0, 0] } }
+          ]
+        },
+        {
+          name: "p99 Ballistic Jerk Retention (%)",
+          type: "line",
+          yAxisIndex: 1,
+          symbol: "circle",
+          symbolSize: 8,
+          lineStyle: { width: 2.5, color: "#f4ae42" },
+          itemStyle: { color: "#f4ae42" },
+          data: [15.23, 31.40, 109.73, 97.04, 100.0]
+        }
+      ]
+    });
+    instances.push(ch);
+  }
+
+  // 13. Lane K327: 5-Line Benesh Quantum Choreology Ensemble Sight-Readability vs 2^D-1 Ceiling
+  const elBmnQk = document.getElementById("echart-wm-bmn-qk");
+  if (elBmnQk) {
+    const ch = window.echarts.init(elBmnQk, null, { renderer: "canvas" });
+    ch.setOption({
+      backgroundColor: "transparent",
+      textStyle: baseTextStyle,
+      tooltip: { ...baseTooltip, axisPointer: { type: "shadow" } },
+      legend: { top: 4, textStyle: { color: "#d8ebe8", fontSize: 9.3 }, itemWidth: 11, itemHeight: 8 },
+      grid: { top: 44, right: 20, bottom: 42, left: 56 },
+      xAxis: {
+        type: "category",
+        axisLabel: { color: "#d8ebe8", fontSize: 9.2, interval: 0 },
+        axisLine: { lineStyle: { color: "rgba(158,183,180,0.28)" } },
+        data: ["D = 2\n(1 Duet)", "D = 4\n(2 Duets)", "D = 8\n(4 Duets)", "D = 12\n(6 Duets)", "D = 16\n(8 Duets)", "D = 20\n(Full Cast)"]
+      },
+      yAxis: {
+        type: "log",
+        name: "Glyphs / Bar (log)",
+        min: 10,
+        max: 2000000,
+        nameTextStyle: { color: "#9eb7b4", fontSize: 10 },
+        splitLine: { lineStyle: { color: "rgba(158,183,180,0.1)", type: "dashed" } }
+      },
+      series: [
+        {
+          name: "Pairwise Bell Duet Stave (Ours)",
+          type: "bar",
+          barWidth: "28%",
+          itemStyle: { color: "#38d6c4", borderRadius: [3, 3, 0, 0] },
+          data: [14, 28, 56, 84, 112, 140]
+        },
+        {
+          name: "Unentangled Solo Staves (6D)",
+          type: "bar",
+          barWidth: "28%",
+          itemStyle: { color: "#4e79a7", borderRadius: [3, 3, 0, 0] },
+          data: [12, 24, 48, 72, 96, 120]
+        },
+        {
+          name: "Generic Entangled Ceiling (2^D − 1)",
+          type: "line",
+          symbol: "diamond",
+          symbolSize: 8,
+          lineStyle: { width: 2.5, type: "dashed", color: "#f06a3b" },
+          itemStyle: { color: "#f06a3b" },
+          data: [3, 15, 255, 4095, 65535, 1048575]
+        }
+      ]
+    });
+    instances.push(ch);
+  }
+
   if (window.ResizeObserver && instances.length) {
     const ro = new ResizeObserver(() => instances.forEach((ch) => ch.resize()));
     ro.observe(grid);
@@ -3440,6 +3834,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initPreprintAndModals();
   initBlochSphere();
   initLkqMapper();
+  initBeneshSightReader();
   initDiscopyStepper();
   initKrumpRobotTimeline();
   initWorldModels();

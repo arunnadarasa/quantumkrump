@@ -1,0 +1,203 @@
+{
+  "lane_id": "K327",
+  "benchmark": "Benesh Movement Notation (BMN) Quantum-Categorical Stave Calculus, DisCoPy Duet Compiler & 11th Quantum Dimension Rehearsal Score",
+  "audit_gate": "G_Benesh_Quantum_Choreology",
+  "status": "VERIFIED (PASS)",
+  "timestamp_utc": "2026-11-28T09:43:00Z",
+  "physical_qpu_shots_claimed": 0,
+  "human_rct_subjects_claimed": 0,
+  "part_a_pauli_octahedron_and_catks": {
+    "glyph_records": [
+      {
+        "glyph_id": "Line5_Headtop_Dot",
+        "pauli_state": "|0> (LIVE +Z)",
+        "stave_coords": {
+          "s_line": 4.0,
+          "u_coronal": 0.0,
+          "sigma_sagittal": 0.0
+        },
+        "target_fidelity": 1.0
+      },
+      {
+        "glyph_id": "Line1_Floor_Dot",
+        "pauli_state": "|1> (BUCK -Z)",
+        "stave_coords": {
+          "s_line": 0.0,
+          "u_coronal": 0.0,
+          "sigma_sagittal": 0.0
+        },
+        "target_fidelity": 1.0
+      },
+      {
+        "glyph_id": "Line3_Waist_InFront",
+        "pauli_state": "|+> (Front `|` +X)",
+        "stave_coords": {
+          "s_line": 2.0,
+          "u_coronal": 0.0,
+          "sigma_sagittal": 1.0
+        },
+        "target_fidelity": 1.0
+      },
+      {
+        "glyph_id": "Line3_Waist_Behind",
+        "pauli_state": "|-> (Behind `\u2014` -X)",
+        "stave_coords": {
+          "s_line": 2.0,
+          "u_coronal": 0.0,
+          "sigma_sagittal": -1.0
+        },
+        "target_fidelity": 1.0
+      },
+      {
+        "glyph_id": "Line3_Waist_LeftDot",
+        "pauli_state": "|+i> (Left `\u2022` +Y)",
+        "stave_coords": {
+          "s_line": 2.0,
+          "u_coronal": -1.0,
+          "sigma_sagittal": 0.0
+        },
+        "target_fidelity": 1.0
+      },
+      {
+        "glyph_id": "Line3_Waist_RightDot",
+        "pauli_state": "|-i> (Right `\u2022` -Y)",
+        "stave_coords": {
+          "s_line": 2.0,
+          "u_coronal": 1.0,
+          "sigma_sagittal": 0.0
+        },
+        "target_fidelity": 1.0
+      }
+    ],
+    "fidelity_matrix": [
+      [
+        1.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.5,
+        1.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.5,
+        0.0,
+        1.0,
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        1.0
+      ]
+    ],
+    "diag_min_fidelity": 0.9999999999999998,
+    "max_klein_group_action_error": 4.440892098500626e-16,
+    "catks_min_pairwise_stave_glyph_distance": 3
+  },
+  "part_b_discopy_two_stave_compiler": {
+    "interchange_2bar_duets_tested": 1296,
+    "interchange_2bar_duets_confluent": 1296,
+    "effort_grid_points": 625,
+    "min_pre_climax_concurrence": 1.0,
+    "max_stabilizer_magic_bits": 0.826285,
+    "theoretical_magic_ceiling_bits": 0.830075,
+    "max_born_demux_probability_error": 5.551115123125783e-16,
+    "median_cpu_compile_and_eval_ms": 6.773
+  },
+  "part_c_11th_dimension_and_scaling_ceiling": {
+    "score_artifact": "results/benesh_11th_dimension_rehearsal_score.json",
+    "acts_count": 4,
+    "scaling_rows": [
+      {
+        "dancers_D": 1,
+        "product_stave_glyphs_per_bar": 6,
+        "pairwise_bell_duet_glyphs_per_bar": 6,
+        "generic_entangled_hyperbrackets_required": 1,
+        "sight_readable_realtime": true
+      },
+      {
+        "dancers_D": 2,
+        "product_stave_glyphs_per_bar": 12,
+        "pairwise_bell_duet_glyphs_per_bar": 14,
+        "generic_entangled_hyperbrackets_required": 3,
+        "sight_readable_realtime": true
+      },
+      {
+        "dancers_D": 4,
+        "product_stave_glyphs_per_bar": 24,
+        "pairwise_bell_duet_glyphs_per_bar": 28,
+        "generic_entangled_hyperbrackets_required": 15,
+        "sight_readable_realtime": true
+      },
+      {
+        "dancers_D": 8,
+        "product_stave_glyphs_per_bar": 48,
+        "pairwise_bell_duet_glyphs_per_bar": 56,
+        "generic_entangled_hyperbrackets_required": 255,
+        "sight_readable_realtime": true
+      },
+      {
+        "dancers_D": 12,
+        "product_stave_glyphs_per_bar": 72,
+        "pairwise_bell_duet_glyphs_per_bar": 84,
+        "generic_entangled_hyperbrackets_required": 4095,
+        "sight_readable_realtime": true
+      },
+      {
+        "dancers_D": 16,
+        "product_stave_glyphs_per_bar": 96,
+        "pairwise_bell_duet_glyphs_per_bar": 112,
+        "generic_entangled_hyperbrackets_required": 65535,
+        "sight_readable_realtime": true
+      },
+      {
+        "dancers_D": 20,
+        "product_stave_glyphs_per_bar": 120,
+        "pairwise_bell_duet_glyphs_per_bar": 140,
+        "generic_entangled_hyperbrackets_required": 1048575,
+        "sight_readable_realtime": true
+      }
+    ]
+  },
+  "verification_checks": {
+    "pauli_octahedron_6of6_unit_fidelity": true,
+    "klein_four_group_action_exact": true,
+    "catks_stave_frames_strictly_separated": true,
+    "discopy_1296_two_stave_interchange_confluent": true,
+    "duet_born_demux_exact_to_1e14": true,
+    "duet_unit_concurrence_across_625_scores": true,
+    "rehearsal_4act_score_exported": true,
+    "zero_physical_qpu_shots_claimed": true
+  },
+  "wall_clock_s": 6.75,
+  "sha256": "00d8a8a64603eaab9497227c137294b72e674cb9a88e4e527e8c46984ff7857e"
+}

@@ -1,0 +1,128 @@
+{
+  "production": "11th Quantum Dimension (Co-Created with Dakota Simao)",
+  "tempo_bpm": 140,
+  "meter": "4/4",
+  "stave_convention": "5-Line Horizontal Benesh Stave Viewed from Behind Performer",
+  "acts": [
+    {
+      "act": "Act I — Classical Binary Corridor (|0> vs |1>)",
+      "cast_size": 20,
+      "bars": [
+        {
+          "beat": 1,
+          "glyph": "Line 5 `•` (LIVE Upright)",
+          "effort": "Bound / Direct",
+          "state": "|0>"
+        },
+        {
+          "beat": 2,
+          "glyph": "Line 1 `•` (BUCK Floor)",
+          "effort": "Strong / Sudden STOMP",
+          "state": "|1>"
+        },
+        {
+          "beat": 3,
+          "glyph": "Line 5 `•` (LIVE Upright)",
+          "effort": "Bound / Direct",
+          "state": "|0>"
+        },
+        {
+          "beat": 4,
+          "glyph": "Line 1 `•` (BUCK Floor)",
+          "effort": "Strong / Sudden STOMP",
+          "state": "|1>"
+        }
+      ]
+    },
+    {
+      "act": "Act II — Superposed Inner Fracture ((|0> + e^{i phi}|1>)/sqrt(2))",
+      "cast_size": 3,
+      "bars": [
+        {
+          "beat": 1,
+          "glyph": "Line 1 `|` STOMP Launch",
+          "effort": "Strong / Sudden (H)",
+          "state": "|+>"
+        },
+        {
+          "beat": 2,
+          "glyph": "Line 3 `•L` Coronal Arc",
+          "effort": "Free / Sustained (S)",
+          "state": "|+i>"
+        },
+        {
+          "beat": 3,
+          "glyph": "Line 4 `—` Posterior Pull",
+          "effort": "Bound / Sudden (Z)",
+          "state": "|->"
+        },
+        {
+          "beat": 4,
+          "glyph": "Line 3->4 Movement Line",
+          "effort": "Indirect / Free (Rx)",
+          "state": "Superposed"
+        }
+      ]
+    },
+    {
+      "act": "Act III — Split-Stage Bell Entanglement (10 Paired Duet Staves)",
+      "cast_size": 20,
+      "bars": [
+        {
+          "beat": 1,
+          "glyph": "⟦ Two-Stave Grasp Bracket η_D ⟧",
+          "effort": "Shared Breath",
+          "state": "|Phi+>"
+        },
+        {
+          "beat": 2,
+          "glyph": "Stave A: L4 `|` ⊗ Stave B: L4 `|`",
+          "effort": "CHEST POP ⊗ JAB",
+          "state": "|Psi->"
+        },
+        {
+          "beat": 3,
+          "glyph": "Below-L1 Stage Crossover σ_{D,D}",
+          "effort": "Sustained Glide",
+          "state": "-|Psi->"
+        },
+        {
+          "beat": 4,
+          "glyph": "Stave A: L5 Arc ⊗ Stave B: L2 Hop",
+          "effort": "Dual Effort (θ, φ)",
+          "state": "|Psi(θ,φ)>"
+        }
+      ]
+    },
+    {
+      "act": "Act IV — Destructive Interference & Collective Liberation (Δφ = π)",
+      "cast_size": 20,
+      "bars": [
+        {
+          "beat": 1,
+          "glyph": "Inner Ring L3 `|` vs Outer Ring L3 `—`",
+          "effort": "Anti-Phase Strike",
+          "state": "Δφ = π Cancel"
+        },
+        {
+          "beat": 2,
+          "glyph": "All 20 Staves Converge L3 `•`",
+          "effort": "Sustained Release",
+          "state": "Interference Null"
+        },
+        {
+          "beat": 3,
+          "glyph": "All 20 Staves Ascend L5 `•`",
+          "effort": "Light / Free Rise",
+          "state": "|0>^{\\otimes 20}"
+        },
+        {
+          "beat": 4,
+          "glyph": "⟦ Ensemble Unison Crown Hold ⟧",
+          "effort": "Grounded Resonance",
+          "state": "Resolved"
+        }
+      ]
+    }
+  ]
+}
