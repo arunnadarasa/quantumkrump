@@ -342,6 +342,13 @@ const PAPER_DOCS = {
       { label: "Refs & End", page: -1 }
     ]
   },
+  advantage_exec: {
+    file: "downloads/dance-quantum-advantage-executive-summary.pdf",
+    filename: "dance-quantum-advantage-executive-summary.pdf",
+    bookmarks: [
+      { label: "p.1 Non-Technical Executive Brief", page: 1 }
+    ]
+  },
   advantage: {
     file: "downloads/dance-quantum-advantage-paper.pdf",
     filename: "dance-quantum-advantage-paper.pdf",
