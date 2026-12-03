@@ -346,14 +346,14 @@ const PAPER_DOCS = {
     file: "downloads/dance-quantum-advantage-executive-summary.pdf",
     filename: "dance-quantum-advantage-executive-summary.pdf",
     bookmarks: [
-      { label: "p.1 Non-Technical Executive Brief (EN)", page: 1 }
+      { label: "p.1 Dance Quantum Advantage — Exec Brief (EN)", page: 1 }
     ]
   },
   advantage_exec_fr: {
     file: "downloads/dance-quantum-advantage-executive-summary-fr.pdf",
     filename: "dance-quantum-advantage-executive-summary-fr.pdf",
     bookmarks: [
-      { label: "p.1 Résumé Exécutif Non Technique (FR)", page: 1 }
+      { label: "p.1 Dance Quantum Advantage — Résumé Exécutif (FR)", page: 1 }
     ]
   },
   advantage: {
