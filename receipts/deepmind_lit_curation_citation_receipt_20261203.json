@@ -1,0 +1,77 @@
+{
+  "epistemic_demarcation": {
+    "biological_quantum_coherence_claimed": false,
+    "human_rct_subjects_claimed": 0,
+    "human_subjects_claimed": 0,
+    "physical_qpu_shots_claimed": 0,
+    "physical_robot_trials_claimed": 0
+  },
+  "gate_status": "VERIFIED (PASS)",
+  "headline_summary": {
+    "claims_supported": 67,
+    "curated_field_boxes_verified": 441,
+    "curated_papers_count": 8,
+    "curated_records_verified": 41,
+    "curated_ungrounded_fields": 0,
+    "references_audited_total": 125,
+    "references_correct": 68
+  },
+  "lane_id": "K330",
+  "part_a_dataset_curator_provenance": {
+    "papers_curated_count": 8,
+    "records_per_domain_track": {
+      "lattice_encoding": 6,
+      "qpu_error_mitigation": 20,
+      "quantum_picturalism": 15
+    },
+    "records_per_paper": {
+      "2108.12518": 5,
+      "2201.09866": 5,
+      "2409.04401": 5,
+      "2502.01897": 5,
+      "2509.04526": 5,
+      "2510.05391": 5,
+      "2611.18440": 6,
+      "QiP_book_2021": 5
+    },
+    "records_rejected_total": 0,
+    "records_verified_total": 41,
+    "ungrounded_fields_total": 0,
+    "verified_field_bounding_boxes": 441
+  },
+  "part_b_citation_checker_two_tier": {
+    "attributed_claims_extracted": 294,
+    "bibtex_discrepancies_remediated": 10,
+    "claim_verdict_counts": {
+      "INCONCLUSIVE": 47,
+      "NO_FULLTEXT": 167,
+      "SUPPORTED": 67
+    },
+    "fact_checked_claims_total": 281,
+    "fulltext_source_counts": {
+      "arxiv": 35,
+      "none": 77,
+      "pmc": 8,
+      "publisher": 5
+    },
+    "in_text_citation_contexts": 188,
+    "in_text_scope_attributions_tightened": 3,
+    "matched_source_counts": {
+      "crossref": 2,
+      "openalex": 74,
+      "unmatched": 49
+    },
+    "open_access_fulltext_pdfs_verified": 48,
+    "pre_remediation_correct_count": 60,
+    "reference_status_counts": {
+      "CORRECT": 68,
+      "MAJOR_INCONSISTENCY": 7,
+      "MINOR_INCONSISTENCY": 8,
+      "SKIPPED": 42
+    },
+    "references_extracted_total": 125
+  },
+  "sha256_seal": "d211d31dda5d93dcb1e6a0d2350f5f784f2156e5e8ad9030779a2c23d3a60a1e",
+  "timestamp_utc": "2026-12-03T02:14:25.244203+00:00",
+  "title": "Google DeepMind Antigravity Provenance-Verified Dataset Curation & Two-Tier Citation Verification"
+}

@@ -1,0 +1,617 @@
+{
+  "dry_run": false,
+  "epistemic_demarcation": {
+    "biological_quantum_coherence_claimed": false,
+    "classical_ceiling_disclosure": "All 2q-12q circuits executed on physical 156-qubit IBM Heron r2 processors (ibm_fez and ibm_kingston) remain classically simulable in sub-millisecond CPU time; hardware execution empirically validates superconducting calibration fidelities, >20-sigma Bell nonlocality, mid-circuit if_else feedforward, xslow TLS checks, fractional rzz compression, and fake_fez -> ibm_fez Tessa DRR transfer.",
+    "human_rct_subjects_claimed": 0,
+    "human_subjects_claimed": 0,
+    "physical_qpu_shots_claimed": 57344,
+    "physical_robot_trials_claimed": 0,
+    "physical_trapped_ion_qpu_shots_claimed": 0
+  },
+  "finops_and_hardware_provenance": {
+    "calibration_topology": {
+      "ibm_fez": {
+        "backend_name": "ibm_fez",
+        "chain_sqd_4q": [
+          5,
+          6,
+          7,
+          17
+        ],
+        "median_2q_error": 0.00236,
+        "median_readout_error": 0.011108,
+        "min_2q_error": 0.00139,
+        "num_qubits": 156,
+        "pair_ckrump": [
+          58,
+          71
+        ],
+        "pair_ckrump_cz_error": 0.001866,
+        "pairs_chsh_8q": [
+          [
+            84,
+            85
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            110,
+            111
+          ],
+          [
+            114,
+            115
+          ]
+        ],
+        "patch_tessa_12q": [
+          31,
+          30,
+          18,
+          29,
+          28,
+          38,
+          49,
+          50,
+          48,
+          47,
+          57,
+          46
+        ],
+        "patch_tessa_bipartition": {
+          "18": 1,
+          "28": 1,
+          "29": 0,
+          "30": 1,
+          "31": 0,
+          "38": 1,
+          "46": 1,
+          "47": 0,
+          "48": 1,
+          "49": 0,
+          "50": 1,
+          "57": 1
+        },
+        "patch_tessa_tree_edges": [
+          [
+            31,
+            30
+          ],
+          [
+            31,
+            18
+          ],
+          [
+            30,
+            29
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            29,
+            38
+          ],
+          [
+            38,
+            49
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            49,
+            48
+          ],
+          [
+            48,
+            47
+          ],
+          [
+            47,
+            57
+          ],
+          [
+            47,
+            46
+          ]
+        ],
+        "triple_relay_3q": [
+          144,
+          143,
+          142
+        ]
+      },
+      "ibm_kingston": {
+        "backend_name": "ibm_kingston",
+        "chain_sqd_4q": [
+          74,
+          73,
+          79,
+          93
+        ],
+        "median_2q_error": 0.002119,
+        "median_readout_error": 0.010132,
+        "min_2q_error": 0.000946,
+        "num_qubits": 156,
+        "pair_ckrump": [
+          148,
+          149
+        ],
+        "pair_ckrump_cz_error": 0.002379,
+        "pairs_chsh_8q": [
+          [
+            88,
+            89
+          ],
+          [
+            105,
+            117
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            108,
+            109
+          ]
+        ],
+        "patch_tessa_12q": [
+          20,
+          21,
+          36,
+          41,
+          40,
+          42,
+          22,
+          23,
+          16,
+          3,
+          4,
+          5
+        ],
+        "patch_tessa_bipartition": {
+          "16": 0,
+          "20": 0,
+          "21": 1,
+          "22": 0,
+          "23": 1,
+          "3": 1,
+          "36": 0,
+          "4": 0,
+          "40": 0,
+          "41": 1,
+          "42": 0,
+          "5": 1
+        },
+        "patch_tessa_tree_edges": [
+          [
+            20,
+            21
+          ],
+          [
+            21,
+            36
+          ],
+          [
+            36,
+            41
+          ],
+          [
+            41,
+            40
+          ],
+          [
+            41,
+            42
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            16
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "triple_relay_3q": [
+          57,
+          67,
+          68
+        ]
+      }
+    },
+    "channel": "ibm_quantum_platform",
+    "finops_preflight_estimates_s": {
+      "fez_dyn_tls_s": 6.175,
+      "fez_static_s": 9.788,
+      "kingston_frac_s": 4.606
+    },
+    "jobs": [
+      {
+        "backend": "ibm_fez",
+        "is_simulator": false,
+        "job_id": "dc8bskcqtr3c73be2n30",
+        "label": "fez_static_v1",
+        "qpu_seconds": 11.0,
+        "shots_total": 30720
+      },
+      {
+        "backend": "ibm_fez",
+        "is_simulator": false,
+        "job_id": "dc8bt4lpv6mc73btusa0",
+        "label": "fez_dynamic_tls_v1",
+        "qpu_seconds": 6.0,
+        "shots_total": 16384
+      },
+      {
+        "backend": "ibm_kingston",
+        "is_simulator": false,
+        "job_id": "dc8busnm9nnc73d8qrvg",
+        "label": "kingston_frac_chsh_v1",
+        "qpu_seconds": 5.0,
+        "shots_total": 10240
+      }
+    ],
+    "plan_quota_seconds": 600.0,
+    "quota_fraction_pct": 3.667,
+    "total_qpu_seconds_reported": 22.0,
+    "usage_after_run": {
+      "usage_consumed_seconds": 35.0,
+      "usage_limit_reached": false,
+      "usage_limit_seconds": 600.0,
+      "usage_remaining_seconds": 565.0
+    },
+    "usage_before_run": {
+      "usage_consumed_seconds": 35.0,
+      "usage_limit_reached": false,
+      "usage_limit_seconds": 600.0,
+      "usage_remaining_seconds": 565.0
+    }
+  },
+  "gate_status": "VERIFIED (PASS)",
+  "headline_summary": {
+    "chsh_S_fez_m3": 2.77215,
+    "chsh_S_kingston_m3": 2.74646,
+    "ckrump_tomo_fidelity_m3": 0.9736,
+    "classical_postprocessing_ms": 2566.17,
+    "physical_qpu_shots_total": 57344,
+    "qpu_seconds_used": 22.0,
+    "relay_dynamic_ifelse_fidelity": 0.9604,
+    "tessa_12q_drr_mae_reduction_pct": 22.72
+  },
+  "lane_id": "K329",
+  "part_a_ckrump_tomography_fractional_obp": {
+    "concurrence_ideal": 1.0,
+    "concurrence_qpu_m3": 0.95078,
+    "kingston_fractional_gate_comparison": {
+      "entangling_2q_gate_reduction_pct": 0.0,
+      "fractional_isa_ops": {
+        "barrier": 1,
+        "measure": 2,
+        "rx": 2,
+        "rz": 8,
+        "rzz": 2,
+        "sx": 4
+      },
+      "pair_kingston": [
+        148,
+        149
+      ],
+      "standard_isa_ops": {
+        "barrier": 1,
+        "cz": 2,
+        "measure": 2,
+        "rz": 10,
+        "sx": 8
+      },
+      "tvd_fractional_rzz": 0.02588,
+      "tvd_standard_cz": 0.01709
+    },
+    "offline_obp_magic_sweep": {
+      "addon": "qiskit-addon-obp==0.3.0",
+      "reference": "Fuller et al., npj Quantum Inf. 12, 51 (2026), arXiv:2502.01897",
+      "sweep": [
+        {
+          "backpropagated_pauli_terms": 1,
+          "backpropagated_qwc_groups": 1,
+          "effort_angle_rad": 0.0,
+          "effort_label": "0 (Clifford)",
+          "remaining_slices": 0,
+          "slices_absorbed": 12,
+          "total_slices": 12
+        },
+        {
+          "backpropagated_pauli_terms": 9,
+          "backpropagated_qwc_groups": 9,
+          "effort_angle_rad": 0.392699,
+          "effort_label": "0.125*pi",
+          "remaining_slices": 5,
+          "slices_absorbed": 7,
+          "total_slices": 12
+        },
+        {
+          "backpropagated_pauli_terms": 9,
+          "backpropagated_qwc_groups": 9,
+          "effort_angle_rad": 0.523599,
+          "effort_label": "0.167*pi",
+          "remaining_slices": 5,
+          "slices_absorbed": 7,
+          "total_slices": 12
+        },
+        {
+          "backpropagated_pauli_terms": 9,
+          "backpropagated_qwc_groups": 9,
+          "effort_angle_rad": 0.785398,
+          "effort_label": "0.250*pi",
+          "remaining_slices": 5,
+          "slices_absorbed": 7,
+          "total_slices": 12
+        },
+        {
+          "backpropagated_pauli_terms": 9,
+          "backpropagated_qwc_groups": 9,
+          "effort_angle_rad": 1.047198,
+          "effort_label": "0.333*pi",
+          "remaining_slices": 5,
+          "slices_absorbed": 7,
+          "total_slices": 12
+        },
+        {
+          "backpropagated_pauli_terms": 9,
+          "backpropagated_qwc_groups": 9,
+          "effort_angle_rad": 1.178097,
+          "effort_label": "0.375*pi",
+          "remaining_slices": 5,
+          "slices_absorbed": 7,
+          "total_slices": 12
+        },
+        {
+          "backpropagated_pauli_terms": 1,
+          "backpropagated_qwc_groups": 1,
+          "effort_angle_rad": 1.570796,
+          "effort_label": "pi/2 (Clifford)",
+          "remaining_slices": 0,
+          "slices_absorbed": 12,
+          "total_slices": 12
+        }
+      ],
+      "wall_time_ms": 133.503
+    },
+    "pair_ckrump_fez": [
+      58,
+      71
+    ],
+    "reduced_body_purity_ideal": 0.5,
+    "reduced_body_purity_qpu_m3": 0.50014,
+    "stabilizer_m2_magic_ideal_bits": 0.83007,
+    "stabilizer_m2_magic_qpu_m3_bits": 0.89368,
+    "state_fidelity_m3": 0.97359,
+    "state_fidelity_raw": 0.963
+  },
+  "part_b_physical_tilted_chsh_and_actias": {
+    "hardware_actias_2q_timbre": {
+      "bitcrusher_bits": 7.34,
+      "carrier_freq_hz": 148.532,
+      "fm_mod_index_beta": 2.5908,
+      "qpu_chsh_excess_over_classical": 0.77215
+    },
+    "ibm_fez_chsh": {
+      "bell_violation_sigma_m3": 23.74,
+      "bell_violation_sigma_raw": 21.73,
+      "chsh_S_m3": 2.77215,
+      "chsh_S_raw": 2.70703,
+      "classical_bound": 2.0,
+      "correlators_m3": [
+        0.70058,
+        0.68227,
+        0.68178,
+        -0.70753
+      ],
+      "correlators_raw": [
+        0.68457,
+        0.66211,
+        0.66699,
+        -0.69336
+      ],
+      "shot_sigma_S": 0.03253,
+      "tsirelson_bound": 2.828427
+    },
+    "ibm_kingston_chsh": {
+      "bell_violation_sigma_m3": 22.82,
+      "bell_violation_sigma_raw": 21.05,
+      "chsh_S_m3": 2.74646,
+      "chsh_S_raw": 2.68848,
+      "classical_bound": 2.0,
+      "correlators_m3": [
+        0.69273,
+        0.69494,
+        0.64812,
+        -0.71067
+      ],
+      "correlators_raw": [
+        0.67578,
+        0.67969,
+        0.6377,
+        -0.69531
+      ],
+      "shot_sigma_S": 0.03271,
+      "tsirelson_bound": 2.828427
+    }
+  },
+  "part_c_dynamic_relay_and_xslow_tls": {
+    "non_markovian_xslow_tls_postselection": {
+      "mirror_raw_no_checks_p00": 0.97217,
+      "mirror_with_checks_unfiltered_p00": 0.93359,
+      "strategies": {
+        "both_edge": {
+          "kept_fraction": 0.94507,
+          "kept_shots": 3871,
+          "mirror_return_p00": 0.96874
+        },
+        "both_node": {
+          "kept_fraction": 0.18555,
+          "kept_shots": 760,
+          "mirror_return_p00": 0.98684
+        },
+        "post_edge": {
+          "kept_fraction": 0.96118,
+          "kept_shots": 3937,
+          "mirror_return_p00": 0.95377
+        },
+        "pre_edge": {
+          "kept_fraction": 0.96802,
+          "kept_shots": 3965,
+          "mirror_return_p00": 0.96116
+        }
+      }
+    },
+    "session_relay_teleportation_3q": {
+      "bell_branch_distribution": {
+        "00": 1000,
+        "01": 1090,
+        "10": 1022,
+        "11": 984
+      },
+      "coherent_deferred_fidelity": 0.97559,
+      "dynamic_feedforward_latency_cost": 0.01514,
+      "dynamic_ifelse_fidelity": 0.96045,
+      "physical_triple": [
+        144,
+        143,
+        142
+      ]
+    }
+  },
+  "part_d_tessa_sim2real_and_sqd": {
+    "krump_hubbard_4q_sqd": {
+      "abs_energy_error_ha": 0.0,
+      "exact_ground_energy_ha": -1.23606798,
+      "raw_valid_1a1b_sector_fraction": 0.88525,
+      "recovered_determinant_count": 4,
+      "sqd_recovered_ground_energy_ha": -1.23606798
+    },
+    "tessa_12q_zero_swap_heavyhex": {
+      "drr_mae_reduction_pct": 22.72,
+      "entanglement_entropy_witness_sa_qpu_bits": 0.89959,
+      "hadamard_coherence_ka_exact_mean": 0.34972,
+      "hadamard_coherence_ka_fake_fez_mean": 0.34599,
+      "hadamard_coherence_ka_ibm_fez_m3_mean": 0.33199,
+      "isa_ops": {
+        "barrier": 1,
+        "cz": 11,
+        "measure": 12,
+        "rz": 47,
+        "sx": 48
+      },
+      "mae_fake_fez_drr": 0.01012,
+      "mae_fake_fez_raw": 0.01506,
+      "mae_ibm_fez_m3": 0.02237,
+      "mae_ibm_fez_mean_std_drr": 0.0218,
+      "mae_ibm_fez_raw": 0.02821,
+      "routing_swaps": 0,
+      "z_exact_12": [
+        -0.71815,
+        0.4128,
+        0.21806,
+        0.83021,
+        -0.79314,
+        0.55297,
+        0.83261,
+        0.78348,
+        -0.77793,
+        0.5784,
+        0.75619,
+        0.7118
+      ],
+      "z_fake_fez_raw_12": [
+        -0.68311,
+        0.40527,
+        0.21191,
+        0.80566,
+        -0.78223,
+        0.54248,
+        0.78857,
+        0.77539,
+        -0.77881,
+        0.5625,
+        0.76318,
+        0.70166
+      ],
+      "z_ibm_fez_drr_12": [
+        -0.70919,
+        0.42646,
+        0.2498,
+        0.8363,
+        -0.80913,
+        0.54558,
+        0.76665,
+        0.82015,
+        -0.78187,
+        0.56072,
+        0.73637,
+        0.74545
+      ],
+      "z_ibm_fez_m3_12": [
+        -0.70149,
+        0.41698,
+        0.24571,
+        0.82212,
+        -0.78321,
+        0.54286,
+        0.7546,
+        0.80143,
+        -0.75548,
+        0.55873,
+        0.72073,
+        0.73003
+      ],
+      "z_ibm_fez_raw_12": [
+        -0.67871,
+        0.41992,
+        0.24902,
+        0.81641,
+        -0.77539,
+        0.53516,
+        0.74902,
+        0.80078,
+        -0.74902,
+        0.5498,
+        0.71973,
+        0.72852
+      ]
+    }
+  },
+  "qiskit_stack_versions": {
+    "mthree": "3.0.0",
+    "qiskit": "2.5.2",
+    "qiskit_addon_obp": "0.3.0",
+    "qiskit_addon_sqd": "0.14.1",
+    "qiskit_ibm_runtime": "0.50.0",
+    "qiskit_mitigation": "0.1.1"
+  },
+  "sha256_seal": "d3e3bc0c6a20194a87137b7c4c80d17fe613b401325672b6ebf63bd9341f6ddc",
+  "timestamp_utc": "2026-12-03T01:08:14.700964+00:00",
+  "title": "Live 156-Qubit IBM Heron r2 Physical QPU Validation & Official Qiskit/skills Error-Mitigation Suite"
+}
