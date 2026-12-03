@@ -9,17 +9,17 @@
   },
   "metadata": {
     "name": "Quantum Krump Universal Knowledge Graph",
-    "version": "2.9.0",
-    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology, Krump street dance, anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (68/68 zero-sorry theorems), live 156-qubit IBM Heron r2 physical superconducting QPU validation (ibm_fez & ibm_kingston: 57,344 physical shots in 22.0s via Qiskit/skills), Google DeepMind Antigravity provenance-verified literature curation & two-tier citation/claim auditing, Quantinuum Helios-1E-lite trapped-ion emulation, live Moth Quantum cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot Physical AI humanoid control, Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production. Integrates the Quantum Picturalism Trilogy (Course Book 2021 ZX square-popping & 4-branch sure teleportation, Abdyssagin & Coecke 2026 QCM bimodal staves, and Coecke 2026 Quantum Guitar Actias FM sonification across 13 total live Moth Quantum cloud jobs).",
+    "version": "3.0.0",
+    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology, Krump street dance, anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (68/68 zero-sorry theorems), live 156-qubit IBM Heron r2 physical superconducting QPU validation (ibm_fez & ibm_kingston: 57,344 physical shots in 22.0s via Qiskit/skills), Google DeepMind Antigravity provenance-verified literature curation & two-tier citation/claim auditing, Quantinuum Helios-1E-lite trapped-ion emulation, live Moth Quantum cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot-v3 Physical AI humanoid control (KrumpAhead-CFM streaming audio, 5-group expressive gating, Contact-UAN 48V bus-sag calibration & ALERT/VAPS safety), Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production. Integrates the Quantum Picturalism Trilogy (Course Book 2021 ZX square-popping & 4-branch sure teleportation, Abdyssagin & Coecke 2026 QCM bimodal staves, and Coecke 2026 Quantum Guitar Actias FM sonification across 13 total live Moth Quantum cloud jobs).",
     "author": "Arun Nadarasa & Dakota Simao (Twin Bad Liks / Jr Outrage)",
     "federation": "Angels of Krump Movement Federation",
     "acknowledgment": "This work was supported in part by complimentary access to Google Antigravity and Gemini 4 Argon to accelerate scientific workflows.",
-    "created_at": "2026-12-03T01:20:00.000000+00:00",
+    "created_at": "2026-12-03T12:26:09.661998+00:00",
     "license": "CC-BY-4.0 / Apache-2.0",
     "repository": "https://arunnadarasa.github.io/quantumkrump/",
     "stats": {
-      "nodes_count": 113,
-      "edges_count": 221,
+      "nodes_count": 115,
+      "edges_count": 226,
       "domains_count": 10
     }
   },
@@ -1205,6 +1205,26 @@
       "description": "End-to-end literature provenance and bibliography verification using Google DeepMind's Antigravity Scientific Literature suite (Mazumdar et al. 2026): (1) Dataset Curator + verify_provenance.py extracts 41/41 deterministically grounded benchmark records with normalized [0, 1] PDF bounding boxes (0 rejected, 0 ungrounded fields) across the 8-paper foundational corpus into Curated Dataset Viewer; and (2) Citation Checker conducts two-tier CrossRef/OpenAlex/web reference existence verification and full-text PDF claim entailment auditing across main.pdf into Citations Viewer.",
       "x": 688.0,
       "y": 338.0
+    },
+    {
+      "id": "node_krumpahead_expressive_wbc",
+      "name": "KrumpAhead-CFM Streaming Audio & 5-Group Expressive Gating (Lane K331)",
+      "domain": "biophysical_somatics",
+      "category": "Streaming Audio-Anticipatory Dance & Expressive WBC",
+      "formula": "\text{SyncF1} = 42.99\\%,\\; \text{LowAct} = 8.00\\%,\\; \text{DA}: 11.14^\\circ \to 9.55^\\circ,\\; \text{Surv} = 6/6",
+      "description": "Pure Physical AI streaming audio-anticipatory humanoid dance generation and 5-group motion-aware expressive residual gating on the unpinned 29-DoF Unitree G1 in 200 Hz MuJoCo 4.0.1 (Peng et al. arXiv:2611.13370v2; Bao et al. arXiv:2610.19393v1). Causal top-2 autocorrelation beat-echo ListenAhead forecasting (-30.66% held-out onset MSE) paired with 3-chunk Commit Forcing lifts causal +/-60 ms beat-pocket ChoreoSync F1 to 42.99% (75.9 ms lag vs 97.2 ms teacher-forced), cuts low-activity freeze-out from 38.56% to 8.00%, and settles to rest in 0.405 s (4/4 live-DJ tempo shifts). Partitioning the 29 G1 joints into LA:6, RA:6, W:3, LH:7, RH:7 with Eq. 2 lookahead velocity gating cuts amplitude discrepancy DA by 14.3% (11.14 to 9.55 deg) while shielding passive stance legs under 88 N stage pushes (33.74 mm MPJPE, 6/6 survival; N=0 physical robot trials).",
+      "x": 524.0,
+      "y": 882.0
+    },
+    {
+      "id": "node_contactuan_alert_vaps",
+      "name": "Contact-UAN 48V Bus-Sag Replay, ALERT Partner Flow & VAPS Safety (Lane K331)",
+      "domain": "biophysical_somatics",
+      "category": "Sim-to-Real Contact Calibration & Viability Fall Hierarchy",
+      "formula": "V_{\text{bus}}^{\\min} = 41.03\text{ V},\\; \\Delta\tau_{\text{leg}} = -5.12\\%,\\; \text{Cols}_{\text{ALERT}} = 0/12,\\; \text{Saves}_{\text{VAPS}} = 2",
+      "description": "Pure Physical AI 48V lithium bus-sag / viscoelastic sprung-floor calibration and partner/fall safety hierarchy on the 29-DoF Unitree G1 in 200 Hz MuJoCo 4.0.1 (Fey et al. arXiv:2610.18991v1; Li et al. arXiv:2611.22258v1; Ju et al. arXiv:2610.01397v1). Under 50.40 V -> 41.03 V 13S pack sag during STOMP spikes and 12.63 mm Kelvin-Voigt sprung-floor compression, proprioceptive stance-aligned Contact-UAN (H_mu=3 shared-motor-class history omitting root height) achieves 0.0682 rad 24-step replay RMSE, 13.90% leg torque error (-5.12% vs nominal, outperforming zero-offset and global ASAP), and 0.1350 BW GRF MAE. Across 12 Session partner passes, rank-12 ALERT softplus flow achieves 0/12 collisions (+7.51 cm clearance, 35.42 mm post-pass MPJPE vs 210.39 mm hard-clip). Across 24 extreme 250-420 N shoves (0.0% unperturbed FAR), 3-tier VAPS Continue -> capture-point BUCK Kill-Off Abort -> proximal-elbow-cage Tuck achieves 2 closed-loop abort saves (45.8% vs 37.5% binary SafeFall) and 10/24 lowest severe head impacts (N=0 physical robot trials).",
+      "x": 588.0,
+      "y": 886.0
     }
   ],
   "edges": [
@@ -2754,6 +2774,41 @@
       "target": "node_three_paper_suite",
       "relation": "verifies_citations_and_claims",
       "label": "Two-tier CrossRef/OpenAlex existence & full-text PDF claim entailment audit"
+    },
+    {
+      "id": "e_066",
+      "source": "node_krumpahead_expressive_wbc",
+      "target": "node_krumprobot_cbf_closedloop_cfm",
+      "relation": "extends_offline_cfm_to_streaming_audio",
+      "label": "ListenAhead (-30.66% onset MSE) + Commit Forcing (42.99% SyncF1, 0.405s stop-to-rest)"
+    },
+    {
+      "id": "e_067",
+      "source": "node_krumpahead_expressive_wbc",
+      "target": "node_krumprobot",
+      "relation": "gates_5group_expressive_residuals",
+      "label": "5-group LA/RA/W/LH/RH velocity gate cuts DA 11.14->9.55 deg at 33.74 mm MPJPE (6/6)"
+    },
+    {
+      "id": "e_068",
+      "source": "node_contactuan_alert_vaps",
+      "target": "node_krumpflow_actuator",
+      "relation": "calibrates_48v_sag_and_sprung_floor",
+      "label": "Stance-aligned Contact-UAN on 50.4->41.03V pack sag & sprung floor (-5.12% leg torque err)"
+    },
+    {
+      "id": "e_069",
+      "source": "node_contactuan_alert_vaps",
+      "target": "node_krwm_cem_mpc",
+      "relation": "augments_partner_and_viability_safety",
+      "label": "ALERT 0/12 partner collisions + VAPS 3-tier Continue/Kill-Off Abort (2 saves)/Tuck"
+    },
+    {
+      "id": "e_070",
+      "source": "node_contactuan_alert_vaps",
+      "target": "node_three_paper_suite",
+      "relation": "anchored_in_standalone_robotics_preprint",
+      "label": "Verified in Subsection 5.6 of krumprobot_paper.tex (Lane K331, zero non-robotics terms)"
     }
   ]
 }

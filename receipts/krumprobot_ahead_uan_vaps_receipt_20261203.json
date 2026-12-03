@@ -1,0 +1,203 @@
+{
+  "arxiv_foundations": [
+    "2611.13370v2 (AHEADance: Peng, Wang, Bao, Jia, Zhou 2026)",
+    "2610.19393v1 (Beyond Kinematic Tracking: Bao, Zhu, Pan et al. 2026)",
+    "2610.18991v1 (Contact-UAN: Fey, Nguyen, Prabhu, Margolis, Agrawal 2026)",
+    "2611.22258v1 (ALERT: Li, Zhang, Xu et al. 2026)",
+    "2610.01397v1 (VAPS: Ju, Liu, Peters, Arenz 2026)",
+    "2502.01143v3 (ASAP: He, Gao, Xiao et al. 2025)"
+  ],
+  "epistemic_demarcation": {
+    "human_rct_subjects_claimed": 0,
+    "human_subjects_claimed": 0,
+    "physical_robot_trials_claimed": 0,
+    "sim_engine": "MuJoCo 4.0.1 (200 Hz nonlinear QDD + 13S 48V Thevenin sag + Kelvin-Voigt sprung floor)"
+  },
+  "gate_status": "VERIFIED (PASS)",
+  "headline_summary": {
+    "ahead_low_act_pct": 8.0,
+    "ahead_sync_f1_pct": 42.99,
+    "alert_partner_collisions": "0/12",
+    "bao_da_deg_frozen_to_ours": "11.14 -> 9.55",
+    "bao_dx_cm_frozen_to_ours": "0.81 -> 0.81",
+    "bao_ours_mpjpe_mm": 33.74,
+    "contact_uan_torque_mismatch_reduction_pct": 5.12,
+    "min_48v_bus_voltage_v": 41.03,
+    "stop_to_rest_settle_s": 0.405,
+    "teacher_forced_low_act_pct": 38.56,
+    "vaps_head_force_reduction_pct": 6.0,
+    "vaps_killoff_abort_saves": 2,
+    "vaps_upright_standing_pct": 45.8
+  },
+  "lane_id": "K331",
+  "pillar_a_streaming_aheadance": {
+    "closed_loop_g1_stream_and_stop": {
+      "post_stop_joint_rms_vel_rad_s": 0.0263,
+      "stop_to_rest_settle_s_mean": 0.405,
+      "survival_rate_pct": 100.0,
+      "trials_survived": "4/4"
+    },
+    "heldout_last_heard_onset_mse": 2.7441,
+    "heldout_onset_forecast_mse": 1.9028,
+    "onset_forecast_mse_reduction_pct": 30.66,
+    "real_dance_low_activity_pct": 18.0,
+    "streaming_ablations_3seed": {
+      "CommitForcing-LastHeard": {
+        "beat_onset_lag_ms_mean": 78.08,
+        "choreo_sync_f1_pct_mean": 41.67,
+        "chunk_seam_dv_rad_s_mean": 7.8168,
+        "heldout_stream_rmse_deg_mean": 16.11,
+        "low_activity_pct_mean": 4.55
+      },
+      "KrumpAhead-CFM (Ours)": {
+        "beat_onset_lag_ms_mean": 75.9,
+        "choreo_sync_f1_pct_mean": 42.99,
+        "chunk_seam_dv_rad_s_mean": 8.5005,
+        "heldout_stream_rmse_deg_mean": 16.2,
+        "low_activity_pct_mean": 8.0
+      },
+      "Oracle-FutureAudio (Ceiling)": {
+        "beat_onset_lag_ms_mean": 73.21,
+        "choreo_sync_f1_pct_mean": 51.88,
+        "chunk_seam_dv_rad_s_mean": 8.8873,
+        "heldout_stream_rmse_deg_mean": 16.53,
+        "low_activity_pct_mean": 9.33
+      },
+      "TeacherForced-PastAudio": {
+        "beat_onset_lag_ms_mean": 97.18,
+        "choreo_sync_f1_pct_mean": 39.99,
+        "chunk_seam_dv_rad_s_mean": 4.1753,
+        "heldout_stream_rmse_deg_mean": 17.28,
+        "low_activity_pct_mean": 38.56
+      }
+    }
+  },
+  "pillar_b_5group_expressive_gating": {
+    "Frozen-Tracker (alpha=0)": {
+      "DA_deg": 11.14,
+      "DE_mrad2": 0.33,
+      "DH_cm": 1.36,
+      "DL_deg": 2.1,
+      "DX_cm": 0.81,
+      "mpjpe_mm": 32.31,
+      "survived": "6/6"
+    },
+    "MotionAware-5Group-Gate (Ours)": {
+      "DA_deg": 9.55,
+      "DE_mrad2": 0.34,
+      "DH_cm": 1.4,
+      "DL_deg": 2.18,
+      "DX_cm": 0.81,
+      "mpjpe_mm": 33.74,
+      "survived": "6/6"
+    },
+    "Uniform-Ungated-Residual (g=1)": {
+      "DA_deg": 9.44,
+      "DE_mrad2": 0.4,
+      "DH_cm": 1.4,
+      "DL_deg": 2.54,
+      "DX_cm": 0.83,
+      "mpjpe_mm": 36.32,
+      "survived": "6/6"
+    }
+  },
+  "pillar_c_contact_uan_48v_sprung_floor": {
+    "heldout_min_bus_voltage_v": 41.03,
+    "pack_48v_ocv_v": 50.4,
+    "replay_comparison": {
+      "ASAP-GlobalDelta (2502.01143)": {
+        "leg_torque_rel_error_pct": 14.44,
+        "replay_24step_q_rmse_rad": 0.0698,
+        "stomp_grf_mae_bw": 0.1379
+      },
+      "Contact-UAN (Ours, 2610.18991)": {
+        "leg_torque_rel_error_pct": 13.9,
+        "replay_24step_q_rmse_rad": 0.0682,
+        "stomp_grf_mae_bw": 0.135
+      },
+      "Nominal-Sim (No UAN)": {
+        "leg_torque_rel_error_pct": 14.65,
+        "replay_24step_q_rmse_rad": 0.0738,
+        "stomp_grf_mae_bw": 0.1463
+      },
+      "ZeroOffset-UAN (Naive Replay)": {
+        "leg_torque_rel_error_pct": 14.35,
+        "replay_24step_q_rmse_rad": 0.0697,
+        "stomp_grf_mae_bw": 0.1426
+      }
+    },
+    "sprung_floor_equilibrium_compression_mm": 12.63,
+    "torque_mismatch_reduction_vs_nominal_pct": 5.12
+  },
+  "pillar_d_alert_partner_and_vaps": {
+    "part_d1_alert_partner_avoidance": {
+      "ALERT-LowRank-Flow (Ours, 2611.22258)": {
+        "collision_count": "0/12",
+        "collision_rate_pct": 0.0,
+        "fall_count": "0/12",
+        "min_surface_clearance_cm_mean": 7.51,
+        "post_pass_recovery_mpjpe_mm": 35.42
+      },
+      "Oblivious-Tracker (No Avoidance)": {
+        "collision_count": "4/12",
+        "collision_rate_pct": 33.3,
+        "fall_count": "0/12",
+        "min_surface_clearance_cm_mean": 1.58,
+        "post_pass_recovery_mpjpe_mm": 37.73
+      },
+      "SingleStep-HardClip (Myopic CBF)": {
+        "collision_count": "10/12",
+        "collision_rate_pct": 83.3,
+        "fall_count": "0/12",
+        "min_surface_clearance_cm_mean": -7.71,
+        "post_pass_recovery_mpjpe_mm": 210.39
+      }
+    },
+    "part_d2_vaps_extreme_shove_hierarchy": {
+      "controllers_24ep": {
+        "Monolithic-SafeBlend": {
+          "feet_first_killoff_abort_saves": 0,
+          "mean_peak_hand_force_n": 714.4,
+          "mean_peak_head_force_n": 3621.5,
+          "mean_warning_lead_time_s": 0.0,
+          "severe_head_impact_episodes": "17/24",
+          "upright_standing_count": "0/24",
+          "upright_standing_pct": 0.0
+        },
+        "SafeFall-Binary (No Abort Tier)": {
+          "feet_first_killoff_abort_saves": 0,
+          "mean_peak_hand_force_n": 488.7,
+          "mean_peak_head_force_n": 2731.8,
+          "mean_warning_lead_time_s": 0.217,
+          "severe_head_impact_episodes": "13/24",
+          "upright_standing_count": "9/24",
+          "upright_standing_pct": 37.5
+        },
+        "Unguarded-Continue (Nominal)": {
+          "feet_first_killoff_abort_saves": 0,
+          "mean_peak_hand_force_n": 179.3,
+          "mean_peak_head_force_n": 3004.9,
+          "mean_warning_lead_time_s": 0.0,
+          "severe_head_impact_episodes": "11/24",
+          "upright_standing_count": "13/24",
+          "upright_standing_pct": 54.2
+        },
+        "VAPS-3Tier-Krump (Ours, 2610.01397)": {
+          "feet_first_killoff_abort_saves": 2,
+          "mean_peak_hand_force_n": 445.2,
+          "mean_peak_head_force_n": 2824.7,
+          "mean_warning_lead_time_s": 0.268,
+          "severe_head_impact_episodes": "10/24",
+          "upright_standing_count": "11/24",
+          "upright_standing_pct": 45.8
+        }
+      },
+      "head_impact_force_reduction_vs_nominal_pct": 6.0,
+      "unperturbed_dance_false_alarm_rate_pct": 0.0
+    }
+  },
+  "sha256_seal": "62ec4c3eeba27502e8e73fee1443cf9e068f835d1136f38d928de3f42e6332dd",
+  "timestamp_utc": "2026-12-03T12:19:46.856123+00:00",
+  "title": "KrumpRobot-v3: Streaming Audio Anticipation, 5-Group Expressive Gating, Contact-UAN 48V Sag Calibration & ALERT/VAPS Safety",
+  "wall_time_s": 207.77
+}
