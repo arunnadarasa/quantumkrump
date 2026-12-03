@@ -9,17 +9,17 @@
   },
   "metadata": {
     "name": "Quantum Krump Universal Knowledge Graph",
-    "version": "3.1.0",
-    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology across four global dance pillars (Classical Ballet, Cunningham/Forsythe Contemporary, Bharatanatyam Korvai-Tihai, and Krump Session), anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (76/76 zero-sorry theorems), live 156-qubit IBM Heron r2 physical superconducting QPU validation & Global Dance Quantum Advantage (ibm_fez & ibm_kingston: 182,272 physical shots in 64.0s across Lanes K329 & K332 via Qiskit/skills, Dyson 5,127-prototype search, 96.34% +111.5-sigma Mermin-Peres, 105x 151q depth-3 graph-state win, 85.54% 5-hop if_else stadium relay, and 102q/106q 13-hexagon loop verification), Google DeepMind Antigravity provenance-verified literature curation & two-tier citation/claim auditing, Quantinuum Helios-1E-lite trapped-ion emulation, live Moth Quantum cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot-v3 Physical AI humanoid control (KrumpAhead-CFM streaming audio, 5-group expressive gating, Contact-UAN 48V bus-sag calibration & ALERT/VAPS safety), Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production.",
+    "version": "3.2.0",
+    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology across four global dance pillars (Classical Ballet, Cunningham/Forsythe Contemporary, Bharatanatyam Korvai-Tihai, and Krump Session), anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (80/80 zero-sorry theorems across 11 modules), live 156-qubit IBM Heron r2 physical superconducting QPU validation & Global Dance Quantum Advantage (ibm_fez & ibm_kingston: 182,272 physical shots in 64.0s across Lanes K329 & K332 via Qiskit/skills, Dyson 5,127-prototype search, 96.34% +111.5-sigma Mermin-Peres, 105x 151q depth-3 graph-state win, 85.54% 5-hop if_else stadium relay, and 102q/106q 13-hexagon loop verification), Google DeepMind Antigravity provenance-verified literature curation & two-tier citation/claim auditing, Quantinuum Helios-1E-lite trapped-ion emulation, live Moth Quantum cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot-v3 Physical AI humanoid control (KrumpAhead-CFM streaming audio, 5-group expressive gating, Contact-UAN 48V bus-sag calibration & ALERT/VAPS safety), Platonic-KRWM zero-pair bilingual English/French telemetry & 5-line Benesh reasoning via Platonic View Search & TypiClust-10 (arXiv:2611.41696v1, Lane K333), Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production.",
     "author": "Arun Nadarasa & Dakota Simao (Twin Bad Liks / Jr Outrage)",
     "federation": "Angels of Krump Movement Federation",
     "acknowledgment": "This work was supported in part by complimentary access to Google Antigravity and Gemini 4 Argon to accelerate scientific workflows.",
-    "created_at": "2026-12-03T14:58:00.000000+00:00",
+    "created_at": "2026-12-03T23:24:00.000000+00:00",
     "license": "CC-BY-4.0 / Apache-2.0",
     "repository": "https://arunnadarasa.github.io/quantumkrump/",
     "stats": {
-      "nodes_count": 117,
-      "edges_count": 232,
+      "nodes_count": 119,
+      "edges_count": 237,
       "domains_count": 10
     }
   },
@@ -1245,6 +1245,26 @@
       "description": "Screens 5,127 deterministic hardware-twin prototypes (#1..#5,127) at 0.0s QPU cost across 5 engineering generations on live ibm_kingston and ibm_fez calibration graphs, discovering hub-gate vs bridge-readout decoupled pruning (unlocking 13 coupled hexagons = 106q on ibm_fez and 102q on ibm_kingston), Kempe-chain exact 3-layer Konig coloring (0 SWAPs), and pulse-schedule-invariant Parameter('theta') ISA compilation. Measuring 13 commuting 6-body degree-2 Bridge-Ring topological loop operators across 15 parallel CZ layers (>800 interior non-Clifford Laban Effort gates) tracks exact 21q statevector anchors to MAE = 0.0190 (outperforming Dec-2026 small-patch thermal Gibbs arXiv:2612.04039v1 at 0.4794, truncated qiskit-addon-obp at 0.2808, gesvd 1D Snake MPS at 0.2462-0.3251, and Clifford at 0.3193) and achieves 4e-5 cross-cryostat agreement at theta=pi/6 (0.49767 on 102q ibm_kingston vs 0.49771 on 106q ibm_fez; blind pi/2 residual +0.0019).",
       "x": 912.0,
       "y": 388.0
+    },
+    {
+      "id": "node_platonic_krwm_reasoning",
+      "name": "Platonic-KRWM Zero-Pair Bilingual Telemetry & Benesh Reasoning (Lane K333)",
+      "domain": "biophysical_somatics",
+      "category": "Zero-Pair Multimodal Physical Simulation Alignment",
+      "formula": "\\mathrm{PVS}: +85.01\\%,\\; \\mathrm{TypiClust\\text{-}10}: 44.36\\%\\;(+20.02\\%),\\; \\mathrm{EN}\\to\\mathrm{FR}: 33.49\\%,\\; \\mathrm{QA}_{\\mathrm{CF}} = 56.81",
+      "description": "Pure Physical AI implementation of Balestriero & LeCun (arXiv:2611.41696v1) Platonic Reasoning on 630 real 200 Hz MuJoCo 4.0.1 29-DoF Unitree G1 windows across 7 physical/safety regimes (Nominal Groove, 48V Bus-Sag Stomp, 88N 5-Group Gate, Black-Ice Slip, QDD Thermal Clip, ALERT Partner Retraction, and VAPS Abort/Tuck) and an unpaired 840-entry bilingual English/French technical + 5-line Benesh choreology corpus (0 networks trained on paired data, N=0 physical robot trials). Platonic View Search selects the multi-hop imagine view law (+85.01% held-out state R@1 over span-cropped bad_views, Spearman rho=0.8857, -91.4% EN/FR nuisance correlation) and confirms Proposition 2 closed-vocabulary saturation (abs_diff=0.00000). With 10 TypiClust-selected anchor pairs (6.39 ms CPU closed-form fit), Platonic-KRWM achieves 44.36% vs 24.33% paired fine-tuning (+20.02%, 95% CI [+16.35%, +23.79%]), 33.49% vs 23.97% zero-pair English-to-French cross-lingual transfer, and 56.81 vs 37.54 on blind counterfactual dynamics QA across all 3 Section 4.3 falsification controls.",
+      "x": 642.0,
+      "y": 904.0
+    },
+    {
+      "id": "node_platonic_jepa_lean_theorems",
+      "name": "LeanKrump v1.5.0 Platonic JEPA Alignment & Closed-Vocabulary Theorems (80/80)",
+      "domain": "category_theory",
+      "category": "Machine-Checked Formal Proof",
+      "formula": "\\mathbb{E}[F G^\\top] = A_f \\Sigma_W A_g^\\top,\\; \\sum_i (M-r_i)^2 \\ge 0,\\; 80/80\\text{ Lean 4.35.0}",
+      "description": "Self-contained Lean 4.35.0 formalization (formal/LeanKrump/LeanKrump/PlatonicReasoning.lean, Theorems 77-80, expanding LeanKrump to 80/80 zero-sorry theorems across 2,984 LOC in 11 files, SHA-256 aaa6a1940568401b...) of Section 2 of Balestriero & LeCun (arXiv:2611.41696v1): (77) World-Nuisance Cross-Covariance Orthogonality Eq. 1; (78) Anchor Alignment Ceiling; (79) Shrinkage vs Pure Orthogonal Rotation Excess Risk; and (80) Closed-Vocabulary Simplex Span vs Open-Text Cardinality Impossibility Witness (|X_1|=3 > 1+1).",
+      "x": 774.0,
+      "y": 564.0
     }
   ],
   "edges": [
@@ -2871,6 +2891,41 @@
       "target": "node_three_paper_suite",
       "relation": "published_as_6th_standalone_preprint",
       "label": "14-page dance_quantum_advantage_paper.pdf (Arun Nadarasa & Dakota Simao, Lane K332)"
+    },
+    {
+      "id": "e_077",
+      "source": "node_platonic_krwm_reasoning",
+      "target": "node_krwm_cem_mpc",
+      "relation": "aligns_frozen_krwm_anchor_without_paired_training",
+      "label": "PVS imagine (+85.01% over bad_views) + TypiClust-10 (44.36% vs 24.33% paired FT, 6.39 ms)"
+    },
+    {
+      "id": "e_078",
+      "source": "node_platonic_krwm_reasoning",
+      "target": "node_contactuan_alert_vaps",
+      "relation": "diagnoses_7_regime_bilingual_safety_telemetry",
+      "label": "EN10->FR zero-pair transfer 33.49% & blind counterfactual QA 56.81 across 48V sag/ALERT/VAPS"
+    },
+    {
+      "id": "e_079",
+      "source": "node_platonic_krwm_reasoning",
+      "target": "node_krumprobot_benesh_stave",
+      "relation": "grounds_5line_benesh_descriptions_in_lejepa",
+      "label": "Unpaired 840-entry EN/FR technical + 5-line BMN corpus (-91.4% language-nuisance leakage)"
+    },
+    {
+      "id": "e_080",
+      "source": "node_platonic_jepa_lean_theorems",
+      "target": "node_lean4_ckrump",
+      "relation": "expands_lean4_suite_to_80_theorems",
+      "label": "Theorems 77-80 in PlatonicReasoning.lean (80/80 zero-sorry, 2,984 LOC across 11 modules)"
+    },
+    {
+      "id": "e_081",
+      "source": "node_platonic_jepa_lean_theorems",
+      "target": "node_platonic_krwm_reasoning",
+      "relation": "certifies_orthogonality_shrinkage_and_prop2_laws",
+      "label": "World-nuisance orthogonality Eq. 1, ridge>rotation excess risk & closed-7 abs_diff=0.00000"
     }
   ]
 }

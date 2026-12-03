@@ -1,0 +1,202 @@
+{
+  "audit_gate": "G_KrumpRobot_Platonic_Reasoning",
+  "benchmarks": {
+    "open_questions_and_falsification_controls_n10": {
+      "counterfactual_system_qa": {
+        "control_1_no_input": 23.43,
+        "control_2_five_random_descriptions": 20.49,
+        "control_3_same_regime_random_descriptions": 90.23,
+        "paired_finetuned_typiclust_10": 37.54,
+        "platonic_random_10": 38.29,
+        "platonic_typiclust_10": 56.81
+      },
+      "single_window_dynamics_qa": {
+        "control_1_no_input": 40.5,
+        "control_2_five_random_descriptions": 36.94,
+        "control_3_same_regime_random_descriptions": 64.97,
+        "paired_finetuned_typiclust_10": 46.67,
+        "platonic_random_10": 49.18,
+        "platonic_typiclust_10": 55.83
+      }
+    },
+    "pair_sweep": {
+      "n_10": {
+        "anchor_logreg_mean_score": 0.2344,
+        "bad_views_mean_score": 0.2706,
+        "closed_form_fit_ms": 7.79,
+        "nearest_pair_copy_mean_score": 0.2417,
+        "paired_finetuned_mean_score": 0.1643,
+        "platonic_mean_score": 0.2572,
+        "selected_maps": [
+          "ridge",
+          "anchored",
+          "anchored+csls"
+        ]
+      },
+      "n_100": {
+        "anchor_logreg_mean_score": 0.5992,
+        "bad_views_mean_score": 0.4844,
+        "closed_form_fit_ms": 6.392,
+        "nearest_pair_copy_mean_score": 0.4862,
+        "paired_finetuned_mean_score": 0.3721,
+        "platonic_mean_score": 0.6016,
+        "selected_maps": [
+          "anchored",
+          "anchored+csls",
+          "ridge+csls"
+        ]
+      },
+      "n_30": {
+        "anchor_logreg_mean_score": 0.3916,
+        "bad_views_mean_score": 0.4004,
+        "closed_form_fit_ms": 5.157,
+        "nearest_pair_copy_mean_score": 0.3955,
+        "paired_finetuned_mean_score": 0.2583,
+        "platonic_mean_score": 0.4849,
+        "selected_maps": [
+          "anchored+csls",
+          "anchored",
+          "anchored"
+        ]
+      }
+    },
+    "ten_pair_random_vs_typiclust": {
+      "random_10_diff_95ci": [
+        0.0929,
+        0.0588,
+        0.1253
+      ],
+      "random_10_finetuned_score": 0.1643,
+      "random_10_platonic_score": 0.2572,
+      "random_10_regimes_covered_per_draw": [
+        5,
+        5,
+        6
+      ],
+      "typiclust_10_diff_95ci": [
+        0.2002,
+        0.1635,
+        0.2379
+      ],
+      "typiclust_10_finetuned_score": 0.2433,
+      "typiclust_10_platonic_score": 0.4436,
+      "typiclust_10_regimes_covered_per_seed": [
+        7,
+        6,
+        7
+      ]
+    },
+    "theorem3_map_ablation_n10": {
+      "procrustes_rotation_only_regime_acc": 0.246,
+      "ridge_shrinkage_csls_regime_acc": 0.3
+    },
+    "zero_pair_english_to_french_transfer_n10": {
+      "paired_finetuned_en_pairs_to_fr_caption_acc": 0.2397,
+      "platonic_en_pairs_to_fr_caption_acc": 0.3349
+    }
+  },
+  "dataset_and_anchor_summary": {
+    "anchor_dim": 32,
+    "held_out_test_windows": 210,
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "lejepa_dim": 24,
+    "n_regimes": 7,
+    "regimes": [
+      "R0_Nominal_Groove",
+      "R1_Stomp_48V_BusSag_SprungFloor",
+      "R2_Push88N_5Group_Gate",
+      "R3_LowFriction_BlackIce_Slip",
+      "R4_QDD_Thermal_BackEMF_Clip",
+      "R5_ALERT_Partner_Retraction",
+      "R6_VAPS_ExtremeShove_AbortTuck"
+    ],
+    "unlabeled_train_windows": 280,
+    "unpaired_bilingual_corpus_size": 840,
+    "validation_windows": 140
+  },
+  "epistemic_demarcation": {
+    "domain_firewall": "pure_robotics_zero_quantum",
+    "human_rct_subjects_claimed": 0,
+    "networks_trained_on_paired_data": 0,
+    "physical_qpu_shots_claimed": 0,
+    "physical_robot_trials_claimed": 0,
+    "simulator_engine": "MuJoCo 4.0.1 @ 200 Hz (50 Hz control, 29-DoF Unitree G1)"
+  },
+  "lane_id": "K333",
+  "platonic_view_search": {
+    "candidates": {
+      "bad_views": {
+        "language_nuisance_max_corr": 0.1566,
+        "nuclear_norm_R_hat": 14.0856,
+        "test_regime_r1": 0.4952,
+        "test_state_r1": 0.1571,
+        "test_state_r5": 0.4952,
+        "val_reward_r1": 0.1714
+      },
+      "caption": {
+        "language_nuisance_max_corr": 0.2716,
+        "nuclear_norm_R_hat": 14.7872,
+        "test_regime_r1": 0.6,
+        "test_state_r1": 0.2714,
+        "test_state_r5": 0.2952,
+        "val_reward_r1": 0.2543
+      },
+      "imagine": {
+        "language_nuisance_max_corr": 0.0234,
+        "nuclear_norm_R_hat": 15.2879,
+        "test_regime_r1": 0.5619,
+        "test_state_r1": 0.2571,
+        "test_state_r5": 0.281,
+        "val_reward_r1": 0.3171
+      },
+      "literal": {
+        "language_nuisance_max_corr": 0.2005,
+        "nuclear_norm_R_hat": 14.1728,
+        "test_regime_r1": 0.481,
+        "test_state_r1": 0.1857,
+        "test_state_r5": 0.2048,
+        "val_reward_r1": 0.2343
+      },
+      "paraphrase": {
+        "language_nuisance_max_corr": 0.2471,
+        "nuclear_norm_R_hat": 14.2041,
+        "test_regime_r1": 0.5095,
+        "test_state_r1": 0.1905,
+        "test_state_r5": 0.2143,
+        "val_reward_r1": 0.2057
+      },
+      "report": {
+        "language_nuisance_max_corr": 0.2043,
+        "nuclear_norm_R_hat": 12.771,
+        "test_regime_r1": 0.6333,
+        "test_state_r1": 0.2,
+        "test_state_r5": 0.5238,
+        "val_reward_r1": 0.2457
+      }
+    },
+    "closed_vocabulary_prop2_check": {
+      "abs_diff": 0.0,
+      "bad_encoder_test_acc": 0.7143,
+      "embed_dim_k": 6,
+      "platonic_encoder_test_acc": 0.7143,
+      "vocab_size": 7
+    },
+    "gain_over_bad_views_pct": 85.01,
+    "selected_view_law": "imagine",
+    "spearman_val_vs_test": 0.8857
+  },
+  "primary_citation": {
+    "arxiv_id": "2611.41696v1",
+    "authors": "Randall Balestriero and Yann LeCun",
+    "published_date": "2026-11-30",
+    "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+    "url": "https://arxiv.org/abs/2611.41696v1"
+  },
+  "sha256_seal": "cdc2ec5d6a45d1e7893ebca6c06f55a7c77354cc90fce2c747e5f459629a20a2",
+  "status": "VERIFIED (PASS)",
+  "timestamp_utc": "2026-12-03T23:28:48Z",
+  "wall_clock_s": 32.99
+}
