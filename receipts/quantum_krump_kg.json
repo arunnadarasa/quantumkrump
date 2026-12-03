@@ -9,17 +9,17 @@
   },
   "metadata": {
     "name": "Quantum Krump Universal Knowledge Graph",
-    "version": "3.0.0",
-    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology, Krump street dance, anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (68/68 zero-sorry theorems), live 156-qubit IBM Heron r2 physical superconducting QPU validation (ibm_fez & ibm_kingston: 57,344 physical shots in 22.0s via Qiskit/skills), Google DeepMind Antigravity provenance-verified literature curation & two-tier citation/claim auditing, Quantinuum Helios-1E-lite trapped-ion emulation, live Moth Quantum cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot-v3 Physical AI humanoid control (KrumpAhead-CFM streaming audio, 5-group expressive gating, Contact-UAN 48V bus-sag calibration & ALERT/VAPS safety), Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production. Integrates the Quantum Picturalism Trilogy (Course Book 2021 ZX square-popping & 4-branch sure teleportation, Abdyssagin & Coecke 2026 QCM bimodal staves, and Coecke 2026 Quantum Guitar Actias FM sonification across 13 total live Moth Quantum cloud jobs).",
+    "version": "3.1.0",
+    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology across four global dance pillars (Classical Ballet, Cunningham/Forsythe Contemporary, Bharatanatyam Korvai-Tihai, and Krump Session), anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (76/76 zero-sorry theorems), live 156-qubit IBM Heron r2 physical superconducting QPU validation & Global Dance Quantum Advantage (ibm_fez & ibm_kingston: 182,272 physical shots in 64.0s across Lanes K329 & K332 via Qiskit/skills, Dyson 5,127-prototype search, 96.34% +111.5-sigma Mermin-Peres, 105x 151q depth-3 graph-state win, 85.54% 5-hop if_else stadium relay, and 102q/106q 13-hexagon loop verification), Google DeepMind Antigravity provenance-verified literature curation & two-tier citation/claim auditing, Quantinuum Helios-1E-lite trapped-ion emulation, live Moth Quantum cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot-v3 Physical AI humanoid control (KrumpAhead-CFM streaming audio, 5-group expressive gating, Contact-UAN 48V bus-sag calibration & ALERT/VAPS safety), Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production.",
     "author": "Arun Nadarasa & Dakota Simao (Twin Bad Liks / Jr Outrage)",
     "federation": "Angels of Krump Movement Federation",
     "acknowledgment": "This work was supported in part by complimentary access to Google Antigravity and Gemini 4 Argon to accelerate scientific workflows.",
-    "created_at": "2026-12-03T12:26:09.661998+00:00",
+    "created_at": "2026-12-03T14:58:00.000000+00:00",
     "license": "CC-BY-4.0 / Apache-2.0",
     "repository": "https://arunnadarasa.github.io/quantumkrump/",
     "stats": {
-      "nodes_count": 115,
-      "edges_count": 226,
+      "nodes_count": 117,
+      "edges_count": 232,
       "domains_count": 10
     }
   },
@@ -1225,6 +1225,26 @@
       "description": "Pure Physical AI 48V lithium bus-sag / viscoelastic sprung-floor calibration and partner/fall safety hierarchy on the 29-DoF Unitree G1 in 200 Hz MuJoCo 4.0.1 (Fey et al. arXiv:2610.18991v1; Li et al. arXiv:2611.22258v1; Ju et al. arXiv:2610.01397v1). Under 50.40 V -> 41.03 V 13S pack sag during STOMP spikes and 12.63 mm Kelvin-Voigt sprung-floor compression, proprioceptive stance-aligned Contact-UAN (H_mu=3 shared-motor-class history omitting root height) achieves 0.0682 rad 24-step replay RMSE, 13.90% leg torque error (-5.12% vs nominal, outperforming zero-offset and global ASAP), and 0.1350 BW GRF MAE. Across 12 Session partner passes, rank-12 ALERT softplus flow achieves 0/12 collisions (+7.51 cm clearance, 35.42 mm post-pass MPJPE vs 210.39 mm hard-clip). Across 24 extreme 250-420 N shoves (0.0% unperturbed FAR), 3-tier VAPS Continue -> capture-point BUCK Kill-Off Abort -> proximal-elbow-cage Tuck achieves 2 closed-loop abort saves (45.8% vs 37.5% binary SafeFall) and 10/24 lowest severe head impacts (N=0 physical robot trials).",
       "x": 588.0,
       "y": 886.0
+    },
+    {
+      "id": "node_global_dance_nonlocal_canon",
+      "name": "Global Dance Zero-Cue Nonlocal Canons: Mermin-Peres, 151q Graph State & Stadium Relay (Lane K332)",
+      "domain": "quantum_information",
+      "category": "Unconditional Shallow Nonlocal Coordination (QNC^0 vs NC^0)",
+      "formula": "p_{\\mathrm{MP}}^{\\mathrm{M3}} = 96.34\\%\\;(+111.5\\sigma > 8/9),\\; P_{\\mathrm{all-}21}^{151\\mathrm{q}} = 24.98\\%\\;(105.0\\times),\\; F_{\\text{5-hop}} = 0.8554 > 0.50",
+      "description": "Unconditional zero-communication ensemble coordination protocols unifying Classical Ballet (BalletCorps), Cunningham/Forsythe Contemporary (CunninghamChance), Bharatanatyam Korvai-Tihai (BharatanatyamTihai), and Krump Session via 5-line Benesh stave parities, kernel-proved in LeanKrump/DanceQuantumAdvantage.lean (Theorems 69-76; 76/76 zero-sorry theorems) and verified across 124,928 physical superconducting QPU shots in 42.0s on ibm_kingston (Jobs dc8nrqfiuias73adnj6g, dc8ns2cu51gc73d3jnig) and ibm_fez (Job dc8nsrc4hfqc73cirpp0). Twelve multiplexed 4q Mermin-Peres chains (48q/shot, strict post-barrier subsystem locality) reach 96.34% (+111.5-sigma; 94.27% raw) and 95.25% (+95.2-sigma; 92.96% raw) vs 8/9 = 88.89%; depth-3 zero-SWAP Konig 151q 2D heavy-hex graph states certify 105.0x simultaneous 21-quartet win (24.98% vs (3/4)^21 = 0.238%) and 49.7x 16-quartet win; and constant-depth d_{2Q}=2 mid-circuit if_else Z^bZ X^bX stadium relays reach F_Bell = 0.8920 (3-hop) and 0.8554 (5-hop) above 0.50 (strictly digital cueing registers; zero macroscopic bodily entanglement).",
+      "x": 884.0,
+      "y": 312.0
+    },
+    {
+      "id": "node_dyson_5127_heron_loop_utility",
+      "name": "Dyson 5,127-Prototype Search & 102q/106q 13-Hexagon Loop Verification (Lane K332)",
+      "domain": "quantum_hardware",
+      "category": "Pre-Thermal 2D Heavy-Hex Utility & Classical Spoofing Audit",
+      "formula": "\\mathcal{L}_h = \\prod_{k=0}^5 X_{b_k},\\; |\\Delta_{\\text{chips}}(\\pi/6)| = 4\\times 10^{-5},\\; \\mathrm{MAE}_{21\\mathrm{q}} = 0.0190 \\ll 0.4794_{\\text{Gibbs}}",
+      "description": "Screens 5,127 deterministic hardware-twin prototypes (#1..#5,127) at 0.0s QPU cost across 5 engineering generations on live ibm_kingston and ibm_fez calibration graphs, discovering hub-gate vs bridge-readout decoupled pruning (unlocking 13 coupled hexagons = 106q on ibm_fez and 102q on ibm_kingston), Kempe-chain exact 3-layer Konig coloring (0 SWAPs), and pulse-schedule-invariant Parameter('theta') ISA compilation. Measuring 13 commuting 6-body degree-2 Bridge-Ring topological loop operators across 15 parallel CZ layers (>800 interior non-Clifford Laban Effort gates) tracks exact 21q statevector anchors to MAE = 0.0190 (outperforming Dec-2026 small-patch thermal Gibbs arXiv:2612.04039v1 at 0.4794, truncated qiskit-addon-obp at 0.2808, gesvd 1D Snake MPS at 0.2462-0.3251, and Clifford at 0.3193) and achieves 4e-5 cross-cryostat agreement at theta=pi/6 (0.49767 on 102q ibm_kingston vs 0.49771 on 106q ibm_fez; blind pi/2 residual +0.0019).",
+      "x": 912.0,
+      "y": 388.0
     }
   ],
   "edges": [
@@ -2809,6 +2829,48 @@
       "target": "node_three_paper_suite",
       "relation": "anchored_in_standalone_robotics_preprint",
       "label": "Verified in Subsection 5.6 of krumprobot_paper.tex (Lane K331, zero non-robotics terms)"
+    },
+    {
+      "id": "e_071",
+      "source": "node_global_dance_nonlocal_canon",
+      "target": "node_lean4_ckrump",
+      "relation": "kernel_proved_in_lean4",
+      "label": "Theorems 69-76 in DanceQuantumAdvantage.lean (76/76 zero-sorry theorems)"
+    },
+    {
+      "id": "e_072",
+      "source": "node_global_dance_nonlocal_canon",
+      "target": "node_benesh_quantum_choreology",
+      "relation": "generalizes_stave_across_four_global_genres",
+      "label": "BalletCorps, CunninghamChance, BharatanatyamTihai & KrumpSession 5-line BMN canons"
+    },
+    {
+      "id": "e_073",
+      "source": "node_global_dance_nonlocal_canon",
+      "target": "node_ibm_heron_physical_qpu",
+      "relation": "verified_on_dual_156q_heron_r2",
+      "label": "96.34% (+111.5-sigma) MP, 105x 151q 3-layer graph state & 85.54% 5-hop if_else relay"
+    },
+    {
+      "id": "e_074",
+      "source": "node_dyson_5127_heron_loop_utility",
+      "target": "node_global_dance_nonlocal_canon",
+      "relation": "optimizes_zero_swap_circuits_via_5127_prototypes",
+      "label": "Dyson 5-generation twin search (0s QPU) -> Winner #5,127 Konig 3-layer ISA"
+    },
+    {
+      "id": "e_075",
+      "source": "node_dyson_5127_heron_loop_utility",
+      "target": "node_classical_ceiling_phase",
+      "relation": "benchmarks_prethermal_loop_vs_4_adversaries",
+      "label": "21q MAE 0.0190 vs 0.4794 Gibbs spoiler; 102q/106q 13-hex cross-chip delta 4e-5"
+    },
+    {
+      "id": "e_076",
+      "source": "node_dyson_5127_heron_loop_utility",
+      "target": "node_three_paper_suite",
+      "relation": "published_as_6th_standalone_preprint",
+      "label": "14-page dance_quantum_advantage_paper.pdf (Arun Nadarasa & Dakota Simao, Lane K332)"
     }
   ]
 }
