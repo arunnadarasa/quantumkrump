@@ -206,7 +206,7 @@ const BIBTEX = {
 }`,
   advantage: `@article{nadarasa2026danceadvantage,
   title   = {Global Dance Quantum Advantage: Unconditional Zero-Cue Ensemble Coordination and Pre-Thermal 2D Heavy-Hex Wavefront Verification on 156-Qubit Superconducting Processors},
-  author  = {Nadarasa, Arun and Simao, Dakota},
+  author  = {Nadarasa, Arun and Simao, Dakota and Lebe-Riot, Kemono},
   year    = {2026},
   month   = {December},
   note    = {13-page Standalone Quantum Information \\& Choreological Computing Preprint (Dyson 5,127-Prototype Search, 124,928 Physical QPU Shots across ibm_kingston \\& ibm_fez, 96.34\\% +111.5-sigma 4-Genre Mermin-Peres, 105x 151q Depth-3 Heavy-Hex Graph-State Win, Constant-Depth if_else Stadium Relay \\& 102q/106q 13-Hexagon Loop Verification)},
@@ -346,7 +346,14 @@ const PAPER_DOCS = {
     file: "downloads/dance-quantum-advantage-executive-summary.pdf",
     filename: "dance-quantum-advantage-executive-summary.pdf",
     bookmarks: [
-      { label: "p.1 Non-Technical Executive Brief", page: 1 }
+      { label: "p.1 Non-Technical Executive Brief (EN)", page: 1 }
+    ]
+  },
+  advantage_exec_fr: {
+    file: "downloads/dance-quantum-advantage-executive-summary-fr.pdf",
+    filename: "dance-quantum-advantage-executive-summary-fr.pdf",
+    bookmarks: [
+      { label: "p.1 Résumé Exécutif Non Technique (FR)", page: 1 }
     ]
   },
   advantage: {
