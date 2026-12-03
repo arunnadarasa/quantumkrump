@@ -5,17 +5,17 @@ const PREPRINTS = {
     label: "English",
     file: "downloads/quantum-krump-preprint.pdf",
     filename: "quantum-krump-preprint.pdf",
-    title: "Master Monograph (English · 74 Pages)",
+    title: "Master Monograph (English · 76 Pages)",
     abstract:
-      "Quantum Krump introduces superposition, entanglement, and phase interference through South Central LA Krump street dance, Laban Movement Analysis, 5-line Benesh Movement Notation (BMN), DisCoPy Frobenius diagrams (machine-checked across 58/58 zero-sorry theorems in Lean 4.35.0), and the 20-dancer theatrical work 11th Quantum Dimension. Verified across 37 lanes including Quantinuum Helios-1E-lite (99.41% duet fidelity; 0 physical QPU shots), sight-readable 5-line Benesh quantum choreology (6/6 Pauli octahedron bijection, 1,296/1,296 two-stave DisCoPy confluence, 140 Bell glyphs/bar at D=20), live Moth Quantum Cloud API & Tessa lattice encoding (0 SWAPs, −23.51% fake_fez DRR MAE cut, 89.54% sfwht CX cut vs. 0.051 ms super-pixel floor), exact HiGHS MILP & (w ≥ 66, k_T ≥ 45) classical ceilings, falsifiable Krump SwarmWorld collective evolution (3.64×–3.77× held-out resilience), QK-WM-v2 (88.67% Conformal ACI coverage, 3.88 Kraus SLD-QFI; N = 0 human RCT subjects), and standalone KrumpRobot + Pose2BMN/BMN2G1 (28.96× compression, 24.22 mm IK, 109.73% BMN×LMA jerk, 6/6 score edits) + KrumpFlow-CFM-v2 + Split-Chain CBF-QP (4.02 µs) + KR-WM-CEM."
+      "Quantum Krump introduces superposition, entanglement, and phase interference through South Central LA Krump street dance, Laban Movement Analysis, 5-line Benesh Movement Notation (BMN), DisCoPy Frobenius diagrams (machine-checked across 68/68 zero-sorry theorems in Lean 4.35.0), and the 20-dancer theatrical work 11th Quantum Dimension. Verified across 38 lanes including Quantinuum Helios-1E-lite (99.41% duet fidelity; 0 physical QPU shots), Quantum Picturalism & QCM/Actias trilogy (ZX square-popping SWAP, 100% 4-branch relay teleportation, Laban Space 4→8 PianoQubit completion, Bastard Spider Fusion, 0.00 dB 1Q Bloch mute vs. 17.59 dB 2Q Actias), 5-line Benesh quantum choreology (6/6 Pauli bijection, 1,296/1,296 duet confluence), 13 live Moth Quantum Cloud API jobs & Tessa lattice encoding, exact HiGHS MILP & (w ≥ 66, k_T ≥ 45) classical ceilings, Krump SwarmWorld (3.64×–3.77×), QK-WM-v2 (88.67% ACI; N = 0 human RCT subjects), and standalone KrumpRobot + Pose2BMN/BMN2G1 + KrumpFlow-CFM-v2 + Split-Chain CBF-QP (4.02 µs) + KR-WM-CEM."
   },
   fr: {
     label: "Français",
     file: "downloads/quantum-krump-preprint-fr.pdf",
     filename: "quantum-krump-preprint-fr.pdf",
-    title: "Monographie de référence (Français · 53 Pages)",
+    title: "Monographie de référence (Français · 54 Pages)",
     abstract:
-      "Quantum Krump enseigne la superposition, l'intrication et l'interférence par le Krump, l'analyse Laban (LMA), la notation Benesh à 5 lignes (BMN), les diagrammes de Frobenius DisCoPy (58/58 théorèmes sans sorry dans Lean 4.35.0) et la pièce 11th Quantum Dimension (Dakota Simao). Vérifié sur 37 voies (0 tir QPU physique) : Quantinuum Helios-1E-lite (99,41 %), choréologie Benesh (bijection de Pauli 6/6, 1 296/1 296 duos, compression G1 28,96×), 9 jobs cloud Moth Quantum API & réseau Tessa, plafonds HiGHS MILP, Krump SwarmWorld (3,64×–3,77×), QK-WM-v2 (88,67 % ACI) et KrumpRobot + CBF-QP."
+      "Quantum Krump enseigne la superposition, l'intrication et l'interférence par le Krump, l'analyse Laban (LMA), la notation Benesh à 5 lignes (BMN), les diagrammes de Frobenius DisCoPy (68/68 théorèmes sans sorry dans Lean 4.35.0) et la pièce 11th Quantum Dimension (Dakota Simao). Vérifié sur 38 voies (0 tir QPU physique) : Quantinuum Helios-1E-lite (99,41 %), trilogie Picturalisme/QCM/Actias (téléportation 4 branches 100 %, sourdine 1Q 0,0 dB vs. 17,6 dB 2Q), choréologie Benesh (bijection de Pauli 6/6, 1 296/1 296 duos, compression G1 28,96×), 13 jobs cloud Moth Quantum API & réseau Tessa, plafonds HiGHS MILP, Krump SwarmWorld (3,64×–3,77×), QK-WM-v2 (88,67 % ACI) et KrumpRobot + CBF-QP."
   },
   de: {
     label: "Deutsch",
@@ -23,47 +23,47 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-de.pdf",
     title: "Referenzmonografie (Deutsch · 59 Seiten)",
     abstract:
-      "Quantum Krump vermittelt Superposition, Verschränkung und Phaseninterferenz durch Krump Street Dance, Laban-Bewegungsanalyse (LMA), 5-Linien-Benesh-Notation (BMN), DisCoPy-Frobenius-Diagramme (58/58 sorry-freie Theoreme in Lean 4.35.0) und das Bühnenwerk 11th Quantum Dimension. Über 37 Benchmark-Lanes verifiziert (0 physische QPU-Shots): Quantinuum Helios-1E-lite (99,41 %), Benesh-Choreologie (6/6 Pauli-Bijektion, 1.296/1.296 Duett-Konfluenz, 28,96× G1-Kompression), 9 Live-Cloud-Jobs auf der Moth Quantum API & Tessa-Gitterkodierung, HiGHS MILP, Krump SwarmWorld (3,64×–3,77×), QK-WM-v2 (88,67 % ACI) und KrumpRobot + CBF-QP."
+      "Quantum Krump vermittelt Superposition, Verschränkung und Phaseninterferenz durch Krump Street Dance, Laban-Bewegungsanalyse (LMA), 5-Linien-Benesh-Notation (BMN), DisCoPy-Frobenius-Diagramme (68/68 sorry-freie Theoreme in Lean 4.35.0) und das Bühnenwerk 11th Quantum Dimension. Über 38 Benchmark-Lanes verifiziert (0 physische QPU-Shots): Quantinuum Helios-1E-lite (99,41 %), Pikturalismus/QCM/Actias-Trilogie (100 % 4-Zweig-Teleportation, 0,0 dB 1Q-Mute vs. 17,6 dB 2Q), Benesh-Choreologie (6/6 Pauli-Bijektion, 28,96× G1-Kompression), 13 Live-Cloud-Jobs auf der Moth Quantum API & Tessa-Gitterkodierung, HiGHS MILP, Krump SwarmWorld (3,64×–3,77×), QK-WM-v2 (88,67 % ACI) und KrumpRobot + CBF-QP."
   },
   nl: {
     label: "Nederlands",
     file: "downloads/quantum-krump-preprint-nl.pdf",
     filename: "quantum-krump-preprint-nl.pdf",
-    title: "Referentiemonografie (Nederlands · 56 Pagina's)",
+    title: "Referentiemonografie (Nederlands · 57 Pagina's)",
     abstract:
-      "Quantum Krump onderwijst superpositie, verstrengeling en fase-interferentie via Krump, Laban Movement Analysis (LMA), 5-lijns Benesh-bewegingsnotatie (BMN), DisCoPy-Frobenius-diagrammen (58/58 sorry-vrije stellingen in Lean 4.35.0) en het theaterwerk 11th Quantum Dimension met Dakota Simao. Gevalideerd over 37 lanes (0 fysieke QPU-shots): Quantinuum Helios-1E-lite (99,41 %), Benesh-choreologie (6/6 Pauli-bijectie, 1.296/1.296 duetten, 28,96× G1-compressie), 9 live cloud-jobs op de Moth Quantum API & Tessa-roostercodering, HiGHS MILP, Krump SwarmWorld (3,64×–3,77×), QK-WM-v2 (88,67 % ACI) en KrumpRobot + CBF-QP."
+      "Quantum Krump onderwijst superpositie, verstrengeling en fase-interferentie via Krump, Laban Movement Analysis (LMA), 5-lijns Benesh-bewegingsnotatie (BMN), DisCoPy-Frobenius-diagrammen (68/68 sorry-vrije stellingen in Lean 4.35.0) en het theaterwerk 11th Quantum Dimension met Dakota Simao. Gevalideerd over 38 lanes (0 fysieke QPU-shots): Quantinuum Helios-1E-lite (99,41 %), Picturalism/QCM/Actias-trilogie (100 % 4-taks teleportatie, 0,0 dB 1Q-mute vs. 17,6 dB 2Q), Benesh-choreologie (6/6 Pauli-bijectie, 28,96× G1-compressie), 13 live cloud-jobs op de Moth Quantum API & Tessa-roostercodering, HiGHS MILP, Krump SwarmWorld (3,64×–3,77×), QK-WM-v2 (88,67 % ACI) en KrumpRobot + CBF-QP."
   },
   ja: {
     label: "日本語",
     file: "downloads/quantum-krump-preprint-ja.pdf",
     filename: "quantum-krump-preprint-ja.pdf",
-    title: "マスター学術モノグラフ（日本語版・全64頁）",
+    title: "マスター学術モノグラフ（日本語版・全66頁）",
     abstract:
-      "『Quantum Krump』は、Krumpストリートダンス、ラバン動作解析（LMA）、5線ベネシュ舞踊記譜法（BMN）、DisCoPyフロベニウス弦図（Lean 4.35.0にて58/58個のsorryゼロ定理を機械検証）、舞台作品『11th Quantum Dimension』を通じて重ね合わせ・量子もつれ・位相干渉を体現する。全37レーン（実機QPU 0ショット）で検証済み：Quantinuum Helios-1E-lite（忠実度99.41%）、Benesh記譜法（パウリ全単射6/6、1,296/1,296合流性、G1圧縮28.96×）、Moth QuantumクラウドAPI上の9件の実行とTessa格子符号化、HiGHS MILP、Krump SwarmWorld（3.64×–3.77×）、QK-WM-v2（ACI 88.67%）、およびKrumpRobot + CBF-QP。"
+      "『Quantum Krump』は、Krumpストリートダンス、ラバン動作解析（LMA）、5線ベネシュ舞踊記譜法（BMN）、DisCoPyフロベニウス弦図（Lean 4.35.0にて68/68個のsorryゼロ定理を機械検証）、舞台作品『11th Quantum Dimension』を通じて重ね合わせ・量子もつれ・位相干渉を体現する。全38レーン（実機QPU 0ショット）で検証済み：Quantinuum Helios-1E-lite（忠実度99.41%）、量子ピクチュラリズム/QCM/Actias三部作（4分岐テレポーテーション100%、1Q無音0.0 dB 対 2Q 17.6 dB）、Benesh記譜法（パウリ全単射6/6、G1圧縮28.96×）、Moth QuantumクラウドAPI上の13件の実行とTessa格子符号化、HiGHS MILP、Krump SwarmWorld（3.64×–3.77×）、QK-WM-v2（ACI 88.67%）、およびKrumpRobot + CBF-QP。"
   },
   ko: {
     label: "한국어",
     file: "downloads/quantum-krump-preprint-ko.pdf",
     filename: "quantum-krump-preprint-ko.pdf",
-    title: "마스터 학술 모노그래프 (한국어판 · 55쪽)",
+    title: "마스터 학술 모노그래프 (한국어판 · 56쪽)",
     abstract:
-      "『Quantum Krump』는 크럼프 스트리트 댄스, 라반 동작 분석(LMA), 5선 베네시 동작 기보법(BMN), DisCoPy 프로베니우스 범주론(Lean 4.35.0 58/58개 무-sorry 정리 기계 검증)과 무대 작품 『11th Quantum Dimension』으로 중첩·얽힘·위상 간섭을 교육한다. 총 37개 레인(물리 QPU 0샷) 검증: Quantinuum Helios-1E-lite(99.41%), Benesh 기보법(파울리 전단사 6/6, 1,296/1,296 듀엣 합류성, G1 압축 28.96×), Moth Quantum 클라우드 API 9건 및 Tessa 격자 인코딩, HiGHS MILP, Krump SwarmWorld(3.64×–3.77×), QK-WM-v2(ACI 88.67%), KrumpRobot + CBF-QP."
+      "『Quantum Krump』는 크럼프 스트리트 댄스, 라반 동작 분석(LMA), 5선 베네시 동작 기보법(BMN), DisCoPy 프로베니우스 범주론(Lean 4.35.0 68/68개 무-sorry 정리 기계 검증)과 무대 작품 『11th Quantum Dimension』으로 중첩·얽힘·위상 간섭을 교육한다. 총 38개 레인(물리 QPU 0샷) 검증: Quantinuum Helios-1E-lite(99.41%), 양자 픽추럴리즘/QCM/Actias 3부작(4분기 원격전송 100%, 1Q 무음 0.0 dB 대 2Q 17.6 dB), Benesh 기보법(파울리 전단사 6/6, G1 압축 28.96×), Moth Quantum 클라우드 API 13건 및 Tessa 격자 인코딩, HiGHS MILP, Krump SwarmWorld(3.64×–3.77×), QK-WM-v2(ACI 88.67%), KrumpRobot + CBF-QP."
   },
   zh: {
     label: "中文",
     file: "downloads/quantum-krump-preprint-zh.pdf",
     filename: "quantum-krump-preprint-zh.pdf",
-    title: "完整学术专著预印本（中文版 · 52 页）",
+    title: "完整学术专著预印本（中文版 · 55 页）",
     abstract:
-      "《量子克朗普》(Quantum Krump) 结合 Krump 街舞、拉班动作分析 (LMA)、五线贝内什动作记谱法 (BMN)、DisCoPy 弗罗贝尼乌斯弦图（Lean 4.35.0 完成 58/58 条零 sorry 定理验证）与剧场作品《第 11 量子维度》，具身化讲授叠加、纠缠与干涉。跨越 37 条基准通道（0 次物理 QPU 采样）：Quantinuum Helios-1E-lite（保真度 99.41%）、Benesh 五线舞谱（泡利双射 6/6，1,296/1,296 双人舞合流，G1 压缩 28.96×）、Moth Quantum 云端 API 9 项作业与 Tessa 棋盘晶格编码、HiGHS MILP、Krump SwarmWorld（3.64×–3.77×）、QK-WM-v2（ACI 88.67%）及 KrumpRobot + CBF-QP。"
+      "《量子克朗普》(Quantum Krump) 结合 Krump 街舞、拉班动作分析 (LMA)、五线贝内什动作记谱法 (BMN)、DisCoPy 弗罗贝尼乌斯弦图（Lean 4.35.0 完成 68/68 条零 sorry 定理验证）与剧场作品《第 11 量子维度》，具身化讲授叠加、纠缠与干涉。跨越 38 条基准通道（0 次物理 QPU 采样）：Quantinuum Helios-1E-lite（保真度 99.41%）、量子图示主义/QCM/Actias 三部曲（4 分支隐形传态 100%，1Q 静音 0.0 dB 对比 2Q 17.6 dB）、Benesh 五线舞谱（泡利双射 6/6，G1 压缩 28.96×）、Moth Quantum 云端 API 13 项作业与 Tessa 棋盘晶格编码、HiGHS MILP、Krump SwarmWorld（3.64×–3.77×）、QK-WM-v2（ACI 88.67%）及 KrumpRobot + CBF-QP。"
   },
   fil: {
     label: "Filipino",
     file: "downloads/quantum-krump-preprint-fil.pdf",
     filename: "quantum-krump-preprint-fil.pdf",
-    title: "Master Preprint Monograph (Filipino · 60 Pahina)",
+    title: "Master Preprint Monograph (Filipino · 62 Pahina)",
     abstract:
-      "Itinuturo ng Quantum Krump ang superposition, entanglement, at interference sa pamamagitan ng Krump, Laban Movement Analysis, 5-line Benesh Movement Notation (BMN), DisCoPy Frobenius diagrams (58/58 zero-sorry na teorema sa Lean 4.35.0), at 11th Quantum Dimension kasama si Dakota Simao. Napatunayan sa 37 lanes (0 pisikal na QPU shots): Quantinuum Helios-1E-lite (99.41%), Benesh choreology (6/6 Pauli bijection, 1,296/1,296 duet confluence, 28.96× G1 compression), 9 live cloud jobs sa Moth Quantum API at Tessa lattice encoding, HiGHS MILP, Krump SwarmWorld (3.64×–3.77×), QK-WM-v2 (88.67% ACI), at KrumpRobot + CBF-QP."
+      "Itinuturo ng Quantum Krump ang superposition, entanglement, at interference sa pamamagitan ng Krump, Laban Movement Analysis, 5-line Benesh Movement Notation (BMN), DisCoPy Frobenius diagrams (68/68 zero-sorry na teorema sa Lean 4.35.0), at 11th Quantum Dimension kasama si Dakota Simao. Napatunayan sa 38 lanes (0 pisikal na QPU shots): Quantinuum Helios-1E-lite (99.41%), Quantum Picturalism/QCM/Actias trilogy (100% 4-branch teleportation, 0.0 dB 1Q mute vs. 17.6 dB 2Q), Benesh choreology (6/6 Pauli bijection, 28.96× G1 compression), 13 live cloud jobs sa Moth Quantum API at Tessa lattice encoding, HiGHS MILP, Krump SwarmWorld (3.64×–3.77×), QK-WM-v2 (88.67% ACI), at KrumpRobot + CBF-QP."
   },
   hi: {
     label: "हिन्दी",
@@ -71,15 +71,15 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-hi.pdf",
     title: "मुख्य शोध मोनोग्राफ (हिन्दी संस्करण · 54 पृष्ठ)",
     abstract:
-      "Quantum Krump लॉस एंजेलिस के Krump स्ट्रीट डांस, लाबान मूवमेंट एनालिसिस (LMA), 5-रेखा बेनेश गति संकेतन (BMN), DisCoPy श्रेणी सिद्धांत (Lean 4.35.0 में 58/58 शून्य-sorry प्रमेय) और 11th Quantum Dimension रंगमंच कृति के माध्यम से अध्यारोपण, उलझाव और व्यतिकरण सिखाता है। 37 बेंचमार्क लेनों (0 भौतिक QPU शॉट्स) पर सत्यापित: Quantinuum Helios-1E-lite (99.41%), Benesh कोरियोलॉजी (6/6 पाउली एकैकी संगति, 1,296/1,296 युगल संगमन, 28.96× G1 संपीड़न), Moth Quantum क्लाउड API के 9 लाइव जॉब्स व Tessa जालक एनकोडिंग, HiGHS MILP, Krump SwarmWorld (3.64×–3.77×), QK-WM-v2 (88.67% ACI) तथा KrumpRobot + CBF-QP।"
+      "Quantum Krump लॉस एंजेलिस के Krump स्ट्रीट डांस, लाबान मूवमेंट एनालिसिस (LMA), 5-रेखा बेनेश गति संकेतन (BMN), DisCoPy श्रेणी सिद्धांत (Lean 4.35.0 में 68/68 शून्य-sorry प्रमेय) और 11th Quantum Dimension रंगमंच कृति के माध्यम से अध्यारोपण, उलझाव और व्यतिकरण सिखाता है। 38 बेंचमार्क लेनों (0 भौतिक QPU शॉट्स) पर सत्यापित: Quantinuum Helios-1E-lite (99.41%), क्वांटम पिक्चरलिज़्म/QCM/Actias त्रयी (100% 4-शाखा टेलीपोर्टेशन, 0.0 dB 1Q म्यूट बनाम 17.6 dB 2Q), Benesh कोरियोलॉजी (6/6 पाउली संगति, 28.96× G1 संपीड़न), Moth Quantum क्लाउड API के 13 लाइव जॉब्स व Tessa जालक एनकोडिंग, HiGHS MILP, Krump SwarmWorld (3.64×–3.77×), QK-WM-v2 (88.67% ACI) तथा KrumpRobot + CBF-QP।"
   },
   ta: {
     label: "தமிழ்",
     file: "downloads/quantum-krump-preprint-ta.pdf",
     filename: "quantum-krump-preprint-ta.pdf",
-    title: "முதன்மை ஆராய்ச்சி நூல் (தமிழ் பதிப்பு · 65 பக்கங்கள்)",
+    title: "முதன்மை ஆராய்ச்சி நூல் (தமிழ் பதிப்பு · 67 பக்கங்கள்)",
     abstract:
-      "Quantum Krump என்பது Krump நடனம், லாபன் இயக்கப் பகுப்பாய்வு (LMA), 5-கோடு பெனேஷ் இயக்கக் குறியீட்டியல் (BMN), DisCoPy வகைமைக் கோட்பாடு (Lean 4.35.0 இல் 58/58 பூஜ்ஜிய-sorry தேற்றங்கள்) மற்றும் 11th Quantum Dimension நாடக ஆக்கத்தின் வழி மேற்பொருந்துதல், பிணைப்பு, குறுக்கீடு ஆகியவற்றைக் கற்பிக்கிறது. 37 தடங்களில் (0 இயற்பியல் QPU ஷாட்கள்) சரிபார்க்கப்பட்டது: Quantinuum Helios-1E-lite (99.41%), Benesh குறியீட்டியல் (6/6 பௌலி இருவழி, 1,296/1,296 இரட்டையர் ஒருங்கமைவு, 28.96× G1 சுருக்கம்), நேரடி Moth Quantum கிளவுட் API 9 பணிகள் & Tessa கட்டக் குறியீட்டாக்கம், HiGHS MILP, Krump SwarmWorld (3.64×–3.77×), QK-WM-v2 (88.67% ACI) மற்றும் KrumpRobot + CBF-QP."
+      "Quantum Krump என்பது Krump நடனம், லாபன் இயக்கப் பகுப்பாய்வு (LMA), 5-கோடு பெனேஷ் இயக்கக் குறியீட்டியல் (BMN), DisCoPy வகைமைக் கோட்பாடு (Lean 4.35.0 இல் 68/68 பூஜ்ஜிய-sorry தேற்றங்கள்) மற்றும் 11th Quantum Dimension நாடக ஆக்கத்தின் வழி மேற்பொருந்துதல், பிணைப்பு, குறுக்கீடு ஆகியவற்றைக் கற்பிக்கிறது. 38 தடங்களில் (0 இயற்பியல் QPU ஷாட்கள்) சரிபார்க்கப்பட்டது: Quantinuum Helios-1E-lite (99.41%), சித்திரவியல்/QCM/Actias முத்தொகுப்பு (100% 4-கிளை தொலைஇடமாற்றம், 0.0 dB 1Q மௌனம் எதிர் 17.6 dB 2Q), Benesh குறியீட்டியல் (6/6 பௌலி இருவழி, 28.96× G1 சுருக்கம்), நேரடி Moth Quantum கிளவுட் API 13 பணிகள் & Tessa கட்டக் குறியீட்டாக்கம், HiGHS MILP, Krump SwarmWorld (3.64×–3.77×), QK-WM-v2 (88.67% ACI) மற்றும் KrumpRobot + CBF-QP."
   }
 };
 
@@ -201,7 +201,7 @@ const BIBTEX = {
   author  = {Nadarasa, Arun and Simao, Dakota},
   year    = {2026},
   month   = {November},
-  note    = {74-page Master Reference Monograph in 10 languages; Lean 4.35.0 (58/58 zero-sorry), 5-Line Benesh Movement Notation (BMN), Quantinuum Nexus Helios-1E-lite, Live Moth Quantum API \\& Tessa Lattice Encoding, HiGHS MILP \\& (w, k_T) Classical Ceiling, Krump SwarmWorld, DisCoPy, TypeSafe Jev 1.14, QK-WM-v2, AlphaGenome 2, Modal Cloud, and KrumpRobot},
+  note    = {Master Reference Monograph in 10 languages; Lean 4.35.0 (68/68 zero-sorry), Quantum Picturalism \\& QCM/Actias Trilogy, 5-Line Benesh Movement Notation (BMN), Quantinuum Nexus Helios-1E-lite, 13 Live Moth Quantum API \\& Tessa Lattice Jobs, HiGHS MILP \\& (w, k_T) Classical Ceiling, Krump SwarmWorld, DisCoPy, TypeSafe Jev 1.14, QK-WM-v2, AlphaGenome 2, Modal Cloud, and KrumpRobot},
   url     = {https://arunnadarasa.github.io/quantumkrump/downloads/quantum-krump-preprint.pdf}
 }`,
   category: `@article{nadarasa2026functorialkrump,
@@ -209,7 +209,7 @@ const BIBTEX = {
   author  = {Nadarasa, Arun and Simao, Dakota},
   year    = {2026},
   month   = {November},
-  note    = {20-page Standalone Applied Category Theory Preprint (Lean 4.35.0 58/58 zero-sorry formal proof, 5-Line Benesh Quantum Choreology, Tessa Lattice Encoding \\& Moth Cloud API, HiGHS MILP D=2..32 \\& 2D (w, k_T) Classical Ceiling)},
+  note    = {Standalone Applied Category Theory Preprint (Lean 4.35.0 68/68 zero-sorry formal proof, Quantum Picturalism \\& QCM/Actias Trilogy, 5-Line Benesh Quantum Choreology, Tessa Lattice Encoding \\& Moth Cloud API, HiGHS MILP D=2..32 \\& 2D (w, k_T) Classical Ceiling)},
   url     = {https://arunnadarasa.github.io/quantumkrump/downloads/categorical-krump-choreography-paper.pdf}
 }`,
   swarmworld: `@article{nadarasa2026swarmworld,
@@ -342,7 +342,7 @@ const PAPER_DOCS = {
       { label: "p.3 CatKS & Yoneda", page: 3 },
       { label: "p.5 Delooped C_Krump", page: 5 },
       { label: "p.7 Dual-Channel Theorem", page: 7 },
-      { label: "p.10 Stage & Lean 4 (58/58)", page: 10 },
+      { label: "p.10 Stage & Lean 4 (68/68)", page: 10 },
       { label: "p.14 Tessa & Benesh Stave", page: 14 },
       { label: "p.18 References", page: 18 }
     ]
@@ -1471,7 +1471,7 @@ function initBeneshSightReader() {
       `<span style="color:var(--signal);font-weight:700">Lane K327 · Quantum Choreology (C_BMN×LMA → FHilb)</span>\n` +
       `Bloch State : |ψ⟩ = ${c0}|0⟩ + e^(i·${effPhi}°)·${s1}|1⟩  (θ=${base.thetaDeg}°, φ=${effPhi}°)\n` +
       `Operator    : ${base.discopy}  ·  ${base.pauli}\n` +
-      `Guarantees  : 58/58 Lean 4 theorems · 1,296/1,296 duet confluence · 0 physical QPU shots`;
+      `Guarantees  : 68/68 Lean 4 theorems · 1,296/1,296 duet confluence · 0 physical QPU shots`;
 
     rbBox.innerHTML =
       `<span style="color:var(--amber);font-weight:700">Lane K326 · Pure-Robotics Unitree G1 (BMN2G1 + CBF-QP)</span>\n` +
@@ -3823,10 +3823,325 @@ function initWorldModelCharts() {
     instances.push(ch);
   }
 
+  // 14. Lane K328: Quantum Picturalism Trilogy — Local Bloch Mute (0 dB) vs 2Q Actias-2Q Separation
+  const elQcm = document.getElementById("echart-wm-qcm");
+  if (elQcm) {
+    const ch = window.echarts.init(elQcm, null, { renderer: "canvas" });
+    ch.setOption({
+      backgroundColor: "transparent",
+      textStyle: baseTextStyle,
+      tooltip: { ...baseTooltip, axisPointer: { type: "shadow" } },
+      legend: { top: 4, textStyle: { color: "#d8ebe8", fontSize: 9.2 }, itemWidth: 11, itemHeight: 8 },
+      grid: { top: 44, right: 20, bottom: 42, left: 52 },
+      xAxis: {
+        type: "category",
+        axisLabel: { color: "#d8ebe8", fontSize: 9.2, interval: 0 },
+        axisLine: { lineStyle: { color: "rgba(158,183,180,0.28)" } },
+        data: ["Φ+ / Φ−", "Φ+ / Ψ+", "Φ+ / Ψ−", "Φ− / Ψ+", "Φ− / Ψ−", "Ψ+ / Ψ−"]
+      },
+      yAxis: {
+        type: "value",
+        name: "Spectral Sep. (dB)",
+        min: 0,
+        max: 25,
+        nameTextStyle: { color: "#9eb7b4", fontSize: 10 },
+        splitLine: { lineStyle: { color: "rgba(158,183,180,0.1)", type: "dashed" } }
+      },
+      series: [
+        {
+          name: "1Q Local Bloch Actias (r_A = 0 Mute Null)",
+          type: "bar",
+          barWidth: "28%",
+          itemStyle: { color: "#f06a3b", borderRadius: [3, 3, 0, 0] },
+          data: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+        },
+        {
+          name: "2Q Correlator-Coupled Actias-2Q (<XX>,<YY>,<ZZ>)",
+          type: "bar",
+          barWidth: "28%",
+          itemStyle: { color: "#38d6c4", borderRadius: [3, 3, 0, 0] },
+          data: [13.76, 20.80, 17.63, 20.86, 17.20, 15.29]
+        }
+      ]
+    });
+    instances.push(ch);
+  }
+
   if (window.ResizeObserver && instances.length) {
     const ro = new ResizeObserver(() => instances.forEach((ch) => ch.resize()));
     ro.observe(grid);
   }
+}
+
+function initQPictActiasStudio() {
+  const svg = document.getElementById("qpict-stave-svg");
+  const readout = document.getElementById("qpict-readout");
+  const stateSel = document.getElementById("qpict-state-select");
+  const modeSel = document.getElementById("qpict-mode-select");
+  const etaSlider = document.getElementById("qpict-eta-slider");
+  const etaVal = document.getElementById("qpict-eta-val");
+  const playBtn = document.getElementById("qpict-play-btn");
+  const relayBtn = document.getElementById("qpict-relay-btn");
+  if (!svg || !readout || !stateSel || !modeSel || !etaSlider) return;
+
+  const STATES = {
+    "Phi+":   { label: "Quantum Cup |Φ+⟩", xx:  1, yy: -1, zz:  1, kind: "bell" },
+    "Phi-":   { label: "Quantum Bell |Φ−⟩", xx: -1, yy:  1, zz:  1, kind: "bell" },
+    "Psi+":   { label: "Quantum Bell |Ψ+⟩", xx:  1, yy:  1, zz: -1, kind: "bell" },
+    "Psi-":   { label: "Quantum Singlet |Ψ−⟩", xx: -1, yy: -1, zz: -1, kind: "bell" },
+    "CZpp":   { label: "QCM H-Bridged CZ|++⟩", xx: 0, yy: 0, zz: 0, zx: 1, xz: 1, kind: "cz" },
+    "OrdCup": { label: "Course Book Ordinary Cup", xx: 0, yy: 0, zz: 1, kind: "classical" }
+  };
+
+  let audioCtx = null;
+  let lastCollapse = null;
+  let lastRelay = { bZ: 0, bX: 0, gate: "I (Groove Hold)", branchKet: "|Φ+⟩" };
+
+  function ensureAudio() {
+    const Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return null;
+    if (!audioCtx) audioCtx = new Ctx();
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    return audioCtx;
+  }
+
+  function makeBitCrusherCurve(bits) {
+    const n = 4096;
+    const curve = new Float32Array(n);
+    const levels = Math.max(4, Math.pow(2, bits));
+    for (let i = 0; i < n; i++) {
+      const x = (i * 2) / (n - 1) - 1;
+      curve[i] = Math.round(x * levels) / levels;
+    }
+    return curve;
+  }
+
+  function playActiasPhrase(collapsedPost) {
+    const ctx = ensureAudio();
+    if (!ctx) return;
+    const st = STATES[stateSel.value] || STATES["Phi+"];
+    const is2Q = modeSel.value === "2q";
+    const eta = parseFloat(etaSlider.value || "1.0");
+    const now = ctx.currentTime;
+    const dur = 0.62;
+
+    // Pre-measurement local Bloch vector is (0,0,0) across all entangled Bell/CZ states!
+    let rx = 0, ry = 0, rz = 0;
+    if (collapsedPost) {
+      rx = collapsedPost.rx * eta;
+      ry = collapsedPost.ry * eta;
+      rz = collapsedPost.rz;
+    }
+    const cxx = is2Q ? (st.xx || 0) * eta : 0;
+    const cyy = is2Q ? (st.yy || 0) * eta : 0;
+    const czz = is2Q ? (st.zz || 0) : 0;
+
+    const f0 = collapsedPost ? (collapsedPost.outBit ? 195.998 : 146.832) : 146.832;
+    const p1 = 0.5 * (1 - rz);
+    const op2Ratio = 2.0 + 1.45 * rx + 0.72 * cxx;
+    const op2GainHz = f0 * (0.65 + 2.2 * p1 + 1.2 * Math.abs(rx) + (is2Q ? 1.35 * (1 - czz) : 0));
+    const op3Ratio = 3.0 + 1.25 * ry + 0.95 * cyy;
+    const op3GainHz = f0 * (0.35 + 1.7 * Math.abs(ry) + (is2Q ? 1.15 * (1 + cyy) * 0.5 : 0));
+
+    const osc1 = ctx.createOscillator();
+    const osc2 = ctx.createOscillator();
+    const osc3 = ctx.createOscillator();
+    const g2 = ctx.createGain();
+    const g3 = ctx.createGain();
+    const shaper = ctx.createWaveShaper();
+    const env = ctx.createGain();
+
+    osc1.type = "sine";
+    osc2.type = "sine";
+    osc3.type = is2Q && czz < 0 ? "triangle" : "sine";
+    osc1.frequency.setValueAtTime(f0, now);
+    osc2.frequency.setValueAtTime(f0 * op2Ratio, now);
+    osc3.frequency.setValueAtTime(f0 * op3Ratio, now);
+    g2.gain.setValueAtTime(op2GainHz, now);
+    g3.gain.setValueAtTime(op3GainHz, now);
+
+    const bits = Math.max(4.5, 13.5 - 7.0 * p1 - (is2Q && czz < 0 ? 2.5 : 0));
+    shaper.curve = makeBitCrusherCurve(bits);
+    env.gain.setValueAtTime(0.001, now);
+    env.gain.linearRampToValueAtTime(0.24, now + 0.018);
+    env.gain.exponentialRampToValueAtTime(0.0008, now + dur);
+
+    osc3.connect(g3);
+    g3.connect(osc2.frequency);
+    osc2.connect(g2);
+    g2.connect(osc1.frequency);
+    osc1.connect(shaper);
+    shaper.connect(env);
+    env.connect(ctx.destination);
+
+    osc3.start(now);
+    osc2.start(now);
+    osc1.start(now);
+    osc3.stop(now + dur);
+    osc2.stop(now + dur);
+    osc1.stop(now + dur);
+  }
+
+  function triggerStomp(basis) {
+    const stKey = stateSel.value;
+    const st = STATES[stKey] || STATES["Phi+"];
+    const bA = Math.random() < 0.5 ? 0 : 1;
+    let bB = bA;
+    let partnerState = "";
+    let lmaAction = "";
+    let bmnGlyph = "";
+    let rx = 0, ry = 0, rz = 0;
+
+    if (stKey === "OrdCup") {
+      if (basis === "Z") {
+        bB = bA;
+        partnerState = bB === 0 ? "|0⟩ (Classical Shared Coin = 0)" : "|1⟩ (Classical Shared Coin = 1)";
+        lmaAction = bB === 0 ? "Glide (Light·Sustained·Direct)" : "Punch (Strong·Sudden·Direct)";
+        bmnGlyph = bB === 0 ? "Line 5 Headtop • (LIVE)" : "Line 1 Floor • (BUCK)";
+        rz = bB === 0 ? 1 : -1;
+      } else {
+        bB = Math.random() < 0.5 ? 0 : 1;
+        partnerState = "50/50 Uncorrelated Noise ⊥ (Leg-Chop Erasure!)";
+        lmaAction = "Mixed Classical Coin — Fails X/Y Entanglement Test!";
+        bmnGlyph = "Line 3 Waist ? (⟨XX⟩ = ⟨YY⟩ = 0.00)";
+      }
+    } else if (stKey === "CZpp") {
+      if (basis === "Z") {
+        bB = bA;
+        partnerState = bA === 0 ? "|+⟩ (H-Swapped Soft Effort!)" : "|−⟩ (H-Swapped Strong Effort!)";
+        lmaAction = bA === 0 ? "Dab (Soft·Fast·Direct)" : "Press (Strong·Slow·Direct)";
+        bmnGlyph = bA === 0 ? "Line 3 Waist | (Anterior +X)" : "Line 3 Waist — (Posterior −X)";
+        rx = bA === 0 ? 1 : -1;
+      } else {
+        bB = bA;
+        partnerState = bA === 0 ? "|0⟩ (H-Swapped Slow Tempo!)" : "|1⟩ (H-Swapped Fast Tempo!)";
+        lmaAction = bA === 0 ? "Float (Light·Sustained·Indirect)" : "Slash (Strong·Sudden·Indirect)";
+        bmnGlyph = bA === 0 ? "Line 5 Headtop • (LIVE)" : "Line 1 Floor • (BUCK)";
+        rz = bA === 0 ? 1 : -1;
+      }
+    } else {
+      if (basis === "Z") {
+        bB = st.zz > 0 ? bA : 1 - bA;
+        partnerState = bB === 0 ? "|0⟩ (LIVE +Z)" : "|1⟩ (BUCK −Z)";
+        lmaAction = bB === 0 ? "Glide (Soft·Slow·Direct)" : "Punch (Strong·Fast·Direct)";
+        bmnGlyph = bB === 0 ? "Line 5 Headtop •" : "Line 1 Floor •";
+        rz = bB === 0 ? 1 : -1;
+      } else if (basis === "X") {
+        bB = st.xx > 0 ? bA : 1 - bA;
+        partnerState = bB === 0 ? "|+⟩ (Anterior +X)" : "|−⟩ (Posterior −X)";
+        lmaAction = bB === 0 ? "Dab (Light·Sudden·Direct)" : "Press (Strong·Sustained·Direct)";
+        bmnGlyph = bB === 0 ? "Line 3 Waist |" : "Line 3 Waist —";
+        rx = bB === 0 ? 1 : -1;
+      } else {
+        // Conjugate-transpose rule: <+i|_A |Phi+> = s2 |-i>_B (since <YY> = -1 on |Phi+>)
+        bB = st.yy > 0 ? bA : 1 - bA;
+        partnerState = bB === 0 ? "|+i⟩ (Left Coronal +Y)" : "|−i⟩ (Right Coronal −Y)";
+        lmaAction = bB === 0 ? "Float (Light·Sustained·Indirect)" : "Wring (Strong·Sustained·Indirect)";
+        bmnGlyph = bB === 0 ? "Line 3 Waist •L (Indirect Space)" : "Line 3 Waist •R (Indirect Space)";
+        ry = bB === 0 ? 1 : -1;
+      }
+    }
+
+    lastCollapse = { basis, bA, bB, outBit: bB, partnerState, lmaAction, bmnGlyph, rx, ry, rz };
+    renderStudio();
+    playActiasPhrase(lastCollapse);
+  }
+
+  function rollRelayLottery() {
+    const bZ = Math.random() < 0.5 ? 0 : 1;
+    const bX = Math.random() < 0.5 ? 0 : 1;
+    const map = {
+      "00": { gate: "I (Groove Hold — No Flip Needed)", branchKet: "|Φ+⟩" },
+      "01": { gate: "JAB (Pauli-X Bit-Flip Recovery)", branchKet: "|Ψ+⟩" },
+      "10": { gate: "CHEST POP (Pauli-Z Phase Recovery)", branchKet: "|Φ−⟩" },
+      "11": { gate: "JAB ∘ CHEST POP ((Z·X)† = X·Z Recovery!)", branchKet: "|Ψ−⟩" }
+    };
+    const info = map[`${bZ}${bX}`];
+    lastRelay = { bZ, bX, gate: info.gate, branchKet: info.branchKet };
+    renderStudio();
+    playActiasPhrase({ outBit: bX, rx: bX ? -0.6 : 0.6, ry: bZ ? -0.5 : 0.5, rz: bZ ? -0.4 : 0.4 });
+  }
+
+  function renderStudio() {
+    const stKey = stateSel.value;
+    const st = STATES[stKey] || STATES["Phi+"];
+    const is2Q = modeSel.value === "2q";
+    const eta = parseFloat(etaSlider.value || "1.0");
+    if (etaVal) etaVal.textContent = eta.toFixed(2);
+
+    const wireColor = stKey === "OrdCup" ? "#9eb7b4" : "#38d6c4";
+    const bridgeDash = stKey === "OrdCup" ? 'stroke-dasharray="5,4"' : "";
+    const colText = lastCollapse
+      ? `STOMP(${lastCollapse.basis}) = ${lastCollapse.bA} → ${lastCollapse.bmnGlyph}`
+      : "Pre-Measurement Superposition (Thick Quantum Wire)";
+
+    let staveLines = "";
+    for (let i = 0; i < 5; i++) {
+      const y = 104 + i * 13;
+      staveLines += `<line x1="88" y1="${y}" x2="520" y2="${y}" stroke="rgba(158,183,180,0.32)" stroke-width="1" />`;
+    }
+
+    svg.innerHTML =
+      `<rect x="10" y="12" width="524" height="174" rx="8" fill="#102024" stroke="rgba(56,214,196,0.22)" />` +
+      `<text x="22" y="32" fill="#38d6c4" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">Stave 1 · Quantum Guitar / Moth Actias ("BOB5" 3-Op FM)</text>` +
+      `<line x1="88" y1="54" x2="520" y2="54" stroke="${wireColor}" stroke-width="${lastCollapse ? 2 : 4.5}" />` +
+      `<circle cx="152" cy="54" r="9" fill="#10b981" stroke="#eef7f5" stroke-width="1.5" />` +
+      `<text x="152" y="58" fill="#061417" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" text-anchor="middle">Z</text>` +
+      `<line x1="152" y1="63" x2="210" y2="122" stroke="${wireColor}" stroke-width="3" ${bridgeDash} />` +
+      (stKey === "CZpp"
+        ? `<rect x="173" y="84" width="16" height="16" rx="3" fill="#f4ae42" /><text x="181" y="96" fill="#102024" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" text-anchor="middle">H</text>`
+        : "") +
+      `<circle cx="318" cy="54" r="10" fill="${lastCollapse ? "#f06a3b" : "#1e3a40"}" stroke="#f4ae42" stroke-width="1.6" />` +
+      `<text x="318" y="58" fill="#eef7f5" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" text-anchor="middle">${lastCollapse ? lastCollapse.basis : "M"}</text>` +
+      (lastCollapse
+        ? `<path d="M 318 64 C 335 95, 360 105, 386 128" fill="none" stroke="#f4ae42" stroke-width="2" stroke-dasharray="4,3" />` +
+          `<text x="396" y="96" fill="#f4ae42" font-family="JetBrains Mono, monospace" font-size="9.2">Bastard Spider Wire</text>`
+        : "") +
+      `<text x="22" y="94" fill="#f4ae42" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">Stave 2 · 5-Line Benesh + Laban Full-Bloch Krump Stave</text>` +
+      staveLines +
+      `<circle cx="210" cy="130" r="9" fill="#10b981" stroke="#eef7f5" stroke-width="1.5" />` +
+      `<text x="210" y="134" fill="#061417" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" text-anchor="middle">Z</text>` +
+      `<circle cx="392" cy="${lastCollapse ? (lastCollapse.rz > 0 ? 104 : lastCollapse.rz < 0 ? 156 : 130) : 130}" r="7" fill="#f4ae42" />` +
+      `<text x="296" y="176" fill="#d8ebe8" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle">${colText}</text>` +
+      `<rect x="546" y="12" width="264" height="174" rx="8" fill="#102024" stroke="rgba(244,174,66,0.28)" />` +
+      `<text x="558" y="32" fill="#f4ae42" font-family="JetBrains Mono, monospace" font-size="10.2" font-weight="700">3-Dancer Session Relay (Ch. 2.5)</text>` +
+      `<text x="558" y="54" fill="#d8ebe8" font-family="JetBrains Mono, monospace" font-size="9.5">Lottery Outcome : (${lastRelay.bZ}, ${lastRelay.bX}) → ${lastRelay.branchKet}</text>` +
+      `<text x="558" y="74" fill="#38d6c4" font-family="JetBrains Mono, monospace" font-size="9.2">Telephone Wire  : (Z^bZ X^bX)†</text>` +
+      `<text x="558" y="94" fill="#eef7f5" font-family="JetBrains Mono, monospace" font-size="9.0">${lastRelay.gate.slice(0, 33)}</text>` +
+      `<text x="558" y="120" fill="#9eb7b4" font-family="JetBrains Mono, monospace" font-size="9.0">• Maybe-Box Cap : 25.0% post-select</text>` +
+      `<text x="558" y="138" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="700">• Sure-Diagram  : 100.0% (F = 1.0000)</text>` +
+      `<text x="558" y="162" fill="#9eb7b4" font-family="JetBrains Mono, monospace" font-size="8.8">ZX Square-Pop: CX₁₂·CX₂₁·CX₁₂ = SWAP</text>`;
+
+    const muteNote =
+      !is2Q && st.kind !== "classical"
+        ? "CANDID NULL ACTIVE: 1Q Local Bloch r_A = (0,0,0) (ρ_A = I₂/2 Quantum Noise) → 0.00 dB difference across all 4 Bell states!"
+        : is2Q && st.kind === "bell"
+          ? `2Q Correlator Coupling Active: (⟨XX⟩=${st.xx}, ⟨YY⟩=${st.yy}, ⟨ZZ⟩=${st.zz}) → 13.76–20.86 dB pairwise Bell separation`
+          : stKey === "OrdCup"
+            ? "Course Book Ordinary Cup: matches ⟨ZZ⟩ = +1, but ⟨XX⟩ = ⟨YY⟩ = 0 (fails complementary X/Y tests; S_CHSH ≤ 2.0)"
+            : "QCM H-Bridged CZ|++⟩: Performer 1 Tempo Z-measurement swaps onto Performer 2 Effort X-eigenstate H|b⟩";
+
+    readout.textContent =
+      `State: ${st.label}  |  Q-vs-C Pedal η = ${eta.toFixed(2)}  |  Lean 4.35.0: 68/68 zero-sorry theorems\n` +
+      `Audio: ${muteNote}\n` +
+      (lastCollapse
+        ? `Collapse: STOMP_${lastCollapse.basis} → outcome ${lastCollapse.bA} | Dancer B → ${lastCollapse.partnerState} | LMA (8-State): ${lastCollapse.lmaAction}`
+        : `Collapse: Click ⚡ STOMP Z / X / Y above to trigger Bastard Spider Fusion & full-Bloch (4→8) Laban Space readout.`);
+  }
+
+  stateSel.addEventListener("change", () => {
+    lastCollapse = null;
+    renderStudio();
+  });
+  modeSel.addEventListener("change", () => renderStudio());
+  etaSlider.addEventListener("input", () => renderStudio());
+  if (playBtn) playBtn.addEventListener("click", () => playActiasPhrase(lastCollapse));
+  if (relayBtn) relayBtn.addEventListener("click", () => rollRelayLottery());
+  document.querySelectorAll("[data-qpict-stomp]").forEach((btn) => {
+    btn.addEventListener("click", () => triggerStomp(btn.getAttribute("data-qpict-stomp") || "Z"));
+  });
+
+  renderStudio();
 }
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -3836,6 +4151,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initLkqMapper();
   initBeneshSightReader();
   initDiscopyStepper();
+  initQPictActiasStudio();
   initKrumpRobotTimeline();
   initWorldModels();
   initWorldModelCharts();

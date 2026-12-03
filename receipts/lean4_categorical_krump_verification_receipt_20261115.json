@@ -1,8 +1,8 @@
 {
-  "benchmark": "Lane K319 \u2014 Machine-Checked Lean 4.35.0 Formal Verification of CatKS, C_Krump(Theta), FHilb Semantics, Stage QUBO, Tessa Lattice & Benesh 5-Line Choreology",
+  "benchmark": "Lane K319 \u2014 Machine-Checked Lean 4.35.0 Formal Verification of CatKS, C_Krump(Theta), FHilb Semantics, Stage QUBO, Tessa Lattice, Benesh 5-Line Choreology & Quantum Picturalism Trilogy",
   "audit_gate": "G_Lean4_Categorical_Krump_Formal_Proof",
   "status": "VERIFIED (PASS)",
-  "timestamp_utc": "2026-11-28T09:32:00Z",
+  "timestamp_utc": "2026-12-02T23:16:00Z",
   "toolchain": {
     "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
     "lake_version": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
@@ -10,13 +10,13 @@
     "external_dependencies": "None (100% self-contained core Lean 4.35.0 + native Lean.Grind.CommRing)"
   },
   "hygiene_summary": {
-    "lean_source_files": 8,
-    "total_lines_of_lean": 1725,
+    "lean_source_files": 9,
+    "total_lines_of_lean": 2272,
     "sorry_count": 0,
     "admit_count": 0,
     "custom_axiom_count": 0,
     "native_decide_count": 0,
-    "verified_theorems_count": 58,
+    "verified_theorems_count": 68,
     "strictly_axiom_free_theorems": 12,
     "allowed_standard_foundation_axioms": [
       "Classical.choice",
@@ -30,14 +30,15 @@
     "formal/LeanKrump/LeanKrump/CatKS.lean": "2a7918f250d6b786184b20af9e05e579b2f4c346801bee7150e0f3589183e88d",
     "formal/LeanKrump/LeanKrump/HilbertSemantics.lean": "3acf150ebf46562919b4126f7775731168bd62528d227e7bfb8a03039b432bed",
     "formal/LeanKrump/LeanKrump/Monoidal.lean": "9bdc146eb2eb948b25255d3addb3ed7f8e81688952c9c3284dffcaaebfd9a363",
+    "formal/LeanKrump/LeanKrump/QuantumPicturalismMusic.lean": "db83216704e7cbcbc55e4d51dbbe3d731c71d0f285e029b4c19f616f484f73ad",
     "formal/LeanKrump/LeanKrump/StageQUBO.lean": "24d341e89a48c8bdfa71bdf947080ae2a684763ae4e4a724b92600daba9cc6b0",
     "formal/LeanKrump/LeanKrump/TessaEncoding.lean": "7a411a0058e770dd1c1c57bddc40981f847ed79c4756e428d87d4e40a3d9bc20",
-    "formal/LeanKrump/LeanKrump.lean": "9e7d60b34cd1cae744098b7d60eb6bcf81ab95aa79812cc487c7a216bb230635",
-    "formal/LeanKrump/Main.lean": "bf79ba54f60e988553e59c6fef45608a2b519f5d19b776e1768cd1383e3b3e6d"
+    "formal/LeanKrump/LeanKrump.lean": "ec1797f926af9c7cfe40bda71c7c7279d8acff55c63c775275182ff45074be10",
+    "formal/LeanKrump/Main.lean": "1131e8ba7c990384963f13158eb3910a28625d93126a4ee8924a94fa7bcbc8d4"
   },
   "audit_executable_stdout": [
     "===================================================================",
-    "LeanKrump v1.2.0 \u2014 Lean 4.35.0 Kernel Formal Verification Audit",
+    "LeanKrump v1.3.0 \u2014 Lean 4.35.0 Kernel Formal Verification Audit",
     "===================================================================",
     "1. CatKS Yoneda L=4 Totals : (1, 11, 10, 11, 1, 8)",
     "2. CatKS Extended Totals   : (5, 72, 58, 68, 5, 42)",
@@ -46,7 +47,8 @@
     "5. Stage QUBO Rosenberg    : Prop 5.1 Zero-Set, Spectral Gap >= 1, and HUBO->QUBO Ground-State Preservation KERNEL-VERIFIED",
     "6. Tessa Bipartite Lattice : Gray-Code, sfwht Orthogonality, Konig 4-Color, Prop. 1 Trace & Constellation Scale-Invariance KERNEL-VERIFIED",
     "7. Benesh 5-Line Choreology: Sagittal/Mirror Klein-4, Pauli Octahedron Bijection, CatKS Injectivity & Duet Score Interchange KERNEL-VERIFIED",
-    "STATUS: ALL 58 THEOREMS VERIFIED BY LEAN 4 KERNEL (ZERO UNPROVED OBLIGATIONS)"
+    "8. Picturalism & QCM Music : Square-Pop 3-CNOT=SWAP, 4-Branch Sure Teleportation, Sure-Box CPTP, Bastard Spider & Bloch Mute KERNEL-VERIFIED",
+    "STATUS: ALL 68 THEOREMS VERIFIED BY LEAN 4 KERNEL (ZERO UNPROVED OBLIGATIONS)"
   ],
   "verified_theorems": [
     {
@@ -478,9 +480,79 @@
       "lean_identifier": "LeanKrump.BeneshNotation.thm_bmn_polyphonic_duet_interchange",
       "paper_correspondence": "Section 6.3 / BMN: Stacked Two-Stave Polyphonic Duet Bifunctorial Interchange Law",
       "kernel_axioms": []
+    },
+    {
+      "lean_identifier": "LeanKrump.QuantumPicturalismMusic.thm_qpict_hopf_leg_chopping_and_complementarity",
+      "paper_correspondence": "Section 6.4 / QPict Chs. 2, 4: Two-Leg Hopf Cancellation & Complementary Leg-Chop Quantum Uncertainty",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.QuantumPicturalismMusic.thm_qpict_square_popping_3cnot_swap",
+      "paper_correspondence": "Section 6.4 / QPict Ch. 5: ZX Square-Popping Bialgebra, 3-CNOT = SWAP & Phase-Gadget Extraction",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.QuantumPicturalismMusic.thm_qpict_teleportation_4branch_sure_diagram",
+      "paper_correspondence": "Section 6.4 / QPict Secs. 2.4-2.5: 4-Branch Sure-Diagram Feedforward Teleportation & 1-Bit Quantum Test Computing",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.QuantumPicturalismMusic.thm_qpict_sure_box_causality_and_cup_separation",
+      "paper_correspondence": "Section 6.4 / QPict Chs. 1, 3, 4: Causal Sure-Boxes, Ordinary vs. Quantum Cup Separation & Skewed Transpose vs. Adjoint",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.QuantumPicturalismMusic.thm_qcm_piano_half_qubit_lma_completion",
+      "paper_correspondence": "Section 6.4 / QCM Sec. 9.2: Laban Space Completion of PianoHalfQubit onto All 8 Basic Effort Actions",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.QuantumPicturalismMusic.thm_qcm_logical_tilt_invariance",
+      "paper_correspondence": "Section 6.4 / QCM Sec. 6: Logical Tilt Invariance Across Phase-Decorated Z-Z and Hadamard-Bridged CZ Bridges",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.QuantumPicturalismMusic.thm_qcm_noncommuting_tilt_order_witness",
+      "paper_correspondence": "Section 6.4 / QCM Sec. 6: Non-Commuting Sequential Z/X Tilt Order Witness",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.QuantumPicturalismMusic.thm_qcm_bastard_spider_fusion_and_h_swap",
+      "paper_correspondence": "Section 6.4 / QCM Sec. 8 & Guitar Sec. 7: Bastard Spider Fusion, Primitive X/Y Collapse & H-Gate Tempo<->Effort Swap",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.QuantumPicturalismMusic.thm_qcm_local_bloch_mute_paradox",
+      "paper_correspondence": "Section 6.4 / QCM & Guitar: Pre-Measurement Local Bloch Mute (Quantum Noise I_2/2) vs. 2-Body Correlator Injectivity",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.QuantumPicturalismMusic.thm_coecke_quantum_classical_homotopy",
+      "paper_correspondence": "Section 6.4 / Guitar Sec. 5: Trace-Preserving Dual-Pedal Q-vs-C Density Homotopy & Linear Coherence Scaling",
+      "kernel_axioms": [
+        "propext"
+      ]
     }
   ],
-  "lake_build_wall_clock_s": 3.464,
-  "total_audit_wall_clock_s": 4.85,
-  "sha256": "e5ae36153a4a603e3590869cd0c92fe2e70ebe538c205411628f44c21e539411"
+  "lake_build_wall_clock_s": 15.083,
+  "total_audit_wall_clock_s": 16.413,
+  "sha256": "640d7a8d5dfa90b1115ebf5b62b2c3ddd9dd658dd56d1afa661e36f39d63237b"
 }

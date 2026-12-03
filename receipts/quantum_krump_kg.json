@@ -9,17 +9,17 @@
   },
   "metadata": {
     "name": "Quantum Krump Universal Knowledge Graph",
-    "version": "2.7.0",
-    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology, Krump street dance, anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (58/58 zero-sorry theorems), Quantinuum Helios-1E-lite trapped-ion emulation, live Moth Quantum cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot Physical AI humanoid control, Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production.",
+    "version": "2.8.0",
+    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology, Krump street dance, anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (68/68 zero-sorry theorems), Quantinuum Helios-1E-lite trapped-ion emulation, live Moth Quantum cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot Physical AI humanoid control, Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production. Integrates the Quantum Picturalism Trilogy (Course Book 2021 ZX square-popping & 4-branch sure teleportation, Abdyssagin & Coecke 2026 QCM bimodal staves, and Coecke 2026 Quantum Guitar Actias FM sonification across 13 total live Moth Quantum cloud jobs).",
     "author": "Arun Nadarasa & Dakota Simao (Twin Bad Liks / Jr Outrage)",
     "federation": "Angels of Krump Movement Federation",
     "acknowledgment": "This work was supported in part by complimentary access to Google Antigravity and Gemini 4 Argon to accelerate scientific workflows.",
-    "created_at": "2026-11-28T10:10:00.000000+00:00",
+    "created_at": "2026-12-02T23:58:00.000000+00:00",
     "license": "CC-BY-4.0 / Apache-2.0",
     "repository": "https://arunnadarasa.github.io/quantumkrump/",
     "stats": {
-      "nodes_count": 108,
-      "edges_count": 206,
+      "nodes_count": 111,
+      "edges_count": 215,
       "domains_count": 10
     }
   },
@@ -1051,8 +1051,8 @@
       "name": "Lean 4.35.0 Formal Proof Suite (LeanKrump)",
       "domain": "category_theory",
       "category": "Machine-Checked Formal Proof",
-      "formula": "58/58\\text{ theorems}: 0\\;\\texttt{sorry}, \\; \\mathcal{F}: \\mathcal{C}_{\\text{Krump}}(\\Theta) \\to \\mathbf{FHilb}, \\; \\Delta E_{\\text{HUBO}\\leftrightarrow\\text{QUBO}} = 0",
-      "description": "Self-contained 1,725-LOC Lean 4.35.0 formal verification package (formal/LeanKrump, 6 modules) kernel-checking 58/58 theorems with zero sorry/admit across CatKS quiver homology, Z^6 abelian invariants, dagger-compact snake/Frobenius laws, strict Hilbert functoriality, Rosenberg stage HUBO quadratization, Tessa Gray/sfwht/Konig/super-pixel/constellation laws, and 5-line Benesh sagittal/Klein-four/octahedron/interchange laws.",
+      "formula": "68/68\\text{ zero-sorry theorems (2,272 LOC, 7 Lean 4.35.0 modules)}",
+      "description": "Machine-checked Lean 4.35.0 formalization (formal/LeanKrump/) proving 68/68 zero-sorry theorems across CatKS Yoneda profiles, C_Krump(Theta) 1,296/1,296 interchange/snakes/Yang-Baxter/Frobenius fusion, FHilb dual-channel Effort demultiplexing & 16-Pauli magic, Rosenberg HUBO->QUBO quadratization, Tessa bipartite Gray/sfwht/Konig/constellation laws, 5-line Benesh choreology, and the Quantum Picturalism / QCM / Actias trilogy (Theorems 59-68).",
       "x": 964.0,
       "y": 468.0
     },
@@ -1155,6 +1155,36 @@
       "description": "Fibered phase-space stave calculus C_{BMN x LMA} -> C_Krump(Theta) -> FHilb unifying Rudolf & Joan Benesh's 5-line coronal-sagittal stave (Lines 1-5: Floor, Knee, Waist, Shoulder, Headtop; sagittal signs |, bullet, --) with continuous Laban Effort ledger ticks (0 physical QPU shots claimed). Machine-checked across 7 theorems in LeanKrump/BeneshNotation.lean and verified across 8/8 gates: 6/6 Pauli octahedron bijection (diagonal fidelity 1.000000, Klein four-group coronal/sagittal reflection error 4.44e-16, CatKS minimum stave Hamming distance 3), 1,296/1,296 two-stave DisCoPy 1.2.2 duet interchange confluence, 625-point Effort magic sweep (C = 1.0000, peak M_2 = 0.826285 bits, Born demux error 5.55e-16, 6.773 ms CPU), and 4-Act 11th Quantum Dimension rehearsal score (140 sight-readable Bell glyphs/bar at D=20 vs 1,048,575 generic entangled hyper-brackets).",
       "x": 918.0,
       "y": 532.0
+    },
+    {
+      "id": "node_qpict_square_pop_sure_teleport",
+      "name": "QPict Square-Popping & 4-Branch Sure Teleportation",
+      "domain": "empirical_pedagogy",
+      "category": "Diagrammatic Curriculum",
+      "formula": "\\mathrm{CX}_{12}\\mathrm{CX}_{21}\\mathrm{CX}_{12} = \\mathrm{SWAP},\\; \\sum_{b_Z,b_X} \\mathcal{E}_{b_Z,b_X} = \\mathrm{id}",
+      "description": "Formalizes Coecke & Gogioso (2021) Course Book mechanisms in Lean 4 & DisCoPy: two-color Green/Red ZX square-popping and Hopf leg-chopping (-50% camouflaged-gadget CX count), 100% 4-branch Session relay teleportation via (Z^bZ X^bX)^dag = X^bX Z^bZ telephone-wire feedforward (vs 25% maybe-box post-selection), 1-bit Quantum Test Computing across 8 moon-phase spiders, Ordinary vs Quantum Cup separation, and skewed-box transpose vs flip-adjoint distinction.",
+      "x": 742.0,
+      "y": 512.0
+    },
+    {
+      "id": "node_qcm_bastard_spider_score",
+      "name": "Quantum Concept Music (QCM) Bimodal Stave Calculus",
+      "domain": "category_theory",
+      "category": "Relational Score Calculus",
+      "formula": "\\langle b|_A \\,\\mathrm{CZ}|++\\rangle = \\tfrac{1}{\\sqrt{2}} H|b\\rangle_B",
+      "description": "Integrates Abdyssagin & Coecke (EPJ ST 2026) with 5-line Benesh dance staves: completes 4-state PianoQubit onto all 8/8 Laban Basic Effort Actions by adjoining Space (Direct vs Indirect), verifies Logical Tilt Invariance vs non-commuting sequential tilts, proves Bastard Spider Fusion (Tempo <-> Effort H-swap), and demarcates Spekkens S <= 2 Pauli-only lookup ceiling vs pi/4-tilted S = 2*sqrt(2).",
+      "x": 518.0,
+      "y": 468.0
+    },
+    {
+      "id": "node_quantum_guitar_actias_duet",
+      "name": "Quantum Guitar & 2-Qubit Actias FM Sonification",
+      "domain": "theatrical_narrative",
+      "category": "Quantum Computer Music",
+      "formula": "\\rho(\\eta) = (1-\\eta)\\Delta_Z(\\rho) + \\eta\\rho,\\; \\mathrm{LSD}_{2\\mathrm{Q}} \\in [13.8, 20.9]\\text{ dB}",
+      "description": "Extends Coecke (EPJ ST 2026) 4-limb Quantum Guitar and Moth Actias 3-operator CtSuperFM (BOB5 patch) with primitive Z/X/Y STOMP collapse, continuous Q-vs-C homotopy eta in [0,1], 2-qubit Pauli correlator coupling resolving the 0.00 dB Pre-Measurement Local Bloch Mute (rho_A = I_2/2), and 4 live Moth Cloud musical/graph jobs (blur-midi-v1, qdrive-api-v1, graph-v1, and 140 BPM retrocausal-echo-v1 with 51 OTOC taps; 0 physical QPU shots).",
+      "x": 816.0,
+      "y": 418.0
     }
   ],
   "edges": [
@@ -2599,6 +2629,69 @@
       "target": "node_benesh_quantum_choreology",
       "relation": "kernel_proves_choreology",
       "label": "7 zero-sorry theorems in LeanKrump/BeneshNotation.lean (Theorems 52-58)"
+    },
+    {
+      "id": "e_051",
+      "source": "node_lean4_ckrump",
+      "target": "node_qpict_square_pop_sure_teleport",
+      "relation": "kernel_proves_qpict_calculus",
+      "label": "Theorems 59-62: Hopf leg-chop, Square-Pop 3-CNOT=SWAP, 4-branch sure teleport & Sure-Box CPTP"
+    },
+    {
+      "id": "e_052",
+      "source": "node_lean4_ckrump",
+      "target": "node_qcm_bastard_spider_score",
+      "relation": "kernel_proves_qcm_stave_laws",
+      "label": "Theorems 63-66: LMA 4->8 PianoQubit completion, tilt invariance & Bastard Spider Fusion"
+    },
+    {
+      "id": "e_053",
+      "source": "node_lean4_ckrump",
+      "target": "node_quantum_guitar_actias_duet",
+      "relation": "kernel_proves_bloch_mute_and_qvc",
+      "label": "Theorems 67-68: Local Bloch Mute (rho_A = I_2/2) vs correlator injectivity & Q-vs-C homotopy"
+    },
+    {
+      "id": "e_054",
+      "source": "node_qpict_square_pop_sure_teleport",
+      "target": "node_cat_snake_equation",
+      "relation": "upgrades_postselection_to_sure_diagram",
+      "label": "Upgrades 25% maybe-box snake yanking to 100% 4-branch X^bX Z^bZ feedforward relay"
+    },
+    {
+      "id": "e_055",
+      "source": "node_qcm_bastard_spider_score",
+      "target": "node_benesh_quantum_choreology",
+      "relation": "couples_music_and_benesh_staves",
+      "label": "Bimodal Quantum Guitar Stave x 5-Line Benesh Krump Stave with thick/thin wires"
+    },
+    {
+      "id": "e_056",
+      "source": "node_qcm_bastard_spider_score",
+      "target": "node_laban_space",
+      "relation": "completes_half_bloch_piano_qubit",
+      "label": "Adjoining Direct/Indirect Space expands PianoQubit from 4/8 to all 8/8 Effort octants"
+    },
+    {
+      "id": "e_057",
+      "source": "node_quantum_guitar_actias_duet",
+      "target": "node_tessa_moth_lattice_encoding",
+      "relation": "extends_live_moth_cloud_pipeline",
+      "label": "Adds 4 live Moth musical/graph jobs (blur-midi-v1, qdrive-api-v1, graph-v1, retrocausal-echo-v1)"
+    },
+    {
+      "id": "e_058",
+      "source": "node_quantum_guitar_actias_duet",
+      "target": "node_theatre_11th_dim",
+      "relation": "sonifies_act3_bell_and_act4_echo",
+      "label": "140 BPM Act III Bell MIDI blur (56->437 notes) & Act IV 51-tap phase-inverted OTOC echo"
+    },
+    {
+      "id": "e_059",
+      "source": "node_qcm_bastard_spider_score",
+      "target": "node_classical_ceiling_phase",
+      "relation": "demarcates_spekkens_pauli_ceiling",
+      "label": "Ordinary Cup & Spekkens epistemic toy-bit ceiling (S <= 2) on Pauli-only scores vs pi/4 CHSH"
     }
   ]
 }

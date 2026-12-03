@@ -1,0 +1,368 @@
+{
+  "benchmark": "Lane K328 \u2014 Unified Quantum Picturalism Trilogy: Course Book (2021) Square-Popping & 4-Branch Sure Teleportation, Bimodal QCM x Benesh Staves, 2-Qubit Entangled Actias FM, and Live Moth Quantum Musical/Graph Suite",
+  "audit_gate": "G_QPict_QCM_Quantum_Guitar",
+  "status": "VERIFIED (PASS)",
+  "timestamp_utc": "2026-12-02T23:40:44Z",
+  "seed": 20261202,
+  "epistemic_disclosures": {
+    "physical_qpu_shots_claimed": 0,
+    "physical_robot_trials_claimed": 0,
+    "human_rct_subjects_claimed": 0,
+    "biological_quantum_coherence_claimed": false,
+    "stage_communication_channel": "sub-luminal classical MIDI / vocal telephone wire"
+  },
+  "part_a_qpict_coursebook_calculus": {
+    "hopf_leg_chopping_l2_err": 1.6034120733630388e-16,
+    "square_popping_bialgebra_l2_err": 1.2449156634005058e-16,
+    "swap_from_3cnot_discopy_l2_err": 0.0,
+    "moon_phase_8count_gadget_max_err": 0.0,
+    "camouflaged_gadget_fusion_cnot_reduction_pct": 50.0,
+    "teleportation_4branch_relay": {
+      "n_haar_states": 1000,
+      "maybe_box_00_postselection_analytical_rate": 0.25,
+      "maybe_box_00_empirical_rate": 0.253,
+      "uncorrected_mean_fidelity": 0.508036,
+      "sure_diagram_4branch_recovery_rate": 1.0,
+      "sure_diagram_mean_fidelity": 1.0,
+      "sure_diagram_max_infidelity": 4.440892098500626e-16,
+      "sampled_lottery_branch_counts": {
+        "00": 253,
+        "01": 260,
+        "10": 255,
+        "11": 232
+      }
+    },
+    "quantum_test_computing_1bit": {
+      "n_evaluations": 2000,
+      "mean_fidelity": 1.0,
+      "max_infidelity": 6.661338147750939e-16
+    },
+    "skewed_transpose_vs_flip_adjoint_frobenius": {
+      "JAB_X": 0.0,
+      "CHEST_POP_Z": 0.0,
+      "STOMP_H": 0.0,
+      "CORONAL_Y": 2.828427,
+      "ARM_SWING_RX_90": 2.0
+    },
+    "ordinary_vs_quantum_cup_and_uncertainty": {
+      "ordinary_cup_ZZ": 1.0,
+      "quantum_cup_ZZ": 0.9999999999999998,
+      "ordinary_cup_XX": 0.0,
+      "quantum_cup_XX": 0.9999999999999998,
+      "ordinary_cup_YY": 0.0,
+      "quantum_cup_YY": -0.9999999999999998,
+      "leg_chop_prob_plus_given_0": 0.4999999999999999,
+      "leg_chop_prob_plus_given_1": 0.4999999999999999,
+      "leg_chop_mutual_info_bits": 0.0
+    }
+  },
+  "part_b_qcm_benesh_and_actias_fm": {
+    "piano_half_qubit_to_lma_full_bloch": {
+      "piano_qubit_octants_covered": 4,
+      "lma_3factor_octants_covered": 8,
+      "completion_factor": "Space (Direct vs. Indirect)"
+    },
+    "bimodal_qcm_stave_identities": {
+      "cz_logical_tilt_invariance_l2_err": 1.2067262546769674e-16,
+      "noncommuting_sequential_tilt_l2_gap": 2.44949,
+      "bastard_spider_and_xy_stomp_collapse_l2_errs": {
+        "Z0_on_CZpp_to_Effort_Plus": 0.0,
+        "Z1_on_CZpp_to_Effort_Minus": 0.0,
+        "Primitive_X_Plus_on_Bell": 0.0,
+        "Primitive_Y_PlusI_on_Bell_to_MinusI": 0.0
+      }
+    },
+    "local_bloch_mute_vs_correlator_actias": {
+      "bell_state_correlators": {
+        "Phi+": {
+          "local_bloch_norm": 0.0,
+          "XX": 1.0,
+          "YY": -1.0,
+          "ZZ": 1.0
+        },
+        "Phi-": {
+          "local_bloch_norm": 0.0,
+          "XX": -1.0,
+          "YY": 1.0,
+          "ZZ": 1.0
+        },
+        "Psi+": {
+          "local_bloch_norm": 0.0,
+          "XX": 1.0,
+          "YY": 1.0,
+          "ZZ": -1.0
+        },
+        "Psi-": {
+          "local_bloch_norm": 0.0,
+          "XX": -1.0,
+          "YY": -1.0,
+          "ZZ": -1.0
+        }
+      },
+      "pre_measurement_1q_actias_max_lsd_db": 0.0,
+      "pre_measurement_1q_actias_min_lsd_db": 0.0,
+      "coupled_2q_actias_min_lsd_db": 13.7639,
+      "coupled_2q_actias_mean_lsd_db": 17.5895,
+      "coupled_2q_actias_pairwise_lsd_db": {
+        "Phi+_vs_Phi-": 13.7639,
+        "Phi+_vs_Psi+": 20.7986,
+        "Phi+_vs_Psi-": 17.6251,
+        "Phi-_vs_Psi+": 20.8607,
+        "Phi-_vs_Psi-": 17.203,
+        "Psi+_vs_Psi-": 15.2855
+      }
+    },
+    "coecke_q_vs_c_pedal_sweep": {
+      "eta_grid": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "off_diagonal_coherence_l1": [
+        0.0,
+        0.092978,
+        0.185955,
+        0.278933,
+        0.371911,
+        0.464888,
+        0.557866,
+        0.650844,
+        0.743821,
+        0.836799,
+        0.929776
+      ],
+      "spectral_distance_from_classical_db": [
+        0.0,
+        11.5656,
+        12.2752,
+        12.2909,
+        12.523,
+        12.9868,
+        12.9059,
+        13.7719,
+        13.9281,
+        14.088,
+        14.2198
+      ]
+    },
+    "chsh_pedal_tilt_sweep": {
+      "tilt_deg": [
+        0.0,
+        2.5,
+        5.0,
+        7.5,
+        10.0,
+        12.5,
+        15.0,
+        17.5,
+        20.0,
+        22.5,
+        25.0,
+        27.5,
+        30.0,
+        32.5,
+        35.0,
+        37.5,
+        40.0,
+        42.5,
+        45.0,
+        47.5,
+        50.0,
+        52.5,
+        55.0,
+        57.5,
+        60.0,
+        62.5,
+        65.0,
+        67.5,
+        70.0,
+        72.5,
+        75.0,
+        77.5,
+        80.0,
+        82.5,
+        85.0,
+        87.5,
+        90.0
+      ],
+      "quantum_cup_chsh_S": [
+        2.0,
+        2.085335,
+        2.166701,
+        2.243942,
+        2.316912,
+        2.385471,
+        2.44949,
+        2.508846,
+        2.563426,
+        2.613126,
+        2.657852,
+        2.697519,
+        2.732051,
+        2.761382,
+        2.785457,
+        2.80423,
+        2.817664,
+        2.825735,
+        2.828427,
+        2.825735,
+        2.817664,
+        2.80423,
+        2.785457,
+        2.761382,
+        2.732051,
+        2.697519,
+        2.657852,
+        2.613126,
+        2.563426,
+        2.508846,
+        2.44949,
+        2.385471,
+        2.316912,
+        2.243942,
+        2.166701,
+        2.085335,
+        2.0
+      ],
+      "ordinary_cup_chsh_S": [
+        2.0,
+        1.998096,
+        1.992389,
+        1.98289,
+        1.969616,
+        1.952592,
+        1.931852,
+        1.907434,
+        1.879385,
+        1.847759,
+        1.812616,
+        1.774022,
+        1.732051,
+        1.686783,
+        1.638304,
+        1.586707,
+        1.532089,
+        1.474555,
+        1.414214,
+        1.35118,
+        1.285575,
+        1.217523,
+        1.147153,
+        1.074599,
+        1.0,
+        0.923497,
+        0.845237,
+        0.765367,
+        0.68404,
+        0.601412,
+        0.517638,
+        0.432879,
+        0.347296,
+        0.261052,
+        0.174311,
+        0.087239,
+        0.0
+      ],
+      "spekkens_pauli_only_ceiling": 2.0,
+      "tsirelson_pi_over_4_peak": 2.828427
+    }
+  },
+  "part_c_live_moth_cloud_suite": {
+    "physical_qpu_shots_claimed": 0,
+    "execution_substrate": "Live Moth Quantum Cloud API (aer / emu backends; 0 physical QPU shots)",
+    "jobs": {
+      "blur_midi_v1": {
+        "job_id": "9aca958b-55bf-4512-9856-7b78cd841e84",
+        "submitted_at": "2026-12-02T23:34:30Z",
+        "cache_hit": true,
+        "input_midi_sha256": "13e1f9d5bae018602ced0e1a84378025b6a5808db37fee274b3c35a86c461176",
+        "output_midi_sha256": "fc87e853c6ad2a7aedcca8d81389b4891af190d2a0f46b85ae7cabc27a3c9fdb",
+        "before_blur": {
+          "format": 0,
+          "tracks": 1,
+          "ppq": 480,
+          "note_count": 56,
+          "unique_pitches": 17,
+          "pitch_span_semitones": 32,
+          "pitch_class_entropy_bits": 2.659996,
+          "velocity_mean": 103.2143,
+          "velocity_std": 9.3822
+        },
+        "after_blur": {
+          "format": 0,
+          "tracks": 1,
+          "ppq": 480,
+          "note_count": 437,
+          "unique_pitches": 37,
+          "pitch_span_semitones": 37,
+          "pitch_class_entropy_bits": 3.563186,
+          "velocity_mean": 18.4805,
+          "velocity_std": 9.0142
+        }
+      },
+      "qdrive_api_v1": {
+        "job_id": "62b559b8-6aac-42cd-a44c-bfe9a1dd9fe7",
+        "submitted_at": "2026-12-02T23:34:37Z",
+        "cache_hit": true,
+        "qasm3_sha256": "c334fc7189ce0df4739011c5e8fb7eff4e843421ef4aee9639e61a0bd607d154",
+        "qasm3_noncomment_lines": 52,
+        "qasm3_1q_gates": 28,
+        "qasm3_2q_gates": 7
+      },
+      "graph_v1": {
+        "job_id": "3852ca99-4a55-491b-bdd2-ad5e4c859af2",
+        "submitted_at": "2026-12-02T23:35:21Z",
+        "cache_hit": true,
+        "num_qubits": 4,
+        "shots": 2048,
+        "edge_agreement_score": 1,
+        "distinct_outcomes": 13,
+        "shot_distribution_entropy_bits": 1.789238,
+        "result_keys": [
+          "backend",
+          "coupling_map",
+          "dominant_bitstring",
+          "edge_agreement_score",
+          "ibm_job_id",
+          "io",
+          "io_report",
+          "measurements",
+          "mode",
+          "num_qubits",
+          "provider_job_id",
+          "qpu_seconds",
+          "seed",
+          "shots",
+          "tomography"
+        ]
+      },
+      "retrocausal_echo_v1": {
+        "job_id": "6dbffb26-6606-4d39-9402-22030262180e",
+        "submitted_at": "2026-12-02T23:35:29Z",
+        "cache_hit": true,
+        "bpm": 140.0,
+        "sixteenth_step_ms": 107.1429,
+        "negative_mode": "invert",
+        "output_wav_bytes": 1084276,
+        "output_wav_sha256": "c69d3f43941aa541062991ae04f4b6a2b9e6ce8a5a4bd31ee5caeb29acaa17e3",
+        "tap_count": 51,
+        "positive_constructive_taps": 14,
+        "negative_phase_cancelling_taps": 37
+      }
+    }
+  },
+  "figures": [
+    "paper/figures/fig_qpict_qcm_quantum_guitar_krump.pdf",
+    "paper/figures/fig_qpict_qcm_quantum_guitar_krump.png"
+  ],
+  "wall_clock_s": 6.513,
+  "sha256": "d2e27b1936457de8ff643d4069aedbcacd2a22c010ae260d90df4a965d12ce98"
+}
