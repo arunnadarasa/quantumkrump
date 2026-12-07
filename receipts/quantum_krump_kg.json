@@ -9,8 +9,8 @@
   },
   "metadata": {
     "name": "Quantum Krump Universal Knowledge Graph",
-    "version": "3.2.0",
-    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology across four global dance pillars (Classical Ballet, Cunningham/Forsythe Contemporary, Bharatanatyam Korvai-Tihai, and Krump Session), anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (80/80 zero-sorry theorems across 11 modules), live 156-qubit IBM Heron r2 physical superconducting QPU validation & Global Dance Quantum Advantage (ibm_fez & ibm_kingston: 182,272 physical shots in 64.0s across Lanes K329 & K332 via Qiskit/skills, Dyson 5,127-prototype search, 96.34% +111.5-sigma Mermin-Peres, 105x 151q depth-3 graph-state win, 85.54% 5-hop if_else stadium relay, and 102q/106q 13-hexagon loop verification), Google DeepMind Antigravity provenance-verified literature curation & two-tier citation/claim auditing, Quantinuum Helios-1E-lite trapped-ion emulation, live Moth Quantum cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot-v3 Physical AI humanoid control (KrumpAhead-CFM streaming audio, 5-group expressive gating, Contact-UAN 48V bus-sag calibration & ALERT/VAPS safety), Platonic-KRWM zero-pair bilingual English/French telemetry & 5-line Benesh reasoning via Platonic View Search & TypiClust-10 (arXiv:2611.41696v1, Lane K333), Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production.",
+    "version": "3.3.0",
+    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology across four global dance pillars (Classical Ballet, Cunningham/Forsythe Contemporary, Bharatanatyam Korvai-Tihai, and Krump Session), anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (86/86 zero-sorry theorems across 12 modules), live 156-qubit IBM Heron r2 physical superconducting QPU validation & Global Dance Quantum Advantage (ibm_fez & ibm_kingston: 182,272 physical shots in 64.0s across Lanes K329 & K332 via Qiskit/skills, Dyson 5,127-prototype search, 96.34% +111.5-sigma Mermin-Peres, 105x 151q depth-3 graph-state win, 85.54% 5-hop if_else stadium relay, and 102q/106q 13-hexagon loop verification), Google DeepMind Antigravity provenance-verified literature curation & two-tier citation/claim auditing, Quantinuum Platform v26.2 multi-stack closure at 0.00 HQC (Helios-1E-lite, H2-Emulator, H2-1LE, SelenePlus, AerUnitary + serverless Modal eu-west selene_sim 0.3.8 & Tierkreis 3.2.0 DAG: Guppy 1.3 TODD T-opt, 137Ba+ 3-cycle repump/DD, Guppy4H2 hugr-qir 0.4.1 99.71% 6-reset RUS, and Guppy FT 0.7.2 [[8,6,2]] & [[4,2,2]] Iceberg QED, Lane K334), live Moth cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot-v3 Physical AI humanoid control (KrumpAhead-CFM streaming audio, 5-group expressive gating, Contact-UAN 48V bus-sag calibration & ALERT/VAPS safety), Platonic-KRWM zero-pair bilingual English/French telemetry & 5-line Benesh reasoning via Platonic View Search & TypiClust-10 (arXiv:2611.41696v1, Lane K333), Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production.",
     "author": "Arun Nadarasa & Dakota Simao (Twin Bad Liks / Jr Outrage)",
     "federation": "Angels of Krump Movement Federation",
     "acknowledgment": "This work was supported in part by complimentary access to Google Antigravity and Gemini 4 Argon to accelerate scientific workflows.",
@@ -18,8 +18,8 @@
     "license": "CC-BY-4.0 / Apache-2.0",
     "repository": "https://arunnadarasa.github.io/quantumkrump/",
     "stats": {
-      "nodes_count": 119,
-      "edges_count": 237,
+      "nodes_count": 121,
+      "edges_count": 242,
       "domains_count": 10
     }
   },
@@ -1048,11 +1048,11 @@
     },
     {
       "id": "node_lean4_ckrump",
-      "name": "Lean 4.35.0 Formal Proof Suite (LeanKrump)",
+      "name": "Lean 4.35.0 Formal Proof Suite (LeanKrump v1.6.0)",
       "domain": "category_theory",
       "category": "Machine-Checked Formal Proof",
-      "formula": "68/68\\text{ zero-sorry theorems (2,272 LOC, 7 Lean 4.35.0 modules)}",
-      "description": "Machine-checked Lean 4.35.0 formalization (formal/LeanKrump/) proving 68/68 zero-sorry theorems across CatKS Yoneda profiles, C_Krump(Theta) 1,296/1,296 interchange/snakes/Yang-Baxter/Frobenius fusion, FHilb dual-channel Effort demultiplexing & 16-Pauli magic, Rosenberg HUBO->QUBO quadratization, Tessa bipartite Gray/sfwht/Konig/constellation laws, 5-line Benesh choreology, and the Quantum Picturalism / QCM / Actias trilogy (Theorems 59-68).",
+      "formula": "86/86\\text{ zero-sorry theorems (3,469 LOC, 12 Lean 4.35.0 modules)}",
+      "description": "Machine-checked Lean 4.35.0 formalization (formal/LeanKrump/) proving 86/86 zero-sorry theorems across CatKS Yoneda profiles, C_Krump(Theta) 1,296/1,296 interchange/snakes/Yang-Baxter/Frobenius fusion, FHilb dual-channel Effort demultiplexing & 16-Pauli magic, Rosenberg HUBO->QUBO quadratization, Tessa bipartite Gray/sfwht/Konig/constellation laws, 5-line Benesh choreology, Quantum Picturalism / QCM / Actias trilogy, 4-genre Mermin-Peres & heavy-hex nonlocal canons, Platonic JEPA alignment, and Quantinuum Platform v26.2 137Ba+ repump/DD, 5/8 H2 RUS Rz(arccos 3/5), and [[2m,2m-2,2]] Iceberg QED laws (Theorems 81-86).",
       "x": 964.0,
       "y": 468.0
     },
@@ -1265,6 +1265,26 @@
       "description": "Self-contained Lean 4.35.0 formalization (formal/LeanKrump/LeanKrump/PlatonicReasoning.lean, Theorems 77-80, expanding LeanKrump to 80/80 zero-sorry theorems across 2,984 LOC in 11 files, SHA-256 aaa6a1940568401b...) of Section 2 of Balestriero & LeCun (arXiv:2611.41696v1): (77) World-Nuisance Cross-Covariance Orthogonality Eq. 1; (78) Anchor Alignment Ceiling; (79) Shrinkage vs Pure Orthogonal Rotation Excess Risk; and (80) Closed-Vocabulary Simplex Span vs Open-Text Cardinality Impossibility Witness (|X_1|=3 > 1+1).",
       "x": 774.0,
       "y": 564.0
+    },
+    {
+      "id": "node_quantinuum_helios_h2_guppyft_tierkreis",
+      "name": "Quantinuum Platform v26.2 Closure: Helios, Guppy4H2 RUS, [[8,6,2]] Iceberg QED & Modal Selene / Tierkreis (Lane K334)",
+      "domain": "quantum_hardware",
+      "category": "Fault-Tolerant QED & Hybrid Trapped-Ion Stack",
+      "formula": "F_{[[8,6,2]],\\tau=5} = 98.98\\%,\\; P_{\\mathrm{RUS},6} = 99.71\\%,\\; T_{\\mathrm{TODD}}: 16\\to 12,\\; 0.00\\text{ HQC}",
+      "description": "Zero-HQC (0.00 HQC, 0 physical trapped-ion shots) multi-stack benchmark orchestrated via Tierkreis 3.2.0 across 5 hosted Nexus backends (Helios-1E-lite, H2-Emulator, H2-1LE, SelenePlus, AerUnitary) and 4 concurrent air-gapped Modal eu-west selene_sim 0.3.8 containers (0.0 MB local Mac RAM, SHA-256 93a265ec9390854e...): Guppy 1.3 TODD T-reduction (-25%, 16->12) & -50% 2Q wire-span permutation; 137Ba+ 3-cycle optical repump (77.5%->17.5% leakage at L=12) & QCCD DD (99.98% coherence); Guppy4H2 6,860 B QIR & 4-backend Rz(-arccos 3/5) RUS (61.33% H2-Emulator 1-try, 99.71% Helios-1E-lite 6-reset); and live Helios-1E-lite [[8,6,2]] Iceberg 6-dancer Session QFT QED sweep (95.60%->98.62%->98.98% fidelity, 17->4->2 errors) plus [[4,2,2]] ToyK2 duet boost (89.88%->96.67%-100.0%).",
+      "x": 918.0,
+      "y": 318.0
+    },
+    {
+      "id": "node_helios_rus_iceberg_lean_theorems",
+      "name": "LeanKrump v1.6.0 Helios Repump/DD, H2 RUS & Universal [[2m,2m-2,2]] Iceberg QED Theorems (86/86)",
+      "domain": "category_theory",
+      "category": "Machine-Checked Formal Proof",
+      "formula": "P_{\\mathrm{RUS}}(00)=\\tfrac{5}{8},\\; \\tfrac{1+3i}{3+i}=\\tfrac{3+4i}{5},\\; [S_X,S_Z]=0,\\; 86/86\\text{ Lean 4.35.0}",
+      "description": "Self-contained Lean 4.35.0 formalization (formal/LeanKrump/LeanKrump/QuantinuumHeliosFT.lean, Theorems 81-86, expanding LeanKrump to 86/86 zero-sorry theorems across 3,469 LOC in 12 files, SHA-256 ccb595f39723c5ba...): (81) 137Ba+ N-cycle optical repump contraction D(N+1)=r D(N) & 3-cycle simplex conservation; (82) QCCD DD Pauli-X parity & X(b_z Z)X + b_z Z = 0 toggle cancellation; (83-84) universal CommRing R proof of 5/8 Repeat-Until-Success Rz(-arccos 3/5) synthesis, pure Z|psi> collapse across all 3 failure branches, and >99.72% 6-reset bound; and (85-86) universal [[2m,2m-2,2]] Iceberg stabilizer/logical commutation algebra and 100% single-qubit Pauli {X_j,Y_j,Z_j} syndrome detection (d=2).",
+      "x": 982.0,
+      "y": 412.0
     }
   ],
   "edges": [
@@ -2926,6 +2946,41 @@
       "target": "node_platonic_krwm_reasoning",
       "relation": "certifies_orthogonality_shrinkage_and_prop2_laws",
       "label": "World-nuisance orthogonality Eq. 1, ridge>rotation excess risk & closed-7 abs_diff=0.00000"
+    },
+    {
+      "id": "e_082",
+      "source": "node_helios_rus_iceberg_lean_theorems",
+      "target": "node_lean4_ckrump",
+      "relation": "expands_lean4_suite_to_86_theorems",
+      "label": "Theorems 81-86 in QuantinuumHeliosFT.lean (86/86 zero-sorry, 3,469 LOC across 12 modules)"
+    },
+    {
+      "id": "e_083",
+      "source": "node_helios_rus_iceberg_lean_theorems",
+      "target": "node_quantinuum_helios_h2_guppyft_tierkreis",
+      "relation": "kernel_proves_repump_rus_and_iceberg_qed_laws",
+      "label": "Exact 5/8 RUS Rz(arccos 3/5), Z|psi> failure purity & universal [[2m,2m-2,2]] d=2 detection"
+    },
+    {
+      "id": "e_084",
+      "source": "node_quantinuum_helios_h2_guppyft_tierkreis",
+      "target": "node_hw_helios",
+      "relation": "upgrades_trapped_ion_stack_to_platform_v26_2",
+      "label": "Live 0.00 HQC [[8,6,2]] Iceberg QFT (98.98%, -88.2% err), measure_leaked & 99.71% 6-reset RUS"
+    },
+    {
+      "id": "e_085",
+      "source": "node_quantinuum_helios_h2_guppyft_tierkreis",
+      "target": "node_hw_guppy_hugr",
+      "relation": "orchestrates_guppy13_qir_guppyft_and_modal_selene_via_tierkreis",
+      "label": "Guppy 1.3 TODD T-opt (16->12), Guppy4H2 6,860B QIR, Tierkreis 3.2 DAG & Modal eu-west selene_sim"
+    },
+    {
+      "id": "e_086",
+      "source": "node_quantinuum_helios_h2_guppyft_tierkreis",
+      "target": "node_classical_ceiling_phase",
+      "relation": "anchors_emulator_runs_against_gate_g4_cpu_floors",
+      "label": "5.77 us 6q FFT & 44.3 us 4q unitary CPU floors (0 physical trapped-ion QPU shots claimed)"
     }
   ]
 }

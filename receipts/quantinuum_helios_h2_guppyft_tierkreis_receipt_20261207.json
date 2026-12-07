@@ -1,0 +1,1104 @@
+{
+  "audit_gate": "G_Quantinuum_Platform_v26_2_Helios_H2_GuppyFT_Tierkreis",
+  "benchmark": "Lane K334 \u2014 Quantinuum Platform v26.2 Closure: Helios 137Ba+ Leakage Repump & QCCD DD, Guppy 1.3 PauliGraphResynthesis/TODD, Guppy4H2 (hugr-qir 0.4.1) Repeat-Until-Success, Guppy FT 0.7.2 [[8, 6, 2]] & [[4, 2, 2]] Iceberg QED, Serverless Modal eu-west selene_sim 0.3.8, and Tierkreis 3.2.0 Hybrid Workflow DAG",
+  "epistemic_demarcation": {
+    "classical_baseline_gate_g4": "All 4- to 16-qubit choreographic emulations run in 1.2-18.5 us on single-core classical CPU (numpy / FFT / symplectic stabilizer); Lane K334 validates fault-tolerant QED compilation, mid-circuit RUS synthesis, and runtime telemetry rather than claiming quantum computational supremacy from classical emulators.",
+    "human_rct_subjects_claimed": 0,
+    "human_subjects_claimed": 0,
+    "open_clinical_safety_note": "Pure choreographic & compiler benchmark (zero PII, OGL v3.0 / synthetic studio parameters); any downstream NHS social-prescribing deployment remains under OPEN NHS DCB0129 human practitioner authority.",
+    "physical_qpu_shots_claimed": 0,
+    "physical_robot_trials_claimed": 0,
+    "physical_trapped_ion_qpu_shots_claimed": 0,
+    "unconditional_bqp_advantage": false
+  },
+  "figures": [
+    "paper/figures/fig_quantinuum_helios_h2_guppyft_tierkreis.png",
+    "paper/figures/fig_quantinuum_helios_h2_guppyft_tierkreis.pdf"
+  ],
+  "finops_and_hardware_budget": {
+    "hqc_billed": 0.0,
+    "ibm_qpu_seconds_used": 0.0,
+    "local_8gb_mac_selene_ram_mb": 0.0,
+    "modal_gpu_functions_registered": 0,
+    "nexus_hosted_zero_hqc_only": true
+  },
+  "gate_status": "VERIFIED (PASS)",
+  "lane_id": "K334",
+  "leankrump_v1_6_0_formal_anchor": {
+    "lean_file": "formal/LeanKrump/LeanKrump/QuantinuumHeliosFT.lean",
+    "new_theorems": [
+      "thm_helios_repump_geometric_contraction",
+      "thm_helios_dd_pauli_toggle_invariance",
+      "thm_h2_rus_nonclifford_synthesis",
+      "thm_h2_rus_failure_unitarity_and_reset_tail",
+      "thm_iceberg_stabilizer_commutativity_and_logicals",
+      "thm_iceberg_single_fault_detection_100pct"
+    ],
+    "verified_theorems_total": "86/86"
+  },
+  "seed": 20261207,
+  "sha256_seal": "93a265ec9390854eabd1bdd7f7b845360ce567f17b3358dad7786e24f691bea7",
+  "status": "VERIFIED (PASS)",
+  "tierkreis_workflow_orchestration": {
+    "dag_wall_clock_s": 75.345,
+    "parallel_worker_nodes": 4,
+    "run_id": "01a25240-a996-7679-b72b-b781a444363b",
+    "runtime_summary": "<_tierkreis.WorkflowSummary object at 0x1099ddb10>",
+    "tierkreis_version": "3.2.0",
+    "workflow_id": "01a25240-a993-76d2-bc7a-bdf004e5c26f",
+    "workflow_name": "quantum_krump_platform_v26_2_k334"
+  },
+  "timestamp_utc": "2026-12-07T20:46:15Z",
+  "total_elapsed_s": 76.829,
+  "worker_1_guppy_optimization": {
+    "aer_unitary_equivalence": {
+      "backend": "AerUnitary",
+      "hilbert_schmidt_process_fidelity": 0.9999999999999998,
+      "hosted_zero_hqc": true,
+      "job_id": "4dae2f5e-bae2-4c50-aa46-113394583aa9",
+      "kak_2q_gates": 1,
+      "raw_2q_gates": 3,
+      "unitary_infidelity": 2.220446049250313e-16
+    },
+    "callout_4dancer_passes": {
+      "classical": {
+        "entangling_ops": 6,
+        "hugr_bytes": 2577,
+        "op_histogram": {
+          "CX": 2,
+          "CZ": 1,
+          "H": 4,
+          "Toffoli": 3,
+          "new_array": 1,
+          "unpack": 1
+        },
+        "single_qubit_ops": 7,
+        "total_quantum_ops": 12
+      },
+      "default": {
+        "entangling_ops": 4,
+        "hugr_bytes": 2486,
+        "op_histogram": {
+          "CZ": 1,
+          "H": 2,
+          "Toffoli": 3,
+          "new_array": 1,
+          "unpack": 1
+        },
+        "single_qubit_ops": 5,
+        "total_quantum_ops": 8
+      },
+      "minimal": {
+        "entangling_ops": 6,
+        "hugr_bytes": 2919,
+        "op_histogram": {
+          "CX": 2,
+          "CZ": 1,
+          "H": 4,
+          "Toffoli": 3,
+          "new_array": 1,
+          "unpack": 1
+        },
+        "single_qubit_ops": 7,
+        "total_quantum_ops": 12
+      },
+      "pauli_resynth": {
+        "entangling_ops": 14,
+        "hugr_bytes": 3668,
+        "op_histogram": {
+          "CX": 14,
+          "H": 28,
+          "S": 5,
+          "Sdg": 6,
+          "T": 8,
+          "Tdg": 7,
+          "Z": 1,
+          "new_array": 1,
+          "unpack": 1
+        },
+        "single_qubit_ops": 55,
+        "total_quantum_ops": 71
+      },
+      "pytket_kak": {
+        "entangling_ops": 4,
+        "hugr_bytes": 2486,
+        "op_histogram": {
+          "CZ": 1,
+          "H": 2,
+          "Toffoli": 3,
+          "new_array": 1,
+          "unpack": 1
+        },
+        "single_qubit_ops": 5,
+        "total_quantum_ops": 8
+      }
+    },
+    "gate_g4_4qubit_cpu_floor_us": 46.912,
+    "t_effort_todd_passes": {
+      "default": {
+        "hugr_bytes": 2592,
+        "op_histogram": {
+          "CX": 8,
+          "H": 8,
+          "T": 16
+        },
+        "t_family_ops": 16,
+        "total_quantum_ops": 32
+      },
+      "todd_ancilla_budget_2": {
+        "hugr_bytes": 5181,
+        "op_histogram": {
+          "CX": 14,
+          "H": 35,
+          "S": 7,
+          "Sdg": 9,
+          "T": 6,
+          "Tdg": 6,
+          "V": 9,
+          "Vdg": 16,
+          "X": 10,
+          "Y": 3,
+          "Z": 7
+        },
+        "t_family_ops": 12,
+        "total_quantum_ops": 122
+      },
+      "todd_unbounded": {
+        "hugr_bytes": 8350,
+        "op_histogram": {
+          "CX": 23,
+          "H": 43,
+          "S": 6,
+          "Sdg": 7,
+          "T": 7,
+          "Tdg": 5,
+          "V": 12,
+          "Vdg": 23,
+          "X": 12,
+          "Y": 5,
+          "Z": 9
+        },
+        "t_family_ops": 12,
+        "total_quantum_ops": 152
+      }
+    },
+    "worker_elapsed_s": 0.527
+  },
+  "worker_2_helios_runtime_and_trace": {
+    "helios_1e_lite_measure_leaked_sweep": {
+      "backend": "Helios-1E-lite",
+      "depth_results": {
+        "1": {
+          "leaked_shot_count": 0,
+          "n_shots": 256,
+          "postselected_nonleaked_fidelity": 1.0,
+          "raw_return_fidelity": 1.0
+        },
+        "2": {
+          "leaked_shot_count": 2,
+          "n_shots": 256,
+          "postselected_nonleaked_fidelity": 1.0,
+          "raw_return_fidelity": 0.99219
+        },
+        "4": {
+          "leaked_shot_count": 0,
+          "n_shots": 256,
+          "postselected_nonleaked_fidelity": 1.0,
+          "raw_return_fidelity": 1.0
+        },
+        "8": {
+          "leaked_shot_count": 0,
+          "n_shots": 256,
+          "postselected_nonleaked_fidelity": 1.0,
+          "raw_return_fidelity": 1.0
+        }
+      },
+      "hosted_zero_hqc": true,
+      "job_id": "22106601-29f8-4666-bd3b-8ccb3474d211",
+      "raw_runtime_metrics_note": "Free hosted Helios-1E-lite (libhelios_qis_selene_runner) populates USER:* tags in ResultVersions.RAW; hardware METRICS:*:runtime:* counters are emitted directly via selene_sim.MetricStore + SimpleRuntime inside our serverless Modal eu-west worker.",
+      "raw_version_keys_observed": [
+        "USER:INT:bit_flips",
+        "USER:INT:leaked_ions"
+      ]
+    },
+    "nexus_program_trace_timeline": {
+      "canonical_wire_row_order": [
+        0,
+        2,
+        4,
+        3,
+        1,
+        5
+      ],
+      "default_2q_wire_distance_sum": 22,
+      "global_idle_time_saved_pct": 14.5,
+      "globally_idle_compressed_busy_ns": 885100,
+      "n_dancer_wires": 6,
+      "native_rxy_count": 10,
+      "native_rzz_count": 7,
+      "optimized_2q_wire_distance_sum": 11,
+      "rxy_theta_mean_rad": 1.25664,
+      "rzz_theta_mean_rad": 1.14444,
+      "uncompressed_shot_time_ns": 1035200,
+      "wire_distance_reduction_pct": 50.0
+    },
+    "platform_config_hugr_audit": {
+      "helios_1e_lite_linker_demarcation": "Confirmed via Job 311239c5: _set_platform_config injects set_squash_rxys, ___set_leakage_repump, and set_dd_idle_threshold for physical Helios-1 / commercial Helios-1E hardware runtimes, whereas 0.00-HQC Helios-1E-lite links selene_runner.",
+      "hugr_bytes_after": 3402,
+      "hugr_bytes_before": 3307,
+      "qis_symbols_injected": []
+    },
+    "worker_elapsed_s": 0.135
+  },
+  "worker_3_h2_qir_and_rus": {
+    "dynamic_6reset_hugr_execution": {
+      "Helios-1E-lite": {
+        "attempt_count_histogram_X": {
+          "1": 327,
+          "2": 110,
+          "3": 54,
+          "4": 14,
+          "5": 3,
+          "6": 4
+        },
+        "bloch_expectation_X": 0.5686,
+        "bloch_expectation_Y": 0.7378,
+        "cumulative_6reset_success_rate": 0.99707,
+        "job_id": "d8ed2809-6a6a-4761-9dc8-3ead27887f09",
+        "n_shots_per_basis": 512,
+        "synthesized_angle_deg": 52.38,
+        "theoretical_6reset_success_rate": 0.99722,
+        "theoretical_X_3_over_5": 0.6,
+        "theoretical_Y_4_over_5": 0.8,
+        "theoretical_arccos_3_5_deg": 53.13
+      },
+      "SelenePlus": {
+        "attempt_count_histogram_X": {
+          "1": 311,
+          "2": 127,
+          "3": 42,
+          "4": 15,
+          "5": 12,
+          "6": 5
+        },
+        "bloch_expectation_X": 0.5914,
+        "bloch_expectation_Y": 0.749,
+        "cumulative_6reset_success_rate": 0.99512,
+        "job_id": "3beaeffc-7d53-4944-a326-1911a0d69e5a",
+        "n_shots_per_basis": 512,
+        "synthesized_angle_deg": 51.71,
+        "theoretical_6reset_success_rate": 0.99722,
+        "theoretical_X_3_over_5": 0.6,
+        "theoretical_Y_4_over_5": 0.8,
+        "theoretical_arccos_3_5_deg": 53.13
+      }
+    },
+    "guppy4h2_qir_compilation": {
+      "hosted_qir_vs_pytket_demarcation": "Confirmed via Jobs d5a969da / b1f0c5b9: 0.00-HQC hosted H2-Emulator & H2-1LE ingest pytket JSON circuits (qnx.circuits.upload), while qnx.qir.upload bitcode targets commercial H2-1E/H2-2E/H2-2SC QIR runners; dynamic 6-reset HUGR executes live at 0.00 HQC on Helios-1E-lite, SelenePlus, and Modal selene_sim.",
+      "hugr_qir_version": "0.4.1",
+      "qir_bitcode_bytes": 6860,
+      "qir_llvm_ir_lines": 357,
+      "qircheck_validated": true,
+      "qis_call_histogram": {
+        "__quantum__qis__mz__body": 13,
+        "__quantum__qis__phasedx__body": 110,
+        "__quantum__qis__reset__body": 12,
+        "__quantum__qis__rz__body": 74,
+        "__quantum__qis__rzz__body": 60,
+        "__quantum__rt__initialize": 1,
+        "__quantum__rt__int_record_output": 3,
+        "__quantum__rt__read_result": 13
+      }
+    },
+    "h2_hosted_pytket_branch_verification": {
+      "H2-1LE": {
+        "compile_job_id": "ef6c6e84-1db2-4858-9a05-af47151330b0",
+        "execute_job_id": "e9cda1b1-6c8b-4c42-a58b-ac9feabf43ef",
+        "failure_branch_Z_purity_c_eq_1": 1.0,
+        "postselected_bloch_X": 0.5463,
+        "postselected_bloch_Y": 0.7857,
+        "single_try_success_rate_00": 0.61133,
+        "theoretical_5_over_8": 0.625
+      },
+      "H2-Emulator": {
+        "compile_job_id": "666a17af-1798-491f-9eb6-9ca553503922",
+        "execute_job_id": "24b75ac8-125a-48de-ae14-e12aeac0aae7",
+        "failure_branch_Z_purity_c_eq_1": 0.9747,
+        "postselected_bloch_X": 0.5987,
+        "postselected_bloch_Y": 0.7852,
+        "single_try_success_rate_00": 0.61328,
+        "theoretical_5_over_8": 0.625
+      }
+    },
+    "worker_elapsed_s": 0.751
+  },
+  "worker_4_iceberg_and_modal_selene": {
+    "gate_g4_6qubit_qft_cpu_floor_us": 28.814,
+    "helios_1e_lite_iceberg_8_6_2_qft": {
+      "backend": "Helios-1E-lite",
+      "code_parameters": "[[8, 6, 2]] (1 block = 6 logical dancer tracks, d = 2, n_qubits_cap = 16)",
+      "hosted_zero_hqc": true,
+      "job_id": "70bc9c8c-7603-4352-be09-57e53eb959d1",
+      "pareto_frontier": [
+        {
+          "all_zero_correct_shots": 496,
+          "completed_shots": 500,
+          "completed_yield_pct": 100.0,
+          "config": "unencoded_6q",
+          "early_exit_discard_pct": 0.0,
+          "early_exit_shots": 0,
+          "postselected_logical_fidelity_pct": 99.2,
+          "qed_threshold": null,
+          "total_shots": 500,
+          "undetected_error_shots": 4
+        },
+        {
+          "all_zero_correct_shots": 369,
+          "completed_shots": 386,
+          "completed_yield_pct": 77.2,
+          "config": "iceberg_8_6_2_tau50",
+          "early_exit_discard_pct": 22.8,
+          "early_exit_shots": 114,
+          "postselected_logical_fidelity_pct": 95.6,
+          "qed_threshold": 50,
+          "total_shots": 500,
+          "undetected_error_shots": 17
+        },
+        {
+          "all_zero_correct_shots": 286,
+          "completed_shots": 290,
+          "completed_yield_pct": 58.0,
+          "config": "iceberg_8_6_2_tau15",
+          "early_exit_discard_pct": 42.0,
+          "early_exit_shots": 210,
+          "postselected_logical_fidelity_pct": 98.62,
+          "qed_threshold": 15,
+          "total_shots": 500,
+          "undetected_error_shots": 4
+        },
+        {
+          "all_zero_correct_shots": 194,
+          "completed_shots": 196,
+          "completed_yield_pct": 39.2,
+          "config": "iceberg_8_6_2_tau5",
+          "early_exit_discard_pct": 60.8,
+          "early_exit_shots": 304,
+          "postselected_logical_fidelity_pct": 98.98,
+          "qed_threshold": 5,
+          "total_shots": 500,
+          "undetected_error_shots": 2
+        }
+      ]
+    },
+    "modal_eu_west_selene_sim": {
+      "aggregate_cloud_memory_mib": 16384,
+      "aggregate_cloud_vcpus": 8,
+      "ba137_leakage_repump_results": [
+        {
+          "depth": 2,
+          "elapsed_s": 19.912,
+          "kind": "ba137_leakage_repump",
+          "leaked_shot_fraction": 0.22333,
+          "n_shots": 600,
+          "p_leak_effective": 0.008,
+          "postselected_nonleaked_fidelity": 1.0,
+          "raw_survival_zero_fidelity": 0.77667,
+          "repump_on": false,
+          "sample_selene_metrics": {
+            "emulator": {
+              "shot_number": 0
+            },
+            "error_model": {
+              "interaction_leaks": 0,
+              "spontaneous_leaks": 0
+            },
+            "post_runtime": {
+              "custom_op_batch_count": 0,
+              "custom_op_individual_count": 0,
+              "measure_batch_count": 0,
+              "measure_individual_count": 0,
+              "measure_leaked_batch_count": 2,
+              "measure_leaked_individual_count": 2,
+              "reset_batch_count": 2,
+              "reset_individual_count": 2,
+              "rxy_batch_count": 12,
+              "rxy_individual_count": 12,
+              "rz_batch_count": 12,
+              "rz_individual_count": 12,
+              "rzz_batch_count": 4,
+              "rzz_individual_count": 4,
+              "total_duration_ns": 1740000
+            },
+            "user_program": {
+              "currently_allocated": 0,
+              "global_barrier_count": 0,
+              "local_barrier_count": 0,
+              "max_allocated": 2,
+              "measure_leaked_request_count": 2,
+              "measure_read_count": 4,
+              "measure_request_count": 0,
+              "qalloc_count": 2,
+              "qfree_count": 2,
+              "reset_count": 2,
+              "rxy_count": 12,
+              "rz_count": 12,
+              "rzz_count": 4
+            }
+          },
+          "trace_event_count_shot0": 140
+        },
+        {
+          "depth": 2,
+          "elapsed_s": 17.017,
+          "kind": "ba137_leakage_repump",
+          "leaked_shot_fraction": 0.035,
+          "n_shots": 600,
+          "p_leak_effective": 0.001184,
+          "postselected_nonleaked_fidelity": 1.0,
+          "raw_survival_zero_fidelity": 0.965,
+          "repump_on": true,
+          "sample_selene_metrics": {
+            "emulator": {
+              "shot_number": 0
+            },
+            "error_model": {
+              "interaction_leaks": 0,
+              "spontaneous_leaks": 0
+            },
+            "post_runtime": {
+              "custom_op_batch_count": 0,
+              "custom_op_individual_count": 0,
+              "measure_batch_count": 0,
+              "measure_individual_count": 0,
+              "measure_leaked_batch_count": 2,
+              "measure_leaked_individual_count": 2,
+              "reset_batch_count": 2,
+              "reset_individual_count": 2,
+              "rxy_batch_count": 12,
+              "rxy_individual_count": 12,
+              "rz_batch_count": 12,
+              "rz_individual_count": 12,
+              "rzz_batch_count": 4,
+              "rzz_individual_count": 4,
+              "total_duration_ns": 1836000
+            },
+            "user_program": {
+              "currently_allocated": 0,
+              "global_barrier_count": 0,
+              "local_barrier_count": 0,
+              "max_allocated": 2,
+              "measure_leaked_request_count": 2,
+              "measure_read_count": 4,
+              "measure_request_count": 0,
+              "qalloc_count": 2,
+              "qfree_count": 2,
+              "reset_count": 2,
+              "rxy_count": 12,
+              "rz_count": 12,
+              "rzz_count": 4
+            }
+          },
+          "trace_event_count_shot0": 140
+        },
+        {
+          "depth": 6,
+          "elapsed_s": 22.582,
+          "kind": "ba137_leakage_repump",
+          "leaked_shot_fraction": 0.54333,
+          "n_shots": 600,
+          "p_leak_effective": 0.008,
+          "postselected_nonleaked_fidelity": 1.0,
+          "raw_survival_zero_fidelity": 0.45667,
+          "repump_on": false,
+          "sample_selene_metrics": {
+            "emulator": {
+              "shot_number": 0
+            },
+            "error_model": {
+              "interaction_leaks": 1,
+              "spontaneous_leaks": 1
+            },
+            "post_runtime": {
+              "custom_op_batch_count": 0,
+              "custom_op_individual_count": 0,
+              "measure_batch_count": 0,
+              "measure_individual_count": 0,
+              "measure_leaked_batch_count": 2,
+              "measure_leaked_individual_count": 2,
+              "reset_batch_count": 2,
+              "reset_individual_count": 2,
+              "rxy_batch_count": 36,
+              "rxy_individual_count": 36,
+              "rz_batch_count": 36,
+              "rz_individual_count": 36,
+              "rzz_batch_count": 12,
+              "rzz_individual_count": 12,
+              "total_duration_ns": 4580000
+            },
+            "user_program": {
+              "currently_allocated": 0,
+              "global_barrier_count": 0,
+              "local_barrier_count": 0,
+              "max_allocated": 2,
+              "measure_leaked_request_count": 2,
+              "measure_read_count": 2,
+              "measure_request_count": 0,
+              "qalloc_count": 2,
+              "qfree_count": 2,
+              "reset_count": 2,
+              "rxy_count": 36,
+              "rz_count": 36,
+              "rzz_count": 12
+            }
+          },
+          "trace_event_count_shot0": 356
+        },
+        {
+          "depth": 6,
+          "elapsed_s": 21.266,
+          "kind": "ba137_leakage_repump",
+          "leaked_shot_fraction": 0.11833,
+          "n_shots": 600,
+          "p_leak_effective": 0.001184,
+          "postselected_nonleaked_fidelity": 1.0,
+          "raw_survival_zero_fidelity": 0.88167,
+          "repump_on": true,
+          "sample_selene_metrics": {
+            "emulator": {
+              "shot_number": 0
+            },
+            "error_model": {
+              "interaction_leaks": 0,
+              "spontaneous_leaks": 0
+            },
+            "post_runtime": {
+              "custom_op_batch_count": 0,
+              "custom_op_individual_count": 0,
+              "measure_batch_count": 0,
+              "measure_individual_count": 0,
+              "measure_leaked_batch_count": 2,
+              "measure_leaked_individual_count": 2,
+              "reset_batch_count": 2,
+              "reset_individual_count": 2,
+              "rxy_batch_count": 36,
+              "rxy_individual_count": 36,
+              "rz_batch_count": 36,
+              "rz_individual_count": 36,
+              "rzz_batch_count": 12,
+              "rzz_individual_count": 12,
+              "total_duration_ns": 4676000
+            },
+            "user_program": {
+              "currently_allocated": 0,
+              "global_barrier_count": 0,
+              "local_barrier_count": 0,
+              "max_allocated": 2,
+              "measure_leaked_request_count": 2,
+              "measure_read_count": 4,
+              "measure_request_count": 0,
+              "qalloc_count": 2,
+              "qfree_count": 2,
+              "reset_count": 2,
+              "rxy_count": 36,
+              "rz_count": 36,
+              "rzz_count": 12
+            }
+          },
+          "trace_event_count_shot0": 364
+        },
+        {
+          "depth": 12,
+          "elapsed_s": 1.107,
+          "kind": "ba137_leakage_repump",
+          "leaked_shot_fraction": 0.775,
+          "n_shots": 600,
+          "p_leak_effective": 0.008,
+          "postselected_nonleaked_fidelity": 1.0,
+          "raw_survival_zero_fidelity": 0.225,
+          "repump_on": false,
+          "sample_selene_metrics": {
+            "emulator": {
+              "shot_number": 0
+            },
+            "error_model": {
+              "interaction_leaks": 1,
+              "spontaneous_leaks": 1
+            },
+            "post_runtime": {
+              "custom_op_batch_count": 0,
+              "custom_op_individual_count": 0,
+              "measure_batch_count": 0,
+              "measure_individual_count": 0,
+              "measure_leaked_batch_count": 2,
+              "measure_leaked_individual_count": 2,
+              "reset_batch_count": 2,
+              "reset_individual_count": 2,
+              "rxy_batch_count": 72,
+              "rxy_individual_count": 72,
+              "rz_batch_count": 72,
+              "rz_individual_count": 72,
+              "rzz_batch_count": 24,
+              "rzz_individual_count": 24,
+              "total_duration_ns": 8840000
+            },
+            "user_program": {
+              "currently_allocated": 0,
+              "global_barrier_count": 0,
+              "local_barrier_count": 0,
+              "max_allocated": 2,
+              "measure_leaked_request_count": 2,
+              "measure_read_count": 2,
+              "measure_request_count": 0,
+              "qalloc_count": 2,
+              "qfree_count": 2,
+              "reset_count": 2,
+              "rxy_count": 72,
+              "rz_count": 72,
+              "rzz_count": 24
+            }
+          },
+          "trace_event_count_shot0": 692
+        },
+        {
+          "depth": 12,
+          "elapsed_s": 16.883,
+          "kind": "ba137_leakage_repump",
+          "leaked_shot_fraction": 0.175,
+          "n_shots": 600,
+          "p_leak_effective": 0.001184,
+          "postselected_nonleaked_fidelity": 1.0,
+          "raw_survival_zero_fidelity": 0.825,
+          "repump_on": true,
+          "sample_selene_metrics": {
+            "emulator": {
+              "shot_number": 0
+            },
+            "error_model": {
+              "interaction_leaks": 1,
+              "spontaneous_leaks": 1
+            },
+            "post_runtime": {
+              "custom_op_batch_count": 0,
+              "custom_op_individual_count": 0,
+              "measure_batch_count": 0,
+              "measure_individual_count": 0,
+              "measure_leaked_batch_count": 2,
+              "measure_leaked_individual_count": 2,
+              "reset_batch_count": 2,
+              "reset_individual_count": 2,
+              "rxy_batch_count": 72,
+              "rxy_individual_count": 72,
+              "rz_batch_count": 72,
+              "rz_individual_count": 72,
+              "rzz_batch_count": 24,
+              "rzz_individual_count": 24,
+              "total_duration_ns": 8936000
+            },
+            "user_program": {
+              "currently_allocated": 0,
+              "global_barrier_count": 0,
+              "local_barrier_count": 0,
+              "max_allocated": 2,
+              "measure_leaked_request_count": 2,
+              "measure_read_count": 2,
+              "measure_request_count": 0,
+              "qalloc_count": 2,
+              "qfree_count": 2,
+              "reset_count": 2,
+              "rxy_count": 72,
+              "rz_count": 72,
+              "rzz_count": 24
+            }
+          },
+          "trace_event_count_shot0": 692
+        }
+      ],
+      "block_network_airgapped": true,
+      "container_memory_mib": 4096,
+      "container_vcpus": 2,
+      "local_mac_selene_ram_mb": 0.0,
+      "modal_app_name": "quantum-krump-selene-k334",
+      "modal_region": "eu-west",
+      "parallel_containers_max": 4,
+      "qccd_dd_idling_results": [
+        {
+          "cpu_count": 18,
+          "elapsed_s": 20.984,
+          "enable_dd": false,
+          "host": "modal",
+          "kind": "qccd_dd_idling",
+          "n_idle_windows": 2,
+          "quasistatic_ensemble_coherence": 0.9385,
+          "selene_fixed_detuning_return_prob": 0.855
+        },
+        {
+          "cpu_count": 18,
+          "elapsed_s": 0.317,
+          "enable_dd": true,
+          "host": "modal",
+          "kind": "qccd_dd_idling",
+          "n_idle_windows": 2,
+          "quasistatic_ensemble_coherence": 0.99997,
+          "selene_fixed_detuning_return_prob": 1.0
+        },
+        {
+          "cpu_count": 18,
+          "elapsed_s": 0.26,
+          "enable_dd": false,
+          "host": "modal",
+          "kind": "qccd_dd_idling",
+          "n_idle_windows": 4,
+          "quasistatic_ensemble_coherence": 0.77199,
+          "selene_fixed_detuning_return_prob": 0.4775
+        },
+        {
+          "cpu_count": 18,
+          "elapsed_s": 0.269,
+          "enable_dd": true,
+          "host": "modal",
+          "kind": "qccd_dd_idling",
+          "n_idle_windows": 4,
+          "quasistatic_ensemble_coherence": 0.99994,
+          "selene_fixed_detuning_return_prob": 1.0
+        },
+        {
+          "cpu_count": 18,
+          "elapsed_s": 0.274,
+          "enable_dd": false,
+          "host": "modal",
+          "kind": "qccd_dd_idling",
+          "n_idle_windows": 8,
+          "quasistatic_ensemble_coherence": 0.41532,
+          "selene_fixed_detuning_return_prob": 0.0
+        },
+        {
+          "cpu_count": 18,
+          "elapsed_s": 16.915,
+          "enable_dd": true,
+          "host": "modal",
+          "kind": "qccd_dd_idling",
+          "n_idle_windows": 8,
+          "quasistatic_ensemble_coherence": 0.99987,
+          "selene_fixed_detuning_return_prob": 1.0
+        },
+        {
+          "cpu_count": 18,
+          "elapsed_s": 0.276,
+          "enable_dd": false,
+          "host": "modal",
+          "kind": "qccd_dd_idling",
+          "n_idle_windows": 16,
+          "quasistatic_ensemble_coherence": 0.45874,
+          "selene_fixed_detuning_return_prob": 1.0
+        },
+        {
+          "cpu_count": 18,
+          "elapsed_s": 0.286,
+          "enable_dd": true,
+          "host": "modal",
+          "kind": "qccd_dd_idling",
+          "n_idle_windows": 16,
+          "quasistatic_ensemble_coherence": 0.99977,
+          "selene_fixed_detuning_return_prob": 1.0
+        }
+      ],
+      "total_parallel_tasks": 18,
+      "toyk2_4_2_2_iceberg_results": [
+        {
+          "completed_shots": 800,
+          "early_exit_discard_rate": 0.0,
+          "elapsed_s": 16.807,
+          "encoded_4_2_2": false,
+          "kind": "toyk2_iceberg_qed",
+          "n_shots": 800,
+          "postselected_logical_fidelity": 0.89875,
+          "sample_selene_metrics": {
+            "emulator": {
+              "shot_number": 0
+            },
+            "error_model": {
+              "errors_1q_x": 0,
+              "errors_1q_y": 0,
+              "errors_1q_z": 0,
+              "errors_2q_ix": 1,
+              "errors_2q_iy": 0,
+              "errors_2q_iz": 0,
+              "errors_2q_xi": 0,
+              "errors_2q_xx": 0,
+              "errors_2q_xy": 0,
+              "errors_2q_xz": 0,
+              "errors_2q_yi": 0,
+              "errors_2q_yx": 0,
+              "errors_2q_yy": 0,
+              "errors_2q_yz": 0,
+              "errors_2q_zi": 0,
+              "errors_2q_zx": 0,
+              "errors_2q_zy": 0,
+              "errors_2q_zz": 0,
+              "gates_1q": 108,
+              "gates_2q": 12,
+              "init_errors": 0,
+              "inits": 2,
+              "measurement_errors": 0,
+              "measurements": 2
+            },
+            "post_runtime": {
+              "custom_op_batch_count": 0,
+              "custom_op_individual_count": 0,
+              "measure_batch_count": 2,
+              "measure_individual_count": 2,
+              "measure_leaked_batch_count": 0,
+              "measure_leaked_individual_count": 0,
+              "reset_batch_count": 2,
+              "reset_individual_count": 2,
+              "rxy_batch_count": 48,
+              "rxy_individual_count": 48,
+              "rz_batch_count": 60,
+              "rz_individual_count": 60,
+              "rzz_batch_count": 12,
+              "rzz_individual_count": 12,
+              "total_duration_ns": 5156000
+            },
+            "user_program": {
+              "currently_allocated": 0,
+              "global_barrier_count": 0,
+              "local_barrier_count": 0,
+              "max_allocated": 2,
+              "measure_leaked_request_count": 0,
+              "measure_read_count": 2,
+              "measure_request_count": 2,
+              "qalloc_count": 2,
+              "qfree_count": 2,
+              "reset_count": 2,
+              "rxy_count": 48,
+              "rz_count": 60,
+              "rzz_count": 12
+            }
+          },
+          "threshold": 999
+        },
+        {
+          "completed_shots": 120,
+          "early_exit_discard_rate": 0.85,
+          "elapsed_s": 23.109,
+          "encoded_4_2_2": true,
+          "kind": "toyk2_iceberg_qed",
+          "n_shots": 800,
+          "postselected_logical_fidelity": 0.96667,
+          "sample_selene_metrics": {
+            "emulator": {
+              "shot_number": 0
+            },
+            "error_model": {
+              "errors_1q_x": 0,
+              "errors_1q_y": 0,
+              "errors_1q_z": 0,
+              "errors_2q_ix": 0,
+              "errors_2q_iy": 0,
+              "errors_2q_iz": 0,
+              "errors_2q_xi": 0,
+              "errors_2q_xx": 0,
+              "errors_2q_xy": 0,
+              "errors_2q_xz": 0,
+              "errors_2q_yi": 0,
+              "errors_2q_yx": 0,
+              "errors_2q_yy": 0,
+              "errors_2q_yz": 0,
+              "errors_2q_zi": 0,
+              "errors_2q_zx": 0,
+              "errors_2q_zy": 1,
+              "errors_2q_zz": 0,
+              "gates_1q": 240,
+              "gates_2q": 45,
+              "init_errors": 0,
+              "inits": 21,
+              "measurement_errors": 0,
+              "measurements": 17
+            },
+            "post_runtime": {
+              "custom_op_batch_count": 0,
+              "custom_op_individual_count": 0,
+              "measure_batch_count": 17,
+              "measure_individual_count": 17,
+              "measure_leaked_batch_count": 0,
+              "measure_leaked_individual_count": 0,
+              "reset_batch_count": 21,
+              "reset_individual_count": 21,
+              "rxy_batch_count": 117,
+              "rxy_individual_count": 117,
+              "rz_batch_count": 123,
+              "rz_individual_count": 123,
+              "rzz_batch_count": 45,
+              "rzz_individual_count": 45,
+              "total_duration_ns": 18292300
+            },
+            "user_program": {
+              "currently_allocated": 4,
+              "global_barrier_count": 0,
+              "local_barrier_count": 0,
+              "max_allocated": 8,
+              "measure_leaked_request_count": 0,
+              "measure_read_count": 17,
+              "measure_request_count": 17,
+              "qalloc_count": 21,
+              "qfree_count": 17,
+              "reset_count": 21,
+              "rxy_count": 117,
+              "rz_count": 123,
+              "rzz_count": 45
+            }
+          },
+          "threshold": 20
+        },
+        {
+          "completed_shots": 72,
+          "early_exit_discard_rate": 0.91,
+          "elapsed_s": 24.963,
+          "encoded_4_2_2": true,
+          "kind": "toyk2_iceberg_qed",
+          "n_shots": 800,
+          "postselected_logical_fidelity": 0.93056,
+          "sample_selene_metrics": {
+            "emulator": {
+              "shot_number": 0
+            },
+            "error_model": {
+              "errors_1q_x": 0,
+              "errors_1q_y": 1,
+              "errors_1q_z": 0,
+              "errors_2q_ix": 0,
+              "errors_2q_iy": 0,
+              "errors_2q_iz": 0,
+              "errors_2q_xi": 0,
+              "errors_2q_xx": 0,
+              "errors_2q_xy": 0,
+              "errors_2q_xz": 0,
+              "errors_2q_yi": 0,
+              "errors_2q_yx": 0,
+              "errors_2q_yy": 0,
+              "errors_2q_yz": 0,
+              "errors_2q_zi": 0,
+              "errors_2q_zx": 0,
+              "errors_2q_zy": 0,
+              "errors_2q_zz": 0,
+              "gates_1q": 1098,
+              "gates_2q": 211,
+              "init_errors": 0,
+              "inits": 79,
+              "measurement_errors": 0,
+              "measurements": 75
+            },
+            "post_runtime": {
+              "custom_op_batch_count": 0,
+              "custom_op_individual_count": 0,
+              "measure_batch_count": 75,
+              "measure_individual_count": 75,
+              "measure_leaked_batch_count": 0,
+              "measure_leaked_individual_count": 0,
+              "reset_batch_count": 79,
+              "reset_individual_count": 79,
+              "rxy_batch_count": 537,
+              "rxy_individual_count": 537,
+              "rz_batch_count": 561,
+              "rz_individual_count": 561,
+              "rzz_batch_count": 211,
+              "rzz_individual_count": 211,
+              "total_duration_ns": 83906100
+            },
+            "user_program": {
+              "currently_allocated": 4,
+              "global_barrier_count": 0,
+              "local_barrier_count": 0,
+              "max_allocated": 10,
+              "measure_leaked_request_count": 0,
+              "measure_read_count": 75,
+              "measure_request_count": 75,
+              "qalloc_count": 79,
+              "qfree_count": 75,
+              "reset_count": 79,
+              "rxy_count": 537,
+              "rz_count": 561,
+              "rzz_count": 211
+            }
+          },
+          "threshold": 6
+        },
+        {
+          "completed_shots": 5,
+          "early_exit_discard_rate": 0.99375,
+          "elapsed_s": 21.262,
+          "encoded_4_2_2": true,
+          "kind": "toyk2_iceberg_qed",
+          "n_shots": 800,
+          "postselected_logical_fidelity": 1.0,
+          "sample_selene_metrics": {
+            "emulator": {
+              "shot_number": 0
+            },
+            "error_model": {
+              "errors_1q_x": 0,
+              "errors_1q_y": 0,
+              "errors_1q_z": 0,
+              "errors_2q_ix": 0,
+              "errors_2q_iy": 0,
+              "errors_2q_iz": 0,
+              "errors_2q_xi": 0,
+              "errors_2q_xx": 1,
+              "errors_2q_xy": 0,
+              "errors_2q_xz": 0,
+              "errors_2q_yi": 0,
+              "errors_2q_yx": 0,
+              "errors_2q_yy": 0,
+              "errors_2q_yz": 0,
+              "errors_2q_zi": 0,
+              "errors_2q_zx": 0,
+              "errors_2q_zy": 0,
+              "errors_2q_zz": 0,
+              "gates_1q": 220,
+              "gates_2q": 45,
+              "init_errors": 0,
+              "inits": 19,
+              "measurement_errors": 0,
+              "measurements": 11
+            },
+            "post_runtime": {
+              "custom_op_batch_count": 0,
+              "custom_op_individual_count": 0,
+              "measure_batch_count": 11,
+              "measure_individual_count": 11,
+              "measure_leaked_batch_count": 0,
+              "measure_leaked_individual_count": 0,
+              "reset_batch_count": 19,
+              "reset_individual_count": 19,
+              "rxy_batch_count": 109,
+              "rxy_individual_count": 109,
+              "rz_batch_count": 111,
+              "rz_individual_count": 111,
+              "rzz_batch_count": 45,
+              "rzz_individual_count": 45,
+              "total_duration_ns": 17021100
+            },
+            "user_program": {
+              "currently_allocated": 8,
+              "global_barrier_count": 0,
+              "local_barrier_count": 0,
+              "max_allocated": 10,
+              "measure_leaked_request_count": 0,
+              "measure_read_count": 10,
+              "measure_request_count": 11,
+              "qalloc_count": 19,
+              "qfree_count": 11,
+              "reset_count": 19,
+              "rxy_count": 109,
+              "rz_count": 111,
+              "rzz_count": 45
+            }
+          },
+          "threshold": 2
+        }
+      ],
+      "wall_clock_s": 53.202
+    },
+    "worker_elapsed_s": 67.549
+  }
+}
