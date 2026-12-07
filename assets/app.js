@@ -7,7 +7,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint.pdf",
     title: "Master Monograph (English · 82 Pages)",
     abstract:
-      "We present Quantum Krump, an embodied curriculum, score calculus, theatrical architecture, and Physical AI ecosystem introducing superposition, entanglement, and phase interference via South Central LA Krump street dance, Laban Movement Analysis (LMA), 5-line Benesh Movement Notation (BMN), and category theory. Partner duets, Quantum Picturalism/QCM staves, and Tessa lattices compile in DisCoPy as a †-compact Frobenius category (C_Krump), verified across 86/86 zero-sorry Lean 4.35.0 theorems and staged in 11th Quantum Dimension (20 dancers). Across 44 provenance- and citation-audited lanes, we verify 182,272 physical QPU shots in 64.0 s on 156-qubit IBM Heron r2 (ibm_fez, ibm_kingston: 23.74σ CHSH, 97.36% tomography, 96.34% +111.5σ 4-genre Mermin–Peres vs. 8/9, 105× 151q depth-3 graph-state win, 85.54% 5-hop if_else relay, and 102q/106q 13-hexagon loop verification), Quantinuum Helios-1E-lite emulation (99.41%; 0 physical trapped-ion shots), 13 Moth API jobs, HiGHS MILP & (w ≥ 66, k_T ≥ 45) classical ceilings, QK-WM-v2/SwarmWorld (88.67% ACI; N = 0 human RCT subjects), and quantum-free KrumpRobot Unitree G1 control (0 physical robot trials)."
+      "We present Quantum Krump, an embodied curriculum, score calculus, theatrical architecture, and Physical AI ecosystem introducing superposition, entanglement, and phase interference via South Central LA Krump street dance, Laban Movement Analysis (LMA), 5-line Benesh Movement Notation (BMN), and category theory. Partner duets, Quantum Picturalism/QCM staves, and Tessa lattices compile in DisCoPy as a †-compact Frobenius category (C_Krump), verified across 92/92 zero-sorry Lean 4.35.0 theorems and staged in 11th Quantum Dimension (20 dancers). Across 45 provenance- and citation-audited lanes, we verify 311,296 physical QPU shots in 110.0 s on 156-qubit IBM Heron r2 (ibm_fez, ibm_kingston, ibm_marrakesh: 23.74σ CHSH, 97.36% tomography, 96.34% +111.5σ 4-genre Mermin–Peres vs. 8/9, 105× 151q depth-3 graph-state win, 85.54% 5-hop if_else relay, and 102q/106q 13-hexagon loop verification), Quantinuum Helios-1E-lite emulation (99.41%; 0 physical trapped-ion shots), 13 Moth API jobs, HiGHS MILP & (w ≥ 66, k_T ≥ 45) classical ceilings, QK-WM-v2/SwarmWorld (88.67% ACI; N = 0 human RCT subjects), and quantum-free KrumpRobot Unitree G1 control (0 physical robot trials)."
   },
   fr: {
     label: "Français",
@@ -15,7 +15,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-fr.pdf",
     title: "Monographie de référence (Français · 55 Pages)",
     abstract:
-      "Nous présentons Quantum Krump, un curriculum incarné, un calcul choréologique, une architecture théâtrale et un écosystème d'IA physique introduisant superposition, intrication et interférence par le Krump, l'analyse Laban (LMA), la notation Benesh à 5 lignes (BMN) et la théorie des catégories. Les duos, portées Picturalisme/QCM et réseaux Tessa se compilent sous DisCoPy en une catégorie de Frobenius †-compacte (C_Krump), vérifiée sur 86/86 théorèmes sans sorry dans Lean 4.35.0 et mise en scène dans 11th Quantum Dimension (20 danseurs). Sur 44 voies auditées, nous vérifions 182 272 tirs QPU physiques en 64,0 s sur IBM Heron r2 156q (ibm_fez, ibm_kingston : CHSH à 23,74σ, tomographie 97,36 %, Mermin–Peres 4 genres 96,34 % +111,5σ, gain 105× d'état-graphe 151q, relais if_else 5 sauts 85,54 % et boucles 13 hexagones 102q/106q), l'émulation Helios-1E-lite (99,41 % ; 0 tir physique à ions piégés), 13 jobs Moth API, les plafonds HiGHS MILP & (w ≥ 66, k_T ≥ 45), QK-WM-v2 (88,67 % ACI ; N = 0 sujets humains) et le pipeline sans circuits quantiques KrumpRobot sur Unitree G1 (0 essai robot physique)."
+      "Nous présentons Quantum Krump, un curriculum incarné, un calcul choréologique, une architecture théâtrale et un écosystème d'IA physique introduisant superposition, intrication et interférence par le Krump, l'analyse Laban (LMA), la notation Benesh à 5 lignes (BMN) et la théorie des catégories. Les duos, portées Picturalisme/QCM et réseaux Tessa se compilent sous DisCoPy en une catégorie de Frobenius †-compacte (C_Krump), vérifiée sur 92/92 théorèmes sans sorry dans Lean 4.35.0 et mise en scène dans 11th Quantum Dimension (20 danseurs). Sur 45 voies auditées, nous vérifions 311 296 tirs QPU physiques en 110,0 s sur IBM Heron r2 156q (ibm_fez, ibm_kingston, ibm_marrakesh : CHSH à 23,74σ, tomographie 97,36 %, Mermin–Peres 4 genres 96,34 % +111,5σ, gain 105× d'état-graphe 151q, relais if_else 5 sauts 85,54 % et boucles 13 hexagones 102q/106q), l'émulation Helios-1E-lite (99,41 % ; 0 tir physique à ions piégés), 13 jobs Moth API, les plafonds HiGHS MILP & (w ≥ 66, k_T ≥ 45), QK-WM-v2 (88,67 % ACI ; N = 0 sujets humains) et le pipeline sans circuits quantiques KrumpRobot sur Unitree G1 (0 essai robot physique)."
   },
   de: {
     label: "Deutsch",
@@ -23,7 +23,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-de.pdf",
     title: "Referenzmonografie (Deutsch · 60 Seiten)",
     abstract:
-      "Wir präsentieren Quantum Krump, ein verkörpertes Curriculum, einen Partiturkalkül, eine Bühnenarchitektur und ein Physical-AI-Ökosystem zur Vermittlung von Superposition, Verschränkung und Phaseninterferenz durch Krump, Laban-Bewegungsanalyse (LMA), 5-Linien-Benesh-Notation (BMN) und Kategorientheorie. Partnerduette, Quantenpikturalismus/QCM-Systeme und Tessa-Gitter kompilieren in DisCoPy als †-kompakte Frobenius-Kategorie (C_Krump), geprüft über 86/86 sorry-freie Lean-4.35.0-Theoreme und inszeniert in 11th Quantum Dimension (20 Tanzende). Über 44 geprüfte Lanes verifizieren wir 182.272 physische QPU-Shots in 64,0 s auf 156-Qubit IBM Heron r2 (ibm_fez, ibm_kingston: 23,74σ CHSH, 97,36 % Tomografie, 96,34 % +111,5σ 4-Genre-Mermin–Peres, 105× 151q Graph-State-Gewinn, 85,54 % 5-Hop-if_else-Relay & 102q/106q 13-Hexagon-Loop), Helios-1E-lite-Emulation (99,41 %; 0 physische Ionenfallen-Shots), 13 Moth-Cloud-Jobs, HiGHS-MILP-Klassikgrenzen, QK-WM-v2 (88,67 % ACI; N = 0 Probanden) sowie das quantenfreie KrumpRobot-System auf Unitree G1 (0 physische Roboterversuche)."
+      "Wir präsentieren Quantum Krump, ein verkörpertes Curriculum, einen Partiturkalkül, eine Bühnenarchitektur und ein Physical-AI-Ökosystem zur Vermittlung von Superposition, Verschränkung und Phaseninterferenz durch Krump, Laban-Bewegungsanalyse (LMA), 5-Linien-Benesh-Notation (BMN) und Kategorientheorie. Partnerduette, Quantenpikturalismus/QCM-Systeme und Tessa-Gitter kompilieren in DisCoPy als †-kompakte Frobenius-Kategorie (C_Krump), geprüft über 92/92 sorry-freie Lean-4.35.0-Theoreme und inszeniert in 11th Quantum Dimension (20 Tanzende). Über 45 geprüfte Lanes verifizieren wir 311.296 physische QPU-Shots in 110,0 s auf 156-Qubit IBM Heron r2 (ibm_fez, ibm_kingston, ibm_marrakesh: 23,74σ CHSH, 97,36 % Tomografie, 96,34 % +111,5σ 4-Genre-Mermin–Peres, 105× 151q Graph-State-Gewinn, 85,54 % 5-Hop-if_else-Relay & 102q/106q 13-Hexagon-Loop), Helios-1E-lite-Emulation (99,41 %; 0 physische Ionenfallen-Shots), 13 Moth-Cloud-Jobs, HiGHS-MILP-Klassikgrenzen, QK-WM-v2 (88,67 % ACI; N = 0 Probanden) sowie das quantenfreie KrumpRobot-System auf Unitree G1 (0 physische Roboterversuche)."
   },
   nl: {
     label: "Nederlands",
@@ -31,7 +31,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-nl.pdf",
     title: "Referentiemonografie (Nederlands · 59 Pagina's)",
     abstract:
-      "Wij presenteren Quantum Krump, een belichaamd curriculum, partituurcalculus, theatrale architectuur en Physical AI-ecosysteem voor superpositie, verstrengeling en fase-interferentie via Krump, Laban-analyse (LMA), 5-lijns Benesh-notatie (BMN) en categorietheorie. Duetten, Quantum Picturalism/QCM-balken en Tessa-roosters compileren in DisCoPy als †-compacte Frobenius-categorie (C_Krump), geverifieerd over 86/86 sorry-vrije Lean 4.35.0-stellingen en opgevoerd in 11th Quantum Dimension (20 dansers). Over 44 gecontroleerde lanes verifiëren wij 182.272 fysieke QPU-shots in 64,0 s op 156-qubit IBM Heron r2 (ibm_fez, ibm_kingston: 23,74σ CHSH, 97,36 % tomografie, 96,34 % +111,5σ 4-genre Mermin–Peres, 105× 151q graafstaat-winst, 85,54 % 5-hop if_else-relay & 102q/106q 13-hexagoon-lus), Helios-1E-lite-emulatie (99,41 %; 0 fysieke ionenval-shots), 13 Moth API-jobs, HiGHS MILP-plafonds, QK-WM-v2 (88,67 % ACI; N = 0 proefpersonen) en de kwantumvrije KrumpRobot Unitree G1-pijplijn (0 fysieke robotproeven)."
+      "Wij presenteren Quantum Krump, een belichaamd curriculum, partituurcalculus, theatrale architectuur en Physical AI-ecosysteem voor superpositie, verstrengeling en fase-interferentie via Krump, Laban-analyse (LMA), 5-lijns Benesh-notatie (BMN) en categorietheorie. Duetten, Quantum Picturalism/QCM-balken en Tessa-roosters compileren in DisCoPy als †-compacte Frobenius-categorie (C_Krump), geverifieerd over 92/92 sorry-vrije Lean 4.35.0-stellingen en opgevoerd in 11th Quantum Dimension (20 dansers). Over 45 gecontroleerde lanes verifiëren wij 311.296 fysieke QPU-shots in 110,0 s op 156-qubit IBM Heron r2 (ibm_fez, ibm_kingston, ibm_marrakesh: 23,74σ CHSH, 97,36 % tomografie, 96,34 % +111,5σ 4-genre Mermin–Peres, 105× 151q graafstaat-winst, 85,54 % 5-hop if_else-relay & 102q/106q 13-hexagoon-lus), Helios-1E-lite-emulatie (99,41 %; 0 fysieke ionenval-shots), 13 Moth API-jobs, HiGHS MILP-plafonds, QK-WM-v2 (88,67 % ACI; N = 0 proefpersonen) en de kwantumvrije KrumpRobot Unitree G1-pijplijn (0 fysieke robotproeven)."
   },
   ja: {
     label: "日本語",
@@ -39,7 +39,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-ja.pdf",
     title: "マスター学術モノグラフ（日本語版・全66頁）",
     abstract:
-      "本稿は、クランプ（Krump）、ラバン運動解析（LMA）、5線ベネシュ舞踊記譜法（BMN）、応用圏論を通じて重ね合わせ・量子もつれ・位相干渉を導入する身体化カリキュラム、舞踊譜計算体系、舞台演出（20名編成『第11量子次元』）、およびフィジカルAIエコシステム『Quantum Krump』を提示する。デュエット、量子ピクチュラリズム/QCM譜表、Tessa市松格子はDisCoPy上で†-コンパクト・フロベニウス圏としてコンパイルされ、Lean 4.35.0にて86/86個のsorryゼロ定理として機械検証される。出典・引用監査済みの全44レーンにわたり、156量子ビットIBM Heron r2実機（ibm_fez・ibm_kingston、64.0秒・182,272物理QPUショット：23.74σ CHSH、トモグラフィ97.36%、4ジャンルMermin–Peres 96.34% +111.5σ、151qグラフ状態105倍勝利、102q/106q 13六角ループ検証）、Helios-1E-liteエミュレーション（99.41%；イオントラップ実機0回）、Moth API 13件、HiGHS MILP古典上限、QK-WM-v2（ACI 88.67%；被験者N=0）、および非量子KrumpRobot Unitree G1制御（実機試行0回）を検証する。"
+      "本稿は、クランプ（Krump）、ラバン運動解析（LMA）、5線ベネシュ舞踊記譜法（BMN）、応用圏論を通じて重ね合わせ・量子もつれ・位相干渉を導入する身体化カリキュラム、舞踊譜計算体系、舞台演出（20名編成『第11量子次元』）、およびフィジカルAIエコシステム『Quantum Krump』を提示する。デュエット、量子ピクチュラリズム/QCM譜表、Tessa市松格子はDisCoPy上で†-コンパクト・フロベニウス圏としてコンパイルされ、Lean 4.35.0にて92/92個のsorryゼロ定理として機械検証される。出典・引用監査済みの全45レーンにわたり、156量子ビットIBM Heron r2実機（ibm_fez・ibm_kingston・ibm_marrakesh、110.0秒・311,296物理QPUショット：23.74σ CHSH、トモグラフィ97.36%、4ジャンルMermin–Peres 96.34% +111.5σ、151qグラフ状態105倍勝利、102q/106q 13六角ループ検証）、Helios-1E-liteエミュレーション（99.41%；イオントラップ実機0回）、Moth API 13件、HiGHS MILP古典上限、QK-WM-v2（ACI 88.67%；被験者N=0）、および非量子KrumpRobot Unitree G1制御（実機試行0回）を検証する。"
   },
   ko: {
     label: "한국어",
@@ -47,7 +47,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-ko.pdf",
     title: "마스터 학술 모노그래프 (한국어판 · 57쪽)",
     abstract:
-      "우리는 크럼프(Krump), 라반 동작 분석(LMA), 5선 베네시 기보법(BMN) 및 범주론으로 중첩·얽힘·위상 간섭을 교육하는 신체화 커리큘럼, 무보 미적분, 20인 무용극 『11th Quantum Dimension』 및 피지컬 AI 생태계 『Quantum Krump』를 제시한다. 듀엣, 양자 픽추럴리즘/QCM 보표 및 Tessa 격자는 DisCoPy에서 †-컴팩트 프로베니우스 범주(C_Krump)로 컴파일되어 Lean 4.35.0의 86/86개 무-sorry 정리로 검증된다. 출처·인용 검증된 44개 레인에 걸쳐 156큐비트 IBM Heron r2 초전도 실기 182,272샷(ibm_fez·ibm_kingston, 64.0초: 23.74σ CHSH, 단층촬영 97.36%, 4장르 Mermin–Peres 96.34% +111.5σ, 151q 그래프 상태 105배 승리, 102q/106q 13육각 루프 검증), Helios-1E-lite 에뮬레이션(99.41%; 이온트랩 물리 샷 0회), Moth API 13건, HiGHS MILP 고전 상한선, QK-WM-v2(ACI 88.67%; 인간 피험자 N=0) 및 비양자 KrumpRobot Unitree G1 제어(물리 로봇 실험 0회)를 입증한다."
+      "우리는 크럼프(Krump), 라반 동작 분석(LMA), 5선 베네시 기보법(BMN) 및 범주론으로 중첩·얽힘·위상 간섭을 교육하는 신체화 커리큘럼, 무보 미적분, 20인 무용극 『11th Quantum Dimension』 및 피지컬 AI 생태계 『Quantum Krump』를 제시한다. 듀엣, 양자 픽추럴리즘/QCM 보표 및 Tessa 격자는 DisCoPy에서 †-컴팩트 프로베니우스 범주(C_Krump)로 컴파일되어 Lean 4.35.0의 92/92개 무-sorry 정리로 검증된다. 출처·인용 검증된 45개 레인에 걸쳐 156큐비트 IBM Heron r2 초전도 실기 311,296샷(ibm_fez·ibm_kingston·ibm_marrakesh, 110.0초: 23.74σ CHSH, 단층촬영 97.36%, 4장르 Mermin–Peres 96.34% +111.5σ, 151q 그래프 상태 105배 승리, 102q/106q 13육각 루프 검증), Helios-1E-lite 에뮬레이션(99.41%; 이온트랩 물리 샷 0회), Moth API 13건, HiGHS MILP 고전 상한선, QK-WM-v2(ACI 88.67%; 인간 피험자 N=0) 및 비양자 KrumpRobot Unitree G1 제어(물리 로봇 실험 0회)를 입증한다."
   },
   zh: {
     label: "中文",
@@ -55,7 +55,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-zh.pdf",
     title: "完整学术专著预印本（中文版 · 55 页）",
     abstract:
-      "本文提出《量子克朗普》(Quantum Krump)——结合狂涌街舞（Krump）、拉班动作分析（LMA）、五线贝内什记谱法（BMN）与范畴论的具身课程、舞谱演算、20 人舞剧《第 11 量子维度》及物理 AI 生态系统。双人舞、量子图示主义/QCM 谱表与 Tessa 晶格在 DisCoPy 中编译为 †-紧致弗罗贝尼乌斯范畴（C_Krump），经 Lean 4.35.0 机器验证 86/86 条零 sorry 定理。跨越经文献溯源与引文核验的 44 条基准通道，我们在 156 比特 IBM Heron r2 超导真机（ibm_fez、ibm_kingston）上以 64.0 s 验证 182,272 次物理 QPU 采样（23.74σ CHSH、97.36% 层析、96.34% +111.5σ 四舞种 Mermin–Peres、105 倍 151q 图态优势与 102q/106q 13 六角环验证），结合 Helios-1E-lite 模拟（99.41%；0 次离子阱物理采样）、13 项 Moth 云端作业、HiGHS MILP 经典上界、QK-WM-v2（ACI 88.67%；受试者 N=0）及无量子电路 KrumpRobot Unitree G1 控制（0 次实体机器人试验）。"
+      "本文提出《量子克朗普》(Quantum Krump)——结合狂涌街舞（Krump）、拉班动作分析（LMA）、五线贝内什记谱法（BMN）与范畴论的具身课程、舞谱演算、20 人舞剧《第 11 量子维度》及物理 AI 生态系统。双人舞、量子图示主义/QCM 谱表与 Tessa 晶格在 DisCoPy 中编译为 †-紧致弗罗贝尼乌斯范畴（C_Krump），经 Lean 4.35.0 机器验证 92/92 条零 sorry 定理。跨越经文献溯源与引文核验的 45 条基准通道，我们在 156 比特 IBM Heron r2 超导真机（ibm_fez、ibm_kingston、ibm_marrakesh）上以 110.0 s 验证 311,296 次物理 QPU 采样（23.74σ CHSH、97.36% 层析、96.34% +111.5σ 四舞种 Mermin–Peres、105 倍 151q 图态优势与 102q/106q 13 六角环验证），结合 Helios-1E-lite 模拟（99.41%；0 次离子阱物理采样）、13 项 Moth 云端作业、HiGHS MILP 经典上界、QK-WM-v2（ACI 88.67%；受试者 N=0）及无量子电路 KrumpRobot Unitree G1 控制（0 次实体机器人试验）。"
   },
   fil: {
     label: "Filipino",
@@ -63,7 +63,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-fil.pdf",
     title: "Master Preprint Monograph (Filipino · 62 Pahina)",
     abstract:
-      "Ipinakikilala namin ang Quantum Krump, isang nakasakatawang kurikulum, kalkulus ng piyesa, arkitektura sa tanghalan (11th Quantum Dimension, 20 mananayaw), at ekosistemang Physical AI na nagtuturo ng superposisyon, entanglement, at phase interference sa pamamagitan ng Krump, Laban Movement Analysis (LMA), 5-line Benesh Notation (BMN), at teorya ng kategorya. Ang mga duet, Quantum Picturalism/QCM staves, at Tessa lattices ay kinokompila sa DisCoPy bilang †-compact Frobenius category (C_Krump) na beripikado sa 86/86 zero-sorry Lean 4.35.0 na teorema. Sa 44 provenance- at citation-audited lanes, bineripika namin ang 182,272 pisikal na QPU shots sa 64.0 s sa 156-qubit IBM Heron r2 (ibm_fez, ibm_kingston: 23.74σ CHSH, 97.36% tomography, 96.34% +111.5σ 4-genre Mermin–Peres, 105× 151q graph-state win & 102q/106q 13-hexagon loop), Helios-1E-lite emulation (99.41%; 0 pisikal na trapped-ion shots), 13 Moth API jobs, HiGHS MILP ceilings, QK-WM-v2 (88.67% ACI; N = 0 kalahok), at quantum-free KrumpRobot Unitree G1 control (0 pisikal na pagsubok sa robot)."
+      "Ipinakikilala namin ang Quantum Krump, isang nakasakatawang kurikulum, kalkulus ng piyesa, arkitektura sa tanghalan (11th Quantum Dimension, 20 mananayaw), at ekosistemang Physical AI na nagtuturo ng superposisyon, entanglement, at phase interference sa pamamagitan ng Krump, Laban Movement Analysis (LMA), 5-line Benesh Notation (BMN), at teorya ng kategorya. Ang mga duet, Quantum Picturalism/QCM staves, at Tessa lattices ay kinokompila sa DisCoPy bilang †-compact Frobenius category (C_Krump) na beripikado sa 92/92 zero-sorry Lean 4.35.0 na teorema. Sa 45 provenance- at citation-audited lanes, bineripika namin ang 311,296 pisikal na QPU shots sa 110.0 s sa 156-qubit IBM Heron r2 (ibm_fez, ibm_kingston, ibm_marrakesh: 23.74σ CHSH, 97.36% tomography, 96.34% +111.5σ 4-genre Mermin–Peres, 105× 151q graph-state win & 102q/106q 13-hexagon loop), Helios-1E-lite emulation (99.41%; 0 pisikal na trapped-ion shots), 13 Moth API jobs, HiGHS MILP ceilings, QK-WM-v2 (88.67% ACI; N = 0 kalahok), at quantum-free KrumpRobot Unitree G1 control (0 pisikal na pagsubok sa robot)."
   },
   hi: {
     label: "हिन्दी",
@@ -71,7 +71,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-hi.pdf",
     title: "मुख्य शोध मोनोग्राफ (हिन्दी संस्करण · 53 पृष्ठ)",
     abstract:
-      "हम क्वांटम क्रम्प (Quantum Krump) प्रस्तुत करते हैं—क्रम्प स्ट्रीट डांस, लाबान गति विश्लेषण (LMA), 5-रेखा बेनेश संकेतन (BMN) और श्रेणी सिद्धांत द्वारा सुपरपोजिशन, इंटैंगलमेंट व फेज़ इंटरफेरेंस सिखाने वाला मूर्त पाठ्यक्रम, स्कोर कलन, नाट्य स्थापत्य (11th Quantum Dimension, 20 नर्तक) और Physical AI पारिस्थितिकी तंत्र। युगल नृत्य, क्वांटम पिक्चरलिज़्म/QCM स्टाव व Tessa जालक DisCoPy में †-कॉम्पैक्ट फ्रोबेनियस श्रेणी (C_Krump) के रूप में संकलित होते हैं और Lean 4.35.0 में 86/86 शून्य-sorry प्रमेयों से सत्यापित हैं। 44 ऑडिटेड लेनों में हम 156-क्यूबिट IBM Heron r2 (ibm_fez, ibm_kingston) पर 64.0 s में 182,272 भौतिक QPU शॉट्स (23.74σ CHSH, 97.36% टोमोग्राफी, 96.34% +111.5σ 4-शैली Mermin–Peres, 105× 151q ग्राफ-स्टेट लाभ व 102q/106q 13-षट्भुज लूप), Helios-1E-lite एमुलेशन (99.41%; 0 भौतिक ट्रैप्ड-आयन शॉट्स), 13 Moth जॉब्स, HiGHS MILP सीमाएं, QK-WM-v2 (88.67% ACI; N = 0 प्रतिभागी) तथा क्वांटम-मुक्त KrumpRobot Unitree G1 नियंत्रण (0 भौतिक रोबोट परीक्षण) प्रमाणित करते हैं।"
+      "हम क्वांटम क्रम्प (Quantum Krump) प्रस्तुत करते हैं—क्रम्प स्ट्रीट डांस, लाबान गति विश्लेषण (LMA), 5-रेखा बेनेश संकेतन (BMN) और श्रेणी सिद्धांत द्वारा सुपरपोजिशन, इंटैंगलमेंट व फेज़ इंटरफेरेंस सिखाने वाला मूर्त पाठ्यक्रम, स्कोर कलन, नाट्य स्थापत्य (11th Quantum Dimension, 20 नर्तक) और Physical AI पारिस्थितिकी तंत्र। युगल नृत्य, क्वांटम पिक्चरलिज़्म/QCM स्टाव व Tessa जालक DisCoPy में †-कॉम्पैक्ट फ्रोबेनियस श्रेणी (C_Krump) के रूप में संकलित होते हैं और Lean 4.35.0 में 92/92 शून्य-sorry प्रमेयों से सत्यापित हैं। 45 ऑडिटेड लेनों में हम 156-क्यूबिट IBM Heron r2 (ibm_fez, ibm_kingston, ibm_marrakesh) पर 110.0 s में 311,296 भौतिक QPU शॉट्स (23.74σ CHSH, 97.36% टोमोग्राफी, 96.34% +111.5σ 4-शैली Mermin–Peres, 105× 151q ग्राफ-स्टेट लाभ व 102q/106q 13-षट्भुज लूप), Helios-1E-lite एमुलेशन (99.41%; 0 भौतिक ट्रैप्ड-आयन शॉट्स), 13 Moth जॉब्स, HiGHS MILP सीमाएं, QK-WM-v2 (88.67% ACI; N = 0 प्रतिभागी) तथा क्वांटम-मुक्त KrumpRobot Unitree G1 नियंत्रण (0 भौतिक रोबोट परीक्षण) प्रमाणित करते हैं।"
   },
   ta: {
     label: "தமிழ்",
@@ -79,7 +79,7 @@ const PREPRINTS = {
     filename: "quantum-krump-preprint-ta.pdf",
     title: "முதன்மை ஆராய்ச்சி நூல் (தமிழ் பதிப்பு · 66 பக்கங்கள்)",
     abstract:
-      "க்ரம்ப் நடனம், லாபான் இயக்கப் பகுப்பாய்வு (LMA), 5-கோடு பெனேஷ் குறியீட்டியல் (BMN) மற்றும் வகைமைக் கோட்பாடு வழியாக மேற்பொருந்துதல், பிணைப்பு மற்றும் கட்டக் குறுக்கீட்டை அறிமுகப்படுத்தும் உடலியக்கப் பாடத்திட்டம், நடனக் குறியீட்டு நுண்கணிதம், மேடை நாடகம் (11th Quantum Dimension, 20 கலைஞர்கள்) மற்றும் Physical AI சூழலமைப்பான Quantum Krump-ஐ முன்வைக்கிறோம். இரட்டையர் நடனங்கள், சித்திரவியல்/QCM கோடுகள் மற்றும் Tessa கட்டங்கள் DisCoPy-இல் †-காம்பாக்ட் ஃப்ரோபினியஸ் வகையாகத் தொகுக்கப்பட்டு Lean 4.35.0-இல் 86/86 பூஜ்ஜிய-sorry தேற்றங்களால் சரிபார்க்கப்படுகின்றன. தணிக்கை செய்யப்பட்ட 44 தடங்களில், 156-க்யூபிட் IBM Heron r2 (ibm_fez, ibm_kingston) மீது 64.0 s-இல் 182,272 இயற்பியல் QPU ஷாட்கள் (23.74σ CHSH, 97.36% டோமோகிராபி, 96.34% +111.5σ 4-நடன Mermin–Peres, 105× 151q கிராஃப் நிலை வெற்றி & 102q/106q 13-அறுகோண வளையம்), Helios-1E-lite போலிமாற்றி (99.41%; 0 இயற்பியல் அயனி ஷாட்கள்), 13 Moth பணிகள், HiGHS MILP வரம்புகள், QK-WM-v2 (88.67% ACI; N = 0 பங்கேற்பாளர்கள்) மற்றும் குவாண்டம்-அற்ற KrumpRobot Unitree G1 கட்டுப்பாடு (0 இயற்பியல் ரோபோ சோதனைகள்) சரிபார்க்கப்படுகின்றன."
+      "க்ரம்ப் நடனம், லாபான் இயக்கப் பகுப்பாய்வு (LMA), 5-கோடு பெனேஷ் குறியீட்டியல் (BMN) மற்றும் வகைமைக் கோட்பாடு வழியாக மேற்பொருந்துதல், பிணைப்பு மற்றும் கட்டக் குறுக்கீட்டை அறிமுகப்படுத்தும் உடலியக்கப் பாடத்திட்டம், நடனக் குறியீட்டு நுண்கணிதம், மேடை நாடகம் (11th Quantum Dimension, 20 கலைஞர்கள்) மற்றும் Physical AI சூழலமைப்பான Quantum Krump-ஐ முன்வைக்கிறோம். இரட்டையர் நடனங்கள், சித்திரவியல்/QCM கோடுகள் மற்றும் Tessa கட்டங்கள் DisCoPy-இல் †-காம்பாக்ட் ஃப்ரோபினியஸ் வகையாகத் தொகுக்கப்பட்டு Lean 4.35.0-இல் 92/92 பூஜ்ஜிய-sorry தேற்றங்களால் சரிபார்க்கப்படுகின்றன. தணிக்கை செய்யப்பட்ட 45 தடங்களில், 156-க்யூபிட் IBM Heron r2 (ibm_fez, ibm_kingston, ibm_marrakesh) மீது 110.0 s-இல் 311,296 இயற்பியல் QPU ஷாட்கள் (23.74σ CHSH, 97.36% டோமோகிராபி, 96.34% +111.5σ 4-நடன Mermin–Peres, 105× 151q கிராஃப் நிலை வெற்றி & 102q/106q 13-அறுகோண வளையம்), Helios-1E-lite போலிமாற்றி (99.41%; 0 இயற்பியல் அயனி ஷாட்கள்), 13 Moth பணிகள், HiGHS MILP வரம்புகள், QK-WM-v2 (88.67% ACI; N = 0 பங்கேற்பாளர்கள்) மற்றும் குவாண்டம்-அற்ற KrumpRobot Unitree G1 கட்டுப்பாடு (0 இயற்பியல் ரோபோ சோதனைகள்) சரிபார்க்கப்படுகின்றன."
   }
 };
 
@@ -205,11 +205,11 @@ const BIBTEX = {
   url     = {https://arunnadarasa.github.io/quantumkrump/downloads/quantum-krump-preprint.pdf}
 }`,
   advantage: `@article{nadarasa2026danceadvantage,
-  title   = {Global Dance Quantum Advantage: Unconditional Zero-Cue Ensemble Coordination and Pre-Thermal 2D Heavy-Hex Wavefront Verification on 156-Qubit Superconducting Processors},
+  title   = {Global Dance Quantum Advantage: Zero-Cue Ensemble Coordination, Pre-Thermal Heavy-Hex Wavefronts, Certified Choreographic Chance, and Fault-Tolerant Logical Break-Even Across Three 156-Qubit Superconducting Processors},
   author  = {Nadarasa, Arun and Simao, Dakota and Lebe-Riot, Kemono},
   year    = {2026},
   month   = {December},
-  note    = {13-page Standalone Quantum Information \\& Choreological Computing Preprint (Dyson 5,127-Prototype Search, 124,928 Physical QPU Shots across ibm_kingston \\& ibm_fez, 96.34\\% +111.5-sigma 4-Genre Mermin-Peres, 105x 151q Depth-3 Heavy-Hex Graph-State Win, Constant-Depth if_else Stadium Relay \\& 102q/106q 13-Hexagon Loop Verification)},
+  note    = {18-page Standalone Quantum Information \\& Choreological Computing Preprint (Dyson 5,127-Prototype Search, 253,952 Physical QPU Shots across ibm_kingston, ibm_fez \\& ibm_marrakesh, 96.34\\% +111.5-sigma 4-Genre Mermin-Peres, 105x 151q Depth-3 Heavy-Hex Graph-State Win, 102q/106q 13-Hexagon Loop Verification, 144,806 Raw GF(2) Toeplitz Certified Bits \\& 96/96 Zero-SWAP [[4,2,2]]/[[6,4,2]] Logical QED Break-Even)},
   url     = {https://arunnadarasa.github.io/quantumkrump/downloads/dance-quantum-advantage-paper.pdf}
 }`,
   category: `@article{nadarasa2026functorialkrump,
@@ -217,7 +217,7 @@ const BIBTEX = {
   author  = {Nadarasa, Arun and Simao, Dakota},
   year    = {2026},
   month   = {December},
-  note    = {Standalone Applied Category Theory Preprint (Lean 4.35.0 86/86 zero-sorry formal proof, 182,272 Live 156q IBM Heron r2 QPU Shots, Quantinuum Platform v26.2 [[8,6,2]] Iceberg QED \\& Guppy4H2 RUS, Global Dance Nonlocal Canons, Platonic JEPA Alignment Laws, Quantum Picturalism \\& QCM/Actias Trilogy, 5-Line Benesh Quantum Choreology, Tessa Lattice Encoding \\& HiGHS MILP / (w, k_T) Classical Ceiling)},
+  note    = {28-page Standalone Applied Category Theory Preprint (Lean 4.35.0 92/92 zero-sorry formal proof, 311,296 Live 156q IBM Heron r2 QPU Shots across 3 Cryostats, Quantinuum Platform v26.2 [[8,6,2]] Iceberg QED \\& Guppy4H2 RUS, Global Dance Nonlocal Canons \\& Certified Toeplitz/QED, Platonic JEPA Alignment Laws, Quantum Picturalism \\& QCM/Actias Trilogy, 5-Line Benesh Quantum Choreology, Tessa Lattice Encoding \\& HiGHS MILP / (w, k_T) Classical Ceiling)},
   url     = {https://arunnadarasa.github.io/quantumkrump/downloads/categorical-krump-choreography-paper.pdf}
 }`,
   swarmworld: `@article{nadarasa2026swarmworld,
@@ -365,7 +365,9 @@ const PAPER_DOCS = {
       { label: "p.5 Dyson 5,127 Search", page: 5 },
       { label: "p.7 Track 1 Nonlocal QPU", page: 7 },
       { label: "p.10 Track 2 102q/106q Loop", page: 10 },
-      { label: "p.12 Demarcation & Refs", page: 12 }
+      { label: "p.11 Track 3 Chance & QED", page: 11 },
+      { label: "p.15 Demarcation & Data", page: 15 },
+      { label: "p.16 References", page: 16 }
     ]
   },
   category: {
@@ -4162,6 +4164,56 @@ function initWorldModelCharts() {
           barWidth: "28%",
           itemStyle: { color: "#38d6c4", borderRadius: [3, 3, 0, 0] },
           data: [82.50, 99.99, 99.71, 98.98, 96.67]
+        }
+      ]
+    });
+    instances.push(ch);
+  }
+
+  // 21. Lane K335: Three-Cryostat Certified Choreographic Randomness & Heavy-Hex [[4,2,2]] / [[6,4,2]] Logical QED Break-Even
+  const elChanceQed = document.getElementById("echart-wm-chance-qed");
+  if (elChanceQed) {
+    const ch = window.echarts.init(elChanceQed, null, { renderer: "canvas" });
+    ch.setOption({
+      backgroundColor: "transparent",
+      textStyle: baseTextStyle,
+      tooltip: { ...baseTooltip, axisPointer: { type: "shadow" } },
+      legend: { top: 4, textStyle: { color: "#d8ebe8", fontSize: 8.4 }, itemWidth: 11, itemHeight: 8 },
+      grid: { top: 44, right: 20, bottom: 50, left: 52 },
+      xAxis: {
+        type: "category",
+        axisLabel: { color: "#d8ebe8", fontSize: 7.9, interval: 0 },
+        axisLine: { lineStyle: { color: "rgba(158,183,180,0.28)" } },
+        data: [
+          "Raw CHSH Win\n(S / 2.828 %)",
+          "Marrakesh [[4,2,2]]\n(L=16 Duet %)",
+          "Kingston [[4,2,2]]\n(L=16 Duet %)",
+          "Marrakesh [[6,4,2]]\n(L=16 Quartet %)",
+          "Kingston [[6,4,2]]\n(L=16 Quartet %)"
+        ]
+      },
+      yAxis: {
+        type: "value",
+        name: "Raw Unmitigated Fidelity (%)",
+        min: 0,
+        max: 105,
+        nameTextStyle: { color: "#9eb7b4", fontSize: 9.4 },
+        splitLine: { lineStyle: { color: "rgba(158,183,180,0.1)", type: "dashed" } }
+      },
+      series: [
+        {
+          name: "Classical Ceiling / Best Same-Patch Unencoded Physical Raw (%)",
+          type: "bar",
+          barWidth: "28%",
+          itemStyle: { color: "#f06a3b", borderRadius: [3, 3, 0, 0] },
+          data: [70.71, 80.73, 89.97, 44.21, 61.57]
+        },
+        {
+          name: "Heron r2 Quantum Raw CHSH / Zero-SWAP [[4,2,2]] & [[6,4,2]] QED Raw (%)",
+          type: "bar",
+          barWidth: "28%",
+          itemStyle: { color: "#38d6c4", borderRadius: [3, 3, 0, 0] },
+          data: [94.42, 92.80, 96.97, 85.49, 92.37]
         }
       ]
     });

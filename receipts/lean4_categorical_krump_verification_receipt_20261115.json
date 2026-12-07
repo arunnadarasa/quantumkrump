@@ -10,13 +10,13 @@
     "external_dependencies": "None (100% self-contained core Lean 4.35.0 + native Lean.Grind.CommRing)"
   },
   "hygiene_summary": {
-    "lean_source_files": 12,
-    "total_lines_of_lean": 3469,
+    "lean_source_files": 13,
+    "total_lines_of_lean": 3970,
     "sorry_count": 0,
     "admit_count": 0,
     "custom_axiom_count": 0,
     "native_decide_count": 0,
-    "verified_theorems_count": 86,
+    "verified_theorems_count": 92,
     "strictly_axiom_free_theorems": 15,
     "allowed_standard_foundation_axioms": [
       "Classical.choice",
@@ -28,6 +28,7 @@
   "source_file_sha256": {
     "formal/LeanKrump/LeanKrump/BeneshNotation.lean": "c1b7aafafde89e845ce6f5cd608f8f510de8c03cbd6127fd50cd3c915aa71684",
     "formal/LeanKrump/LeanKrump/CatKS.lean": "2a7918f250d6b786184b20af9e05e579b2f4c346801bee7150e0f3589183e88d",
+    "formal/LeanKrump/LeanKrump/CertifiedChanceLogicalQED.lean": "ea36691f147e22afeb0742b77ec00d302e93744b8251c24027fadf2a94eb1ebf",
     "formal/LeanKrump/LeanKrump/DanceQuantumAdvantage.lean": "10847c6326f37b159a5edf7d98bfd25b01eb401c6a0a706872aedaf13b0760fc",
     "formal/LeanKrump/LeanKrump/HilbertSemantics.lean": "3acf150ebf46562919b4126f7775731168bd62528d227e7bfb8a03039b432bed",
     "formal/LeanKrump/LeanKrump/Monoidal.lean": "9bdc146eb2eb948b25255d3addb3ed7f8e81688952c9c3284dffcaaebfd9a363",
@@ -36,12 +37,12 @@
     "formal/LeanKrump/LeanKrump/QuantumPicturalismMusic.lean": "db83216704e7cbcbc55e4d51dbbe3d731c71d0f285e029b4c19f616f484f73ad",
     "formal/LeanKrump/LeanKrump/StageQUBO.lean": "24d341e89a48c8bdfa71bdf947080ae2a684763ae4e4a724b92600daba9cc6b0",
     "formal/LeanKrump/LeanKrump/TessaEncoding.lean": "7a411a0058e770dd1c1c57bddc40981f847ed79c4756e428d87d4e40a3d9bc20",
-    "formal/LeanKrump/LeanKrump.lean": "61af4a79db09d50a16d79cf810f0c2bf2fc69de94a3b73c8708c78a8e3230203",
-    "formal/LeanKrump/Main.lean": "64882b0ff5ebd63df8f5d94dc7ff0c5963e7b80295bd45f42ae904aef3bbfdcd"
+    "formal/LeanKrump/LeanKrump.lean": "6dc74b3d4ef3d68795cbcc3c258d0bcae03afc94837925c2afe2c495bf92a287",
+    "formal/LeanKrump/Main.lean": "c000d670e396f7801849046a53b14430664b150892340a74040fcfb0b9ad7b2a"
   },
   "audit_executable_stdout": [
     "===================================================================",
-    "LeanKrump v1.6.0 \u2014 Lean 4.35.0 Kernel Formal Verification Audit",
+    "LeanKrump v1.7.0 \u2014 Lean 4.35.0 Kernel Formal Verification Audit",
     "===================================================================",
     "1. CatKS Yoneda L=4 Totals : (1, 11, 10, 11, 1, 8)",
     "2. CatKS Extended Totals   : (5, 72, 58, 68, 5, 42)",
@@ -54,7 +55,8 @@
     "9. Global Dance Advantage  : Mermin-Peres 8/9 Ceiling vs 9/9 Pauli Win, 3/4 Tihai Ceiling, Exp Decay, Konig 3-Layer Heavy-Hex & Bell Relay KERNEL-VERIFIED",
     "10. Platonic Reasoning     : World-Nuisance Orthogonality, Anchor Ceiling, Shrinkage vs Rotation Excess Risk & Closed-Vocab Span KERNEL-VERIFIED",
     "11. Quantinuum Helios/FT   : 137Ba+ Repump Contraction, QCCD DD Toggle, Exact 5/8 H2 RUS Rz(arccos 3/5) & [[2m,2m-2,2]] Iceberg QED KERNEL-VERIFIED",
-    "STATUS: ALL 86 THEOREMS VERIFIED BY LEAN 4 KERNEL (ZERO UNPROVED OBLIGATIONS)"
+    "12. Certified Chance & QED : Raw CHSH P_guess Contraction, GF(2) Toeplitz 2^-m Bijection, Anti-Rigging Brackets & Zero-SWAP [[4,2,2]]/[[6,4,2]] Flag QED KERNEL-VERIFIED",
+    "STATUS: ALL 92 THEOREMS VERIFIED BY LEAN 4 KERNEL (ZERO UNPROVED OBLIGATIONS)"
   ],
   "verified_theorems": [
     {
@@ -681,9 +683,53 @@
         "propext",
         "Quot.sound"
       ]
+    },
+    {
+      "lean_identifier": "LeanKrump.CertifiedChanceLogicalQED.thm_chsh_violation_strict_guessing_contraction",
+      "paper_correspondence": "Lane K335 Thm 1: Raw CHSH S > 2 Adversary Guessing-Probability Contraction (Pironio et al. 2010) & Monotonicity",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.CertifiedChanceLogicalQED.thm_toeplitz_gf2_universal2_collision_bound",
+      "paper_correspondence": "Lane K335 Thm 2: GF(2) Toeplitz Linearity & Constructive 2^{-m} Universal-2 Seed Fiber Bijection",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.CertifiedChanceLogicalQED.thm_certified_battle_bracket_permutation_uniformity",
+      "paper_correspondence": "Lane K335 Thm 3: Anti-Rigging Battle-Bracket & Cunningham 64-Hexagram Seeding Involution Uniformity",
+      "kernel_axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.CertifiedChanceLogicalQED.thm_double_star_flag_hook_fault_detection",
+      "paper_correspondence": "Lane K335 Thm 4: Heavy-Hex Double-Star Goto Bridge-Flag & Mid-Circuit measure_reset 100% Hook-Fault Detection",
+      "kernel_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.CertifiedChanceLogicalQED.thm_code422_transversal_su4_duet_closure",
+      "paper_correspondence": "Lane K335 Thm 5: Zero-SWAP [[4,2,2]] Z_L1 X_L2 = Y1 Y2 Edge Identity, (SH)^4 Closure & Simultaneous Dimer-Bell Readout",
+      "kernel_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.CertifiedChanceLogicalQED.thm_code642_hexagon_quartet_closure_and_detection",
+      "paper_correspondence": "Lane K335 Thm 6: Zero-SWAP [[6,4,2]] Half-Hexagon (Y1 Y2, Y3 Y4) Entanglers, (SH)^6 Closure & 18/18 Fault Detection",
+      "kernel_axioms": [
+        "propext"
+      ]
     }
   ],
-  "lake_build_wall_clock_s": 5.683,
-  "total_audit_wall_clock_s": 7.113,
-  "sha256": "ccb595f39723c5ba4ae5c588b3b2452e3d447b9744e04a237a9e8b42381f27d9"
+  "lake_build_wall_clock_s": 4.633,
+  "total_audit_wall_clock_s": 6.097,
+  "sha256": "a28128ca91560672d91ccff77d9fcc75b461c287cfe4ca6079a90ec9a22864e8"
 }

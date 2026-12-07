@@ -1,0 +1,1600 @@
+{
+  "audit_gate": "G_Dance_Certified_Chance_Logical_QED_Heron",
+  "authors": [
+    "Arun Nadarasa",
+    "Dakota Simao",
+    "Kemono Lebe-Riot"
+  ],
+  "benchmark": "Lane K335 \u2014 Global Dance Quantum Advantage Track 3: Three-Cryostat Raw Device-Independent Certified Choreographic Randomness (GF(2) Toeplitz Universal-2 Extraction for Cunningham 64-Hexagram Scores & Anti-Rigging 16-Dancer Battle Brackets) and Zero-SWAP Heavy-Hex [[4, 2, 2]] Flag-FT & [[6, 4, 2]] Quartet Logical QED Break-Even (Lambda_raw > 1)",
+  "elapsed_wall_seconds": 1.021,
+  "epistemic_demarcation": {
+    "biological_quantum_coherence_claimed": false,
+    "human_rct_subjects_claimed": 0,
+    "macroscopic_bodily_quantum_coherence_claimed": false,
+    "physical_qpu_shots_claimed": 129024,
+    "physical_robot_trials_claimed": 0,
+    "physical_trapped_ion_qpu_shots_claimed": 0,
+    "track3a_raw_only_randomness_invariant": "Certified min-entropy H_min(A | X, E) > 0 is computed strictly from RAW unmitigated, untwirled single-shot CHSH bitstrings (zero M3 post-processing), subject on single-chip superconducting pairs to standard intra-cryostat subsystem isolation (semi-device-independent / trusted-isolation digital twin of two fiber-linked stage terminals).",
+    "track3b_zero_confounding_qed_invariant": "All [[4, 2, 2]] and [[6, 4, 2]] logical error rates are benchmarked against the BEST calibrated unencoded physical 2q/4q sub-chain on the EXACT SAME physical heavy-hex patches, reporting raw unmitigated Lambda_raw > 1, post-selection survival eta_keep, equal-shot-budget RMSE parity, and classical 2-bit even-parity post-selection controls."
+  },
+  "execution_mode": "live_physical_ibm_heron_r2_qpu",
+  "figures": [
+    "paper/figures/fig_dance_certified_chance_logical_qed.png",
+    "paper/figures/fig_dance_certified_chance_logical_qed.pdf"
+  ],
+  "finops_and_hardware_provenance": {
+    "account_usage_delta_seconds": 46.0,
+    "cumulative_advantage_paper_shots_k332_plus_k335": 253952,
+    "cumulative_ecosystem_heron_r2_shots": 311296,
+    "jobs": [
+      {
+        "backend": "ibm_marrakesh",
+        "is_simulator": false,
+        "job_id": "dcbj7bcaia7s73et1ct0",
+        "qpu_seconds_reported": 10.0,
+        "shots_total": 27648
+      },
+      {
+        "backend": "ibm_marrakesh",
+        "is_simulator": false,
+        "job_id": "dcbj7h86hquc73a96dl0",
+        "qpu_seconds_reported": 13.0,
+        "shots_total": 36864
+      },
+      {
+        "backend": "ibm_kingston",
+        "is_simulator": false,
+        "job_id": "dcbj7s4o36ts73d5pp20",
+        "qpu_seconds_reported": 10.0,
+        "shots_total": 27648
+      },
+      {
+        "backend": "ibm_kingston",
+        "is_simulator": false,
+        "job_id": "dcbj8386hquc73a96f1g",
+        "qpu_seconds_reported": 13.0,
+        "shots_total": 36864
+      }
+    ],
+    "new_physical_shots_k335": 129024,
+    "preflight_finops_estimates": {
+      "kingston_static_qed_s": 10.959,
+      "kingston_v2_raw_dyn_s": 8.57,
+      "marrakesh_static_qed_s": 11.007,
+      "marrakesh_v2_raw_dyn_s": 8.595,
+      "total_estimated_s": 39.131
+    },
+    "total_qpu_seconds_reported_metrics": 46.0,
+    "usage_after": {
+      "usage_consumed_seconds": 342.0,
+      "usage_limit_reached": false,
+      "usage_limit_seconds": 600.0,
+      "usage_remaining_seconds": 258.0
+    },
+    "usage_before": {
+      "usage_consumed_seconds": 296.0,
+      "usage_limit_reached": false,
+      "usage_limit_seconds": 600.0,
+      "usage_remaining_seconds": 304.0
+    }
+  },
+  "gate_status": "VERIFIED (PASS)",
+  "lane_id": "K335",
+  "leankrump_v1_7_0_formal_foundation": {
+    "lean_module": "formal/LeanKrump/LeanKrump/CertifiedChanceLogicalQED.lean",
+    "new_theorems": [
+      "thm_chsh_violation_strict_guessing_contraction",
+      "thm_toeplitz_gf2_universal2_collision_bound",
+      "thm_certified_battle_bracket_permutation_uniformity",
+      "thm_double_star_flag_hook_fault_detection",
+      "thm_code422_transversal_su4_duet_closure",
+      "thm_code642_hexagon_quartet_closure_and_detection"
+    ],
+    "verified_theorems_total": "92/92"
+  },
+  "seed": 20261208,
+  "sha256_seal": "fd866a8150b8942c7739cd54ef81d3c1dd305f4885d620ace208ab1e03572962",
+  "status": "VERIFIED (PASS)",
+  "three_heron_r2_cryostats": [
+    "ibm_marrakesh",
+    "ibm_kingston",
+    "ibm_fez"
+  ],
+  "timestamp_utc": "2026-12-07T22:47:24Z",
+  "track3a_certified_randomness": {
+    "ibm_fez_cached_cross_audit": {
+      "available": true,
+      "backend": "ibm_fez",
+      "certified_min_entropy_LB_bits_per_duet": 0.26585,
+      "classical_ceiling": 0.88889,
+      "finite_sample_win_LB_eps_1e9": 0.92629,
+      "new_qpu_seconds_spent": 0.0,
+      "raw_unmitigated_mp_win_rate": 0.92961,
+      "source_job_id": "dc8nsrc4hfqc73cirpp0",
+      "total_certified_min_entropy_bits_fez": 58801.3
+    },
+    "ibm_kingston": {
+      "S_finite_sample_LB_eps_1e9": 2.56814,
+      "S_raw_best_pair": 2.72798,
+      "S_raw_chip_mean": 2.67045,
+      "S_raw_min_pair": 2.48082,
+      "adversary_P_guess_UB_eps_1e9": 0.7963,
+      "backend": "ibm_kingston",
+      "certified_bits_per_hardware_shot": 7.8869,
+      "choreological_artifacts": {
+        "anti_rigging_16dancer_battle_bracket": [
+          {
+            "blind_dj_track_slot": 4,
+            "bout": 1,
+            "corner_blue": "D09_Edinburgh_Corps",
+            "corner_red": "D14_Dakar_SabarBuck"
+          },
+          {
+            "blind_dj_track_slot": 15,
+            "bout": 2,
+            "corner_blue": "D07_Seoul_MonsterWoo",
+            "corner_red": "D08_Chennai_Tihai"
+          },
+          {
+            "blind_dj_track_slot": 11,
+            "bout": 3,
+            "corner_blue": "D01_Glasgow_Purest",
+            "corner_red": "D13_Sydney_Raw"
+          },
+          {
+            "blind_dj_track_slot": 2,
+            "bout": 4,
+            "corner_blue": "D03_LA_SessionLead",
+            "corner_red": "D15_Mumbai_Mudra"
+          },
+          {
+            "blind_dj_track_slot": 7,
+            "bout": 5,
+            "corner_blue": "D16_Manila_StreetLab",
+            "corner_red": "D04_London_BuckFam"
+          },
+          {
+            "blind_dj_track_slot": 8,
+            "bout": 6,
+            "corner_blue": "D12_Toronto_HeavyHitter",
+            "corner_red": "D10_NYC_Chance"
+          },
+          {
+            "blind_dj_track_slot": 11,
+            "bout": 7,
+            "corner_blue": "D02_Geneva_MainEvent",
+            "corner_red": "D11_Berlin_Killa"
+          },
+          {
+            "blind_dj_track_slot": 15,
+            "bout": 8,
+            "corner_blue": "D06_Tokyo_Twiggz",
+            "corner_red": "D05_Paris_Gully"
+          }
+        ],
+        "bracket_sha256_commitment": "71b143816734bd6ab4858f14ead5a63f0626a3582c53c01902ee5f00f1621baf",
+        "cunningham_16bar_64hexagram_score": [
+          {
+            "bar": 1,
+            "benesh_stave_motif": "Attitude Croisee",
+            "genre": "BalletCorps",
+            "iching_hexagram_1_to_64": 18,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 5
+          },
+          {
+            "bar": 2,
+            "benesh_stave_motif": "Freeze Balance",
+            "genre": "CunninghamChance",
+            "iching_hexagram_1_to_64": 56,
+            "rhythmic_subdivision": "Triplet (3:2)",
+            "stage_facing_octant": 6
+          },
+          {
+            "bar": 3,
+            "benesh_stave_motif": "Kartari Mudra Snap",
+            "genre": "BharatanatyamTihai",
+            "iching_hexagram_1_to_64": 24,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 6
+          },
+          {
+            "bar": 4,
+            "benesh_stave_motif": "Explosive CHEST POP",
+            "genre": "KrumpSession",
+            "iching_hexagram_1_to_64": 26,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 7
+          },
+          {
+            "bar": 5,
+            "benesh_stave_motif": "Attitude Croisee",
+            "genre": "BalletCorps",
+            "iching_hexagram_1_to_64": 18,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 5
+          },
+          {
+            "bar": 6,
+            "benesh_stave_motif": "Curve-Arch Lateral",
+            "genre": "CunninghamChance",
+            "iching_hexagram_1_to_64": 18,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 5
+          },
+          {
+            "bar": 7,
+            "benesh_stave_motif": "Araimandi Tatkar-3",
+            "genre": "BharatanatyamTihai",
+            "iching_hexagram_1_to_64": 21,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 6
+          },
+          {
+            "bar": 8,
+            "benesh_stave_motif": "Grounded STOMP-Jab",
+            "genre": "KrumpSession",
+            "iching_hexagram_1_to_64": 17,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 5
+          },
+          {
+            "bar": 9,
+            "benesh_stave_motif": "Attitude Croisee",
+            "genre": "BalletCorps",
+            "iching_hexagram_1_to_64": 54,
+            "rhythmic_subdivision": "Triplet (3:2)",
+            "stage_facing_octant": 6
+          },
+          {
+            "bar": 10,
+            "benesh_stave_motif": "Triplet Rapid",
+            "genre": "CunninghamChance",
+            "iching_hexagram_1_to_64": 59,
+            "rhythmic_subdivision": "Triplet (3:2)",
+            "stage_facing_octant": 7
+          },
+          {
+            "bar": 11,
+            "benesh_stave_motif": "Alarippu Neck-Shift",
+            "genre": "BharatanatyamTihai",
+            "iching_hexagram_1_to_64": 22,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 6
+          },
+          {
+            "bar": 12,
+            "benesh_stave_motif": "Explosive CHEST POP",
+            "genre": "KrumpSession",
+            "iching_hexagram_1_to_64": 62,
+            "rhythmic_subdivision": "Triplet (3:2)",
+            "stage_facing_octant": 8
+          },
+          {
+            "bar": 13,
+            "benesh_stave_motif": "Grand Jete Devant",
+            "genre": "BalletCorps",
+            "iching_hexagram_1_to_64": 3,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 1
+          },
+          {
+            "bar": 14,
+            "benesh_stave_motif": "Curve-Arch Lateral",
+            "genre": "CunninghamChance",
+            "iching_hexagram_1_to_64": 14,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 4
+          },
+          {
+            "bar": 15,
+            "benesh_stave_motif": "Alarippu Neck-Shift",
+            "genre": "BharatanatyamTihai",
+            "iching_hexagram_1_to_64": 10,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 3
+          },
+          {
+            "bar": 16,
+            "benesh_stave_motif": "Grounded STOMP-Jab",
+            "genre": "KrumpSession",
+            "iching_hexagram_1_to_64": 1,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 1
+          }
+        ],
+        "hardware_provenance": {
+          "backend": "ibm_kingston",
+          "job_id": "dcbj7s4o36ts73d5pp20",
+          "mitigation_applied": "NONE (100% RAW)"
+        }
+      },
+      "extractor_security_eps_ext": 1e-12,
+      "genre_S_raw_means": {
+        "BalletCorps": 2.6791,
+        "BharatanatyamTihai": 2.67933,
+        "CunninghamChance": 2.65672,
+        "KrumpSession": 2.66667
+      },
+      "gross_certified_min_entropy_bits": 88838.56,
+      "h_min_certified_LB_bits_per_trial": 0.32862,
+      "h_min_raw_mean_bits_per_trial": 0.4481,
+      "job_id": "dcbj7s4o36ts73d5pp20",
+      "mitigation_policy": "STRICT_RAW_UNMITIGATED_UNTWIRLED (Zero M3, Zero Gate Twirling)",
+      "n_multiplexed_pairs": 24,
+      "net_toeplitz_extracted_uniform_bits": 75432,
+      "nist_randomness_audit": {
+        "all_nist_checks_pass": true,
+        "cunningham_64hexagram_entropy_bits": 5.99681,
+        "extracted_bits_tested": 75432,
+        "lag1_autocorrelation": 0.000278,
+        "nist_block64_p_value": 0.88736,
+        "nist_monobit_p_value": 0.91302,
+        "nist_runs_p_value": 0.94198,
+        "ones_fraction": 0.5002
+      },
+      "pairs_violating_classical_2": 24,
+      "per_pair_telemetry": [
+        {
+          "P_guess_raw": 0.72417,
+          "S_raw": 2.68253,
+          "beats_classical_2": true,
+          "genre": "BalletCorps",
+          "h_min_9999_lb_bits": 0.15384,
+          "h_min_raw_bits": 0.4656,
+          "pair_index": 0,
+          "qubits": [
+            109,
+            110
+          ]
+        },
+        {
+          "P_guess_raw": 0.71714,
+          "S_raw": 2.69176,
+          "beats_classical_2": true,
+          "genre": "CunninghamChance",
+          "h_min_9999_lb_bits": 0.15931,
+          "h_min_raw_bits": 0.47967,
+          "pair_index": 1,
+          "qubits": [
+            148,
+            149
+          ]
+        },
+        {
+          "P_guess_raw": 0.73199,
+          "S_raw": 2.67188,
+          "beats_classical_2": true,
+          "genre": "BharatanatyamTihai",
+          "h_min_9999_lb_bits": 0.14764,
+          "h_min_raw_bits": 0.45011,
+          "pair_index": 2,
+          "qubits": [
+            68,
+            69
+          ]
+        },
+        {
+          "P_guess_raw": 0.71213,
+          "S_raw": 2.69815,
+          "beats_classical_2": true,
+          "genre": "KrumpSession",
+          "h_min_9999_lb_bits": 0.16315,
+          "h_min_raw_bits": 0.48979,
+          "pair_index": 3,
+          "qubits": [
+            55,
+            59
+          ]
+        },
+        {
+          "P_guess_raw": 0.72523,
+          "S_raw": 2.68111,
+          "beats_classical_2": true,
+          "genre": "BalletCorps",
+          "h_min_9999_lb_bits": 0.15301,
+          "h_min_raw_bits": 0.46349,
+          "pair_index": 4,
+          "qubits": [
+            122,
+            123
+          ]
+        },
+        {
+          "P_guess_raw": 0.75104,
+          "S_raw": 2.64418,
+          "beats_classical_2": true,
+          "genre": "CunninghamChance",
+          "h_min_9999_lb_bits": 0.13204,
+          "h_min_raw_bits": 0.41304,
+          "pair_index": 5,
+          "qubits": [
+            88,
+            89
+          ]
+        },
+        {
+          "P_guess_raw": 0.74774,
+          "S_raw": 2.64915,
+          "beats_classical_2": true,
+          "genre": "BharatanatyamTihai",
+          "h_min_9999_lb_bits": 0.13479,
+          "h_min_raw_bits": 0.41939,
+          "pair_index": 6,
+          "qubits": [
+            91,
+            98
+          ]
+        },
+        {
+          "P_guess_raw": 0.69438,
+          "S_raw": 2.71946,
+          "beats_classical_2": true,
+          "genre": "KrumpSession",
+          "h_min_9999_lb_bits": 0.17627,
+          "h_min_raw_bits": 0.5262,
+          "pair_index": 7,
+          "qubits": [
+            151,
+            152
+          ]
+        },
+        {
+          "P_guess_raw": 0.70698,
+          "S_raw": 2.70455,
+          "beats_classical_2": true,
+          "genre": "BalletCorps",
+          "h_min_9999_lb_bits": 0.16703,
+          "h_min_raw_bits": 0.50026,
+          "pair_index": 8,
+          "qubits": [
+            140,
+            141
+          ]
+        },
+        {
+          "P_guess_raw": 0.69868,
+          "S_raw": 2.71449,
+          "beats_classical_2": true,
+          "genre": "CunninghamChance",
+          "h_min_9999_lb_bits": 0.17316,
+          "h_min_raw_bits": 0.51731,
+          "pair_index": 9,
+          "qubits": [
+            61,
+            62
+          ]
+        },
+        {
+          "P_guess_raw": 0.69438,
+          "S_raw": 2.71946,
+          "beats_classical_2": true,
+          "genre": "BharatanatyamTihai",
+          "h_min_9999_lb_bits": 0.17627,
+          "h_min_raw_bits": 0.5262,
+          "pair_index": 10,
+          "qubits": [
+            41,
+            42
+          ]
+        },
+        {
+          "P_guess_raw": 0.78323,
+          "S_raw": 2.59162,
+          "beats_classical_2": true,
+          "genre": "KrumpSession",
+          "h_min_9999_lb_bits": 0.10432,
+          "h_min_raw_bits": 0.35249,
+          "pair_index": 11,
+          "qubits": [
+            44,
+            45
+          ]
+        },
+        {
+          "P_guess_raw": 0.70986,
+          "S_raw": 2.70099,
+          "beats_classical_2": true,
+          "genre": "BalletCorps",
+          "h_min_9999_lb_bits": 0.16487,
+          "h_min_raw_bits": 0.4944,
+          "pair_index": 12,
+          "qubits": [
+            79,
+            93
+          ]
+        },
+        {
+          "P_guess_raw": 0.69438,
+          "S_raw": 2.71946,
+          "beats_classical_2": true,
+          "genre": "CunninghamChance",
+          "h_min_9999_lb_bits": 0.17627,
+          "h_min_raw_bits": 0.5262,
+          "pair_index": 13,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "P_guess_raw": 0.70049,
+          "S_raw": 2.71236,
+          "beats_classical_2": true,
+          "genre": "BharatanatyamTihai",
+          "h_min_9999_lb_bits": 0.17184,
+          "h_min_raw_bits": 0.51357,
+          "pair_index": 14,
+          "qubits": [
+            105,
+            117
+          ]
+        },
+        {
+          "P_guess_raw": 0.68677,
+          "S_raw": 2.72798,
+          "beats_classical_2": true,
+          "genre": "KrumpSession",
+          "h_min_9999_lb_bits": 0.18166,
+          "h_min_raw_bits": 0.54211,
+          "pair_index": 15,
+          "qubits": [
+            20,
+            21
+          ]
+        },
+        {
+          "P_guess_raw": 0.71213,
+          "S_raw": 2.69815,
+          "beats_classical_2": true,
+          "genre": "BalletCorps",
+          "h_min_9999_lb_bits": 0.16315,
+          "h_min_raw_bits": 0.48979,
+          "pair_index": 16,
+          "qubits": [
+            50,
+            51
+          ]
+        },
+        {
+          "P_guess_raw": 0.71879,
+          "S_raw": 2.68963,
+          "beats_classical_2": true,
+          "genre": "CunninghamChance",
+          "h_min_9999_lb_bits": 0.15804,
+          "h_min_raw_bits": 0.47636,
+          "pair_index": 17,
+          "qubits": [
+            15,
+            19
+          ]
+        },
+        {
+          "P_guess_raw": 0.74487,
+          "S_raw": 2.65341,
+          "beats_classical_2": true,
+          "genre": "BharatanatyamTihai",
+          "h_min_9999_lb_bits": 0.13716,
+          "h_min_raw_bits": 0.42493,
+          "pair_index": 18,
+          "qubits": [
+            143,
+            144
+          ]
+        },
+        {
+          "P_guess_raw": 0.7758,
+          "S_raw": 2.6044,
+          "beats_classical_2": true,
+          "genre": "KrumpSession",
+          "h_min_9999_lb_bits": 0.11085,
+          "h_min_raw_bits": 0.36624,
+          "pair_index": 19,
+          "qubits": [
+            65,
+            77
+          ]
+        },
+        {
+          "P_guess_raw": 0.77412,
+          "S_raw": 2.60724,
+          "beats_classical_2": true,
+          "genre": "BalletCorps",
+          "h_min_9999_lb_bits": 0.11232,
+          "h_min_raw_bits": 0.36937,
+          "pair_index": 20,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "P_guess_raw": 0.83962,
+          "S_raw": 2.48082,
+          "beats_classical_2": true,
+          "genre": "CunninghamChance",
+          "h_min_9999_lb_bits": 0.05268,
+          "h_min_raw_bits": 0.25218,
+          "pair_index": 21,
+          "qubits": [
+            16,
+            23
+          ]
+        },
+        {
+          "P_guess_raw": 0.73351,
+          "S_raw": 2.66974,
+          "beats_classical_2": true,
+          "genre": "BharatanatyamTihai",
+          "h_min_9999_lb_bits": 0.14641,
+          "h_min_raw_bits": 0.4471,
+          "pair_index": 22,
+          "qubits": [
+            134,
+            135
+          ]
+        },
+        {
+          "P_guess_raw": 0.74148,
+          "S_raw": 2.65838,
+          "beats_classical_2": true,
+          "genre": "KrumpSession",
+          "h_min_9999_lb_bits": 0.13995,
+          "h_min_raw_bits": 0.43152,
+          "pair_index": 23,
+          "qubits": [
+            9,
+            10
+          ]
+        }
+      ],
+      "shots_per_setting": 2816,
+      "total_raw_bell_trials": 270336
+    },
+    "ibm_marrakesh": {
+      "S_finite_sample_LB_eps_1e9": 2.5402,
+      "S_raw_best_pair": 2.73082,
+      "S_raw_chip_mean": 2.64252,
+      "S_raw_min_pair": 2.32102,
+      "adversary_P_guess_UB_eps_1e9": 0.81098,
+      "backend": "ibm_marrakesh",
+      "certified_bits_per_hardware_shot": 7.2541,
+      "choreological_artifacts": {
+        "anti_rigging_16dancer_battle_bracket": [
+          {
+            "blind_dj_track_slot": 11,
+            "bout": 1,
+            "corner_blue": "D13_Sydney_Raw",
+            "corner_red": "D11_Berlin_Killa"
+          },
+          {
+            "blind_dj_track_slot": 2,
+            "bout": 2,
+            "corner_blue": "D14_Dakar_SabarBuck",
+            "corner_red": "D04_London_BuckFam"
+          },
+          {
+            "blind_dj_track_slot": 6,
+            "bout": 3,
+            "corner_blue": "D02_Geneva_MainEvent",
+            "corner_red": "D10_NYC_Chance"
+          },
+          {
+            "blind_dj_track_slot": 5,
+            "bout": 4,
+            "corner_blue": "D06_Tokyo_Twiggz",
+            "corner_red": "D09_Edinburgh_Corps"
+          },
+          {
+            "blind_dj_track_slot": 4,
+            "bout": 5,
+            "corner_blue": "D12_Toronto_HeavyHitter",
+            "corner_red": "D07_Seoul_MonsterWoo"
+          },
+          {
+            "blind_dj_track_slot": 7,
+            "bout": 6,
+            "corner_blue": "D16_Manila_StreetLab",
+            "corner_red": "D08_Chennai_Tihai"
+          },
+          {
+            "blind_dj_track_slot": 7,
+            "bout": 7,
+            "corner_blue": "D01_Glasgow_Purest",
+            "corner_red": "D03_LA_SessionLead"
+          },
+          {
+            "blind_dj_track_slot": 5,
+            "bout": 8,
+            "corner_blue": "D15_Mumbai_Mudra",
+            "corner_red": "D05_Paris_Gully"
+          }
+        ],
+        "bracket_sha256_commitment": "e33164adea43b49a4605563c38e6112bc6ef06b91694e50c2e5c38d583736df7",
+        "cunningham_16bar_64hexagram_score": [
+          {
+            "bar": 1,
+            "benesh_stave_motif": "Grand Jete Devant",
+            "genre": "BalletCorps",
+            "iching_hexagram_1_to_64": 55,
+            "rhythmic_subdivision": "Triplet (3:2)",
+            "stage_facing_octant": 6
+          },
+          {
+            "bar": 2,
+            "benesh_stave_motif": "Triplet Rapid",
+            "genre": "CunninghamChance",
+            "iching_hexagram_1_to_64": 11,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 3
+          },
+          {
+            "bar": 3,
+            "benesh_stave_motif": "Kartari Mudra Snap",
+            "genre": "BharatanatyamTihai",
+            "iching_hexagram_1_to_64": 12,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 3
+          },
+          {
+            "bar": 4,
+            "benesh_stave_motif": "Explosive CHEST POP",
+            "genre": "KrumpSession",
+            "iching_hexagram_1_to_64": 58,
+            "rhythmic_subdivision": "Triplet (3:2)",
+            "stage_facing_octant": 7
+          },
+          {
+            "bar": 5,
+            "benesh_stave_motif": "Arabesque-I Epaule",
+            "genre": "BalletCorps",
+            "iching_hexagram_1_to_64": 45,
+            "rhythmic_subdivision": "Triplet (3:2)",
+            "stage_facing_octant": 4
+          },
+          {
+            "bar": 6,
+            "benesh_stave_motif": "Freeze Balance",
+            "genre": "CunninghamChance",
+            "iching_hexagram_1_to_64": 8,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 2
+          },
+          {
+            "bar": 7,
+            "benesh_stave_motif": "Kartari Mudra Snap",
+            "genre": "BharatanatyamTihai",
+            "iching_hexagram_1_to_64": 8,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 2
+          },
+          {
+            "bar": 8,
+            "benesh_stave_motif": "Centrifugal ARM SWING",
+            "genre": "KrumpSession",
+            "iching_hexagram_1_to_64": 19,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 5
+          },
+          {
+            "bar": 9,
+            "benesh_stave_motif": "Pas de Bourree Renverse",
+            "genre": "BalletCorps",
+            "iching_hexagram_1_to_64": 24,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 6
+          },
+          {
+            "bar": 10,
+            "benesh_stave_motif": "Freeze Balance",
+            "genre": "CunninghamChance",
+            "iching_hexagram_1_to_64": 64,
+            "rhythmic_subdivision": "Triplet (3:2)",
+            "stage_facing_octant": 8
+          },
+          {
+            "bar": 11,
+            "benesh_stave_motif": "Mandi Trikala Sam",
+            "genre": "BharatanatyamTihai",
+            "iching_hexagram_1_to_64": 15,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 4
+          },
+          {
+            "bar": 12,
+            "benesh_stave_motif": "Centrifugal ARM SWING",
+            "genre": "KrumpSession",
+            "iching_hexagram_1_to_64": 59,
+            "rhythmic_subdivision": "Triplet (3:2)",
+            "stage_facing_octant": 7
+          },
+          {
+            "bar": 13,
+            "benesh_stave_motif": "Pas de Bourree Renverse",
+            "genre": "BalletCorps",
+            "iching_hexagram_1_to_64": 20,
+            "rhythmic_subdivision": "Duple (16th)",
+            "stage_facing_octant": 5
+          },
+          {
+            "bar": 14,
+            "benesh_stave_motif": "Triplet Rapid",
+            "genre": "CunninghamChance",
+            "iching_hexagram_1_to_64": 63,
+            "rhythmic_subdivision": "Triplet (3:2)",
+            "stage_facing_octant": 8
+          },
+          {
+            "bar": 15,
+            "benesh_stave_motif": "Mandi Trikala Sam",
+            "genre": "BharatanatyamTihai",
+            "iching_hexagram_1_to_64": 47,
+            "rhythmic_subdivision": "Triplet (3:2)",
+            "stage_facing_octant": 4
+          },
+          {
+            "bar": 16,
+            "benesh_stave_motif": "BUCK Hop Kill-Off",
+            "genre": "KrumpSession",
+            "iching_hexagram_1_to_64": 36,
+            "rhythmic_subdivision": "Triplet (3:2)",
+            "stage_facing_octant": 1
+          }
+        ],
+        "hardware_provenance": {
+          "backend": "ibm_marrakesh",
+          "job_id": "dcbj7bcaia7s73et1ct0",
+          "mitigation_applied": "NONE (100% RAW)"
+        }
+      },
+      "extractor_security_eps_ext": 1e-12,
+      "genre_S_raw_means": {
+        "BalletCorps": 2.68999,
+        "BharatanatyamTihai": 2.66323,
+        "CunninghamChance": 2.61399,
+        "KrumpSession": 2.60286
+      },
+      "gross_certified_min_entropy_bits": 81710.71,
+      "h_min_certified_LB_bits_per_trial": 0.30226,
+      "h_min_raw_mean_bits_per_trial": 0.41095,
+      "job_id": "dcbj7bcaia7s73et1ct0",
+      "mitigation_policy": "STRICT_RAW_UNMITIGATED_UNTWIRLED (Zero M3, Zero Gate Twirling)",
+      "n_multiplexed_pairs": 24,
+      "net_toeplitz_extracted_uniform_bits": 69374,
+      "nist_randomness_audit": {
+        "all_nist_checks_pass": true,
+        "cunningham_64hexagram_entropy_bits": 5.99672,
+        "extracted_bits_tested": 69374,
+        "lag1_autocorrelation": 0.001687,
+        "nist_block64_p_value": 0.72395,
+        "nist_monobit_p_value": 0.30891,
+        "nist_runs_p_value": 0.66248,
+        "ones_fraction": 0.49807
+      },
+      "pairs_violating_classical_2": 24,
+      "per_pair_telemetry": [
+        {
+          "P_guess_raw": 0.69807,
+          "S_raw": 2.7152,
+          "beats_classical_2": true,
+          "genre": "BalletCorps",
+          "h_min_9999_lb_bits": 0.1736,
+          "h_min_raw_bits": 0.51856,
+          "pair_index": 0,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "P_guess_raw": 0.71043,
+          "S_raw": 2.70028,
+          "beats_classical_2": true,
+          "genre": "CunninghamChance",
+          "h_min_9999_lb_bits": 0.16444,
+          "h_min_raw_bits": 0.49324,
+          "pair_index": 1,
+          "qubits": [
+            43,
+            56
+          ]
+        },
+        {
+          "P_guess_raw": 0.69928,
+          "S_raw": 2.71378,
+          "beats_classical_2": true,
+          "genre": "BharatanatyamTihai",
+          "h_min_9999_lb_bits": 0.17272,
+          "h_min_raw_bits": 0.51606,
+          "pair_index": 2,
+          "qubits": [
+            97,
+            107
+          ]
+        },
+        {
+          "P_guess_raw": 0.71714,
+          "S_raw": 2.69176,
+          "beats_classical_2": true,
+          "genre": "KrumpSession",
+          "h_min_9999_lb_bits": 0.15931,
+          "h_min_raw_bits": 0.47967,
+          "pair_index": 3,
+          "qubits": [
+            54,
+            55
+          ]
+        },
+        {
+          "P_guess_raw": 0.77664,
+          "S_raw": 2.60298,
+          "beats_classical_2": true,
+          "genre": "BalletCorps",
+          "h_min_9999_lb_bits": 0.11012,
+          "h_min_raw_bits": 0.36468,
+          "pair_index": 4,
+          "qubits": [
+            21,
+            22
+          ]
+        },
+        {
+          "P_guess_raw": 0.72042,
+          "S_raw": 2.6875,
+          "beats_classical_2": true,
+          "genre": "CunninghamChance",
+          "h_min_9999_lb_bits": 0.15677,
+          "h_min_raw_bits": 0.47309,
+          "pair_index": 5,
+          "qubits": [
+            118,
+            129
+          ]
+        },
+        {
+          "P_guess_raw": 0.71437,
+          "S_raw": 2.69531,
+          "beats_classical_2": true,
+          "genre": "BharatanatyamTihai",
+          "h_min_9999_lb_bits": 0.16144,
+          "h_min_raw_bits": 0.48525,
+          "pair_index": 6,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "P_guess_raw": 0.88097,
+          "S_raw": 2.38281,
+          "beats_classical_2": true,
+          "genre": "KrumpSession",
+          "h_min_9999_lb_bits": 0.01321,
+          "h_min_raw_bits": 0.18284,
+          "pair_index": 7,
+          "qubits": [
+            14,
+            15
+          ]
+        },
+        {
+          "P_guess_raw": 0.69807,
+          "S_raw": 2.7152,
+          "beats_classical_2": true,
+          "genre": "BalletCorps",
+          "h_min_9999_lb_bits": 0.1736,
+          "h_min_raw_bits": 0.51856,
+          "pair_index": 8,
+          "qubits": [
+            148,
+            149
+          ]
+        },
+        {
+          "P_guess_raw": 0.73853,
+          "S_raw": 2.66264,
+          "beats_classical_2": true,
+          "genre": "CunninghamChance",
+          "h_min_9999_lb_bits": 0.14236,
+          "h_min_raw_bits": 0.43727,
+          "pair_index": 9,
+          "qubits": [
+            65,
+            77
+          ]
+        },
+        {
+          "P_guess_raw": 0.76464,
+          "S_raw": 2.62287,
+          "beats_classical_2": true,
+          "genre": "BharatanatyamTihai",
+          "h_min_9999_lb_bits": 0.12052,
+          "h_min_raw_bits": 0.38715,
+          "pair_index": 10,
+          "qubits": [
+            136,
+            143
+          ]
+        },
+        {
+          "P_guess_raw": 0.72733,
+          "S_raw": 2.67827,
+          "beats_classical_2": true,
+          "genre": "KrumpSession",
+          "h_min_9999_lb_bits": 0.15135,
+          "h_min_raw_bits": 0.45931,
+          "pair_index": 11,
+          "qubits": [
+            104,
+            105
+          ]
+        },
+        {
+          "P_guess_raw": 0.70581,
+          "S_raw": 2.70597,
+          "beats_classical_2": true,
+          "genre": "BalletCorps",
+          "h_min_9999_lb_bits": 0.1679,
+          "h_min_raw_bits": 0.50264,
+          "pair_index": 12,
+          "qubits": [
+            47,
+            57
+          ]
+        },
+        {
+          "P_guess_raw": 0.90411,
+          "S_raw": 2.32102,
+          "beats_classical_2": true,
+          "genre": "CunninghamChance",
+          "h_min_9999_lb_bits": 0.0,
+          "h_min_raw_bits": 0.14543,
+          "pair_index": 13,
+          "qubits": [
+            140,
+            141
+          ]
+        },
+        {
+          "P_guess_raw": 0.74343,
+          "S_raw": 2.65554,
+          "beats_classical_2": true,
+          "genre": "BharatanatyamTihai",
+          "h_min_9999_lb_bits": 0.13835,
+          "h_min_raw_bits": 0.42774,
+          "pair_index": 14,
+          "qubits": [
+            71,
+            72
+          ]
+        },
+        {
+          "P_guess_raw": 0.73147,
+          "S_raw": 2.67259,
+          "beats_classical_2": true,
+          "genre": "KrumpSession",
+          "h_min_9999_lb_bits": 0.14805,
+          "h_min_raw_bits": 0.45112,
+          "pair_index": 15,
+          "qubits": [
+            32,
+            33
+          ]
+        },
+        {
+          "P_guess_raw": 0.73351,
+          "S_raw": 2.66974,
+          "beats_classical_2": true,
+          "genre": "BalletCorps",
+          "h_min_9999_lb_bits": 0.14641,
+          "h_min_raw_bits": 0.4471,
+          "pair_index": 16,
+          "qubits": [
+            132,
+            133
+          ]
+        },
+        {
+          "P_guess_raw": 0.73453,
+          "S_raw": 2.66832,
+          "beats_classical_2": true,
+          "genre": "CunninghamChance",
+          "h_min_9999_lb_bits": 0.1456,
+          "h_min_raw_bits": 0.44511,
+          "pair_index": 17,
+          "qubits": [
+            152,
+            153
+          ]
+        },
+        {
+          "P_guess_raw": 0.7289,
+          "S_raw": 2.67614,
+          "beats_classical_2": true,
+          "genre": "BharatanatyamTihai",
+          "h_min_9999_lb_bits": 0.15011,
+          "h_min_raw_bits": 0.45622,
+          "pair_index": 18,
+          "qubits": [
+            91,
+            98
+          ]
+        },
+        {
+          "P_guess_raw": 0.772,
+          "S_raw": 2.6108,
+          "beats_classical_2": true,
+          "genre": "KrumpSession",
+          "h_min_9999_lb_bits": 0.11417,
+          "h_min_raw_bits": 0.37333,
+          "pair_index": 19,
+          "qubits": [
+            29,
+            38
+          ]
+        },
+        {
+          "P_guess_raw": 0.68415,
+          "S_raw": 2.73082,
+          "beats_classical_2": true,
+          "genre": "BalletCorps",
+          "h_min_9999_lb_bits": 0.18348,
+          "h_min_raw_bits": 0.54761,
+          "pair_index": 20,
+          "qubits": [
+            10,
+            11
+          ]
+        },
+        {
+          "P_guess_raw": 0.75104,
+          "S_raw": 2.64418,
+          "beats_classical_2": true,
+          "genre": "CunninghamChance",
+          "h_min_9999_lb_bits": 0.13204,
+          "h_min_raw_bits": 0.41304,
+          "pair_index": 21,
+          "qubits": [
+            17,
+            27
+          ]
+        },
+        {
+          "P_guess_raw": 0.769,
+          "S_raw": 2.61577,
+          "beats_classical_2": true,
+          "genre": "BharatanatyamTihai",
+          "h_min_9999_lb_bits": 0.11677,
+          "h_min_raw_bits": 0.37895,
+          "pair_index": 22,
+          "qubits": [
+            127,
+            137
+          ]
+        },
+        {
+          "P_guess_raw": 0.78925,
+          "S_raw": 2.58097,
+          "beats_classical_2": true,
+          "genre": "KrumpSession",
+          "h_min_9999_lb_bits": 0.09898,
+          "h_min_raw_bits": 0.34145,
+          "pair_index": 23,
+          "qubits": [
+            24,
+            25
+          ]
+        }
+      ],
+      "shots_per_setting": 2816,
+      "total_raw_bell_trials": 270336
+    }
+  },
+  "track3b_heavyhex_logical_qed_breakeven": {
+    "cross_architecture_qed_comparison": [
+      {
+        "error_suppression_note": "Raw Lambda=3.42x ([[4,2,2]]) & 5.05x ([[6,4,2]], 92.21%)",
+        "hardware_regime": "Live Physical Superconducting QPU (0 SWAPs, 12 Multiplexed Patches)",
+        "iceberg_code": "[[4, 2, 2]] Duet (L=8) / [[6, 4, 2]] Quartet (L=8)",
+        "platform": "IBM Heron r2 ibm_marrakesh (156q Physical Superconducting QPU, Lane K335)",
+        "raw_or_postselected_fidelity_pct": 96.23,
+        "survival_keep_pct": 75.26
+      },
+      {
+        "error_suppression_note": "Raw Lambda=3.82x ([[4,2,2]]) & 6.38x ([[6,4,2]], 95.75%)",
+        "hardware_regime": "Live Physical Superconducting QPU (0 SWAPs, 12 Multiplexed Patches)",
+        "iceberg_code": "[[4, 2, 2]] Duet (L=8) / [[6, 4, 2]] Quartet (L=8)",
+        "platform": "IBM Heron r2 ibm_kingston (156q Physical Superconducting QPU, Lane K335)",
+        "raw_or_postselected_fidelity_pct": 98.08,
+        "survival_keep_pct": 80.8
+      },
+      {
+        "error_suppression_note": "Undetected logical faults cut 17 -> 2 (-88.2%)",
+        "hardware_regime": "0.00 HQC Classical Trapped-Ion Emulator (0 physical QPU shots)",
+        "iceberg_code": "[[8, 6, 2]] Iceberg (6-Dancer Session QFT, QED tau=5)",
+        "platform": "Quantinuum Helios-1E-lite (Hosted Nexus Emulator, Lane K334)",
+        "raw_or_postselected_fidelity_pct": 98.98,
+        "survival_keep_pct": 39.2
+      },
+      {
+        "error_suppression_note": "Lifts noisy duet fidelity 89.88% -> 96.67% (3.0x error cut)",
+        "hardware_regime": "$0.00 Serverless Classical Stabilizer/Error-Model Emulator (0 physical QPU shots)",
+        "iceberg_code": "2x [[4, 2, 2]] ToyK2 (12-Rzz Duet, QED tau=20)",
+        "platform": "Modal eu-west selene_sim 0.3.8 (Air-Gapped Emulator, Lane K334)",
+        "raw_or_postselected_fidelity_pct": 96.67,
+        "survival_keep_pct": 78.67
+      }
+    ],
+    "ibm_kingston": {
+      "backend": "ibm_kingston",
+      "dynamic_job_id": "dcbj7s4o36ts73d5pp20",
+      "static_job_id": "dcbj8386hquc73a96f1g",
+      "tier1a_code422_duet_ladder": [
+        {
+          "best_same_patch_phys_m3_fidelity": 0.98279,
+          "best_same_patch_phys_raw_error": 0.03145,
+          "best_same_patch_phys_raw_fidelity": 0.96855,
+          "code422_qed_m3_fidelity": 0.99929,
+          "code422_qed_raw_error": 0.00147,
+          "code422_qed_raw_fidelity": 0.99853,
+          "equal_shot_budget_code422_wins": true,
+          "equal_shot_budget_rmse_code422": 0.00172,
+          "equal_shot_budget_rmse_phys": 0.03169,
+          "logical_entangling_layers": 0,
+          "m3_error_suppression_lambda": 24.351,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 21.378,
+          "raw_survival_eta_keep": 0.91048,
+          "zero_confounding_phys_2bit_parity_ctrl_fidelity": 0.99581
+        },
+        {
+          "best_same_patch_phys_m3_fidelity": 0.95656,
+          "best_same_patch_phys_raw_error": 0.05717,
+          "best_same_patch_phys_raw_fidelity": 0.94283,
+          "code422_qed_m3_fidelity": 0.99125,
+          "code422_qed_raw_error": 0.01005,
+          "code422_qed_raw_fidelity": 0.98995,
+          "equal_shot_budget_code422_wins": true,
+          "equal_shot_budget_rmse_code422": 0.01032,
+          "equal_shot_budget_rmse_phys": 0.0574,
+          "logical_entangling_layers": 4,
+          "m3_error_suppression_lambda": 4.964,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 5.689,
+          "raw_survival_eta_keep": 0.87069,
+          "zero_confounding_phys_2bit_parity_ctrl_fidelity": 0.98742
+        },
+        {
+          "best_same_patch_phys_m3_fidelity": 0.94023,
+          "best_same_patch_phys_raw_error": 0.07308,
+          "best_same_patch_phys_raw_fidelity": 0.92692,
+          "code422_qed_m3_fidelity": 0.98314,
+          "code422_qed_raw_error": 0.01915,
+          "code422_qed_raw_fidelity": 0.98085,
+          "equal_shot_budget_code422_wins": true,
+          "equal_shot_budget_rmse_code422": 0.01945,
+          "equal_shot_budget_rmse_phys": 0.07331,
+          "logical_entangling_layers": 8,
+          "m3_error_suppression_lambda": 3.546,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 3.816,
+          "raw_survival_eta_keep": 0.80798,
+          "zero_confounding_phys_2bit_parity_ctrl_fidelity": 0.98039
+        },
+        {
+          "best_same_patch_phys_m3_fidelity": 0.91233,
+          "best_same_patch_phys_raw_error": 0.1003,
+          "best_same_patch_phys_raw_fidelity": 0.8997,
+          "code422_qed_m3_fidelity": 0.9727,
+          "code422_qed_raw_error": 0.03033,
+          "code422_qed_raw_fidelity": 0.96967,
+          "equal_shot_budget_code422_wins": true,
+          "equal_shot_budget_rmse_code422": 0.03064,
+          "equal_shot_budget_rmse_phys": 0.10052,
+          "logical_entangling_layers": 16,
+          "m3_error_suppression_lambda": 3.211,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 3.307,
+          "raw_survival_eta_keep": 0.76506,
+          "zero_confounding_phys_2bit_parity_ctrl_fidelity": 0.97004
+        }
+      ],
+      "tier1b_dynamic_midcircuit_flag_ablation": [
+        {
+          "best_same_patch_phys2q_raw_fidelity": 0.93579,
+          "hook_fault_relative_error_reduction_pct": 10.55,
+          "mid_circuit_flag_plus_terminal_raw_error": 0.07885,
+          "mid_circuit_flag_plus_terminal_raw_fidelity": 0.92115,
+          "mid_circuit_flag_steps": 2,
+          "survival_mid_flag_plus_terminal": 0.55347,
+          "survival_terminal_only": 0.5744,
+          "terminal_only_qed_raw_fidelity": 0.91185,
+          "terminal_only_raw_error": 0.08815,
+          "total_suppression_vs_phys_lambda": 0.814
+        },
+        {
+          "best_same_patch_phys2q_raw_fidelity": 0.91028,
+          "hook_fault_relative_error_reduction_pct": 5.74,
+          "mid_circuit_flag_plus_terminal_raw_error": 0.22714,
+          "mid_circuit_flag_plus_terminal_raw_fidelity": 0.77286,
+          "mid_circuit_flag_steps": 4,
+          "survival_mid_flag_plus_terminal": 0.40479,
+          "survival_terminal_only": 0.43414,
+          "terminal_only_qed_raw_fidelity": 0.75901,
+          "terminal_only_raw_error": 0.24099,
+          "total_suppression_vs_phys_lambda": 0.395
+        },
+        {
+          "best_same_patch_phys2q_raw_fidelity": 0.89368,
+          "hook_fault_relative_error_reduction_pct": 4.28,
+          "mid_circuit_flag_plus_terminal_raw_error": 0.39411,
+          "mid_circuit_flag_plus_terminal_raw_fidelity": 0.60589,
+          "mid_circuit_flag_steps": 8,
+          "survival_mid_flag_plus_terminal": 0.30316,
+          "survival_terminal_only": 0.3468,
+          "terminal_only_qed_raw_fidelity": 0.58826,
+          "terminal_only_raw_error": 0.41174,
+          "total_suppression_vs_phys_lambda": 0.27
+        }
+      ],
+      "tier2_code642_quartet_ladder": [
+        {
+          "best_same_patch_phys4q_m3_fidelity": 0.95588,
+          "best_same_patch_phys4q_raw_error": 0.09611,
+          "best_same_patch_phys4q_raw_fidelity": 0.90389,
+          "code642_qed_m3_fidelity": 0.99765,
+          "code642_qed_raw_error": 0.00468,
+          "code642_qed_raw_fidelity": 0.99532,
+          "equal_shot_budget_code642_wins": true,
+          "equal_shot_budget_rmse_code642": 0.00495,
+          "equal_shot_budget_rmse_phys4q": 0.09633,
+          "logical_entangling_layers": 0,
+          "m3_error_suppression_lambda": 18.779,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 20.531,
+          "raw_survival_eta_keep": 0.86674
+        },
+        {
+          "best_same_patch_phys4q_m3_fidelity": 0.85071,
+          "best_same_patch_phys4q_raw_error": 0.19515,
+          "best_same_patch_phys4q_raw_fidelity": 0.80485,
+          "code642_qed_m3_fidelity": 0.97971,
+          "code642_qed_raw_error": 0.02377,
+          "code642_qed_raw_fidelity": 0.97623,
+          "equal_shot_budget_code642_wins": true,
+          "equal_shot_budget_rmse_code642": 0.02405,
+          "equal_shot_budget_rmse_phys4q": 0.19535,
+          "logical_entangling_layers": 4,
+          "m3_error_suppression_lambda": 7.359,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 8.211,
+          "raw_survival_eta_keep": 0.82068
+        },
+        {
+          "best_same_patch_phys4q_m3_fidelity": 0.7694,
+          "best_same_patch_phys4q_raw_error": 0.27104,
+          "best_same_patch_phys4q_raw_fidelity": 0.72896,
+          "code642_qed_m3_fidelity": 0.96251,
+          "code642_qed_raw_error": 0.04248,
+          "code642_qed_raw_fidelity": 0.95752,
+          "equal_shot_budget_code642_wins": true,
+          "equal_shot_budget_rmse_code642": 0.04279,
+          "equal_shot_budget_rmse_phys4q": 0.27121,
+          "logical_entangling_layers": 8,
+          "m3_error_suppression_lambda": 6.151,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 6.38,
+          "raw_survival_eta_keep": 0.77482
+        },
+        {
+          "best_same_patch_phys4q_m3_fidelity": 0.6492,
+          "best_same_patch_phys4q_raw_error": 0.38432,
+          "best_same_patch_phys4q_raw_fidelity": 0.61568,
+          "code642_qed_m3_fidelity": 0.93249,
+          "code642_qed_raw_error": 0.07631,
+          "code642_qed_raw_fidelity": 0.92369,
+          "equal_shot_budget_code642_wins": true,
+          "equal_shot_budget_rmse_code642": 0.07664,
+          "equal_shot_budget_rmse_phys4q": 0.38447,
+          "logical_entangling_layers": 16,
+          "m3_error_suppression_lambda": 5.196,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 5.036,
+          "raw_survival_eta_keep": 0.68709
+        }
+      ]
+    },
+    "ibm_marrakesh": {
+      "backend": "ibm_marrakesh",
+      "dynamic_job_id": "dcbj7bcaia7s73et1ct0",
+      "static_job_id": "dcbj7h86hquc73a96dl0",
+      "tier1a_code422_duet_ladder": [
+        {
+          "best_same_patch_phys_m3_fidelity": 0.97037,
+          "best_same_patch_phys_raw_error": 0.03699,
+          "best_same_patch_phys_raw_fidelity": 0.96301,
+          "code422_qed_m3_fidelity": 0.99925,
+          "code422_qed_raw_error": 0.00112,
+          "code422_qed_raw_fidelity": 0.99888,
+          "equal_shot_budget_code422_wins": true,
+          "equal_shot_budget_rmse_code422": 0.00136,
+          "equal_shot_budget_rmse_phys": 0.03722,
+          "logical_entangling_layers": 0,
+          "m3_error_suppression_lambda": 39.291,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 32.946,
+          "raw_survival_eta_keep": 0.91573,
+          "zero_confounding_phys_2bit_parity_ctrl_fidelity": 0.99362
+        },
+        {
+          "best_same_patch_phys_m3_fidelity": 0.91385,
+          "best_same_patch_phys_raw_error": 0.0918,
+          "best_same_patch_phys_raw_fidelity": 0.9082,
+          "code422_qed_m3_fidelity": 0.97857,
+          "code422_qed_raw_error": 0.02205,
+          "code422_qed_raw_fidelity": 0.97795,
+          "equal_shot_budget_code422_wins": true,
+          "equal_shot_budget_rmse_code422": 0.02234,
+          "equal_shot_budget_rmse_phys": 0.09202,
+          "logical_entangling_layers": 4,
+          "m3_error_suppression_lambda": 4.02,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 4.162,
+          "raw_survival_eta_keep": 0.8195,
+          "zero_confounding_phys_2bit_parity_ctrl_fidelity": 0.97298
+        },
+        {
+          "best_same_patch_phys_m3_fidelity": 0.87517,
+          "best_same_patch_phys_raw_error": 0.12907,
+          "best_same_patch_phys_raw_fidelity": 0.87093,
+          "code422_qed_m3_fidelity": 0.96353,
+          "code422_qed_raw_error": 0.03771,
+          "code422_qed_raw_fidelity": 0.96229,
+          "equal_shot_budget_code422_wins": true,
+          "equal_shot_budget_rmse_code422": 0.03802,
+          "equal_shot_budget_rmse_phys": 0.12928,
+          "logical_entangling_layers": 8,
+          "m3_error_suppression_lambda": 3.423,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 3.422,
+          "raw_survival_eta_keep": 0.75256,
+          "zero_confounding_phys_2bit_parity_ctrl_fidelity": 0.96063
+        },
+        {
+          "best_same_patch_phys_m3_fidelity": 0.81003,
+          "best_same_patch_phys_raw_error": 0.19275,
+          "best_same_patch_phys_raw_fidelity": 0.80725,
+          "code422_qed_m3_fidelity": 0.92955,
+          "code422_qed_raw_error": 0.072,
+          "code422_qed_raw_fidelity": 0.928,
+          "equal_shot_budget_code422_wins": true,
+          "equal_shot_budget_rmse_code422": 0.07235,
+          "equal_shot_budget_rmse_phys": 0.19295,
+          "logical_entangling_layers": 16,
+          "m3_error_suppression_lambda": 2.696,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 2.677,
+          "raw_survival_eta_keep": 0.65299,
+          "zero_confounding_phys_2bit_parity_ctrl_fidelity": 0.92856
+        }
+      ],
+      "tier1b_dynamic_midcircuit_flag_ablation": [
+        {
+          "best_same_patch_phys2q_raw_fidelity": 0.93353,
+          "hook_fault_relative_error_reduction_pct": 9.28,
+          "mid_circuit_flag_plus_terminal_raw_error": 0.15246,
+          "mid_circuit_flag_plus_terminal_raw_fidelity": 0.84754,
+          "mid_circuit_flag_steps": 2,
+          "survival_mid_flag_plus_terminal": 0.3811,
+          "survival_terminal_only": 0.40082,
+          "terminal_only_qed_raw_fidelity": 0.83195,
+          "terminal_only_raw_error": 0.16805,
+          "total_suppression_vs_phys_lambda": 0.436
+        },
+        {
+          "best_same_patch_phys2q_raw_fidelity": 0.89893,
+          "hook_fault_relative_error_reduction_pct": 4.63,
+          "mid_circuit_flag_plus_terminal_raw_error": 0.41813,
+          "mid_circuit_flag_plus_terminal_raw_fidelity": 0.58187,
+          "mid_circuit_flag_steps": 4,
+          "survival_mid_flag_plus_terminal": 0.25995,
+          "survival_terminal_only": 0.28955,
+          "terminal_only_qed_raw_fidelity": 0.56159,
+          "terminal_only_raw_error": 0.43841,
+          "total_suppression_vs_phys_lambda": 0.242
+        },
+        {
+          "best_same_patch_phys2q_raw_fidelity": 0.86145,
+          "hook_fault_relative_error_reduction_pct": 0.91,
+          "mid_circuit_flag_plus_terminal_raw_error": 0.66307,
+          "mid_circuit_flag_plus_terminal_raw_fidelity": 0.33693,
+          "mid_circuit_flag_steps": 8,
+          "survival_mid_flag_plus_terminal": 0.19836,
+          "survival_terminal_only": 0.25085,
+          "terminal_only_qed_raw_fidelity": 0.33088,
+          "terminal_only_raw_error": 0.66912,
+          "total_suppression_vs_phys_lambda": 0.209
+        }
+      ],
+      "tier2_code642_quartet_ladder": [
+        {
+          "best_same_patch_phys4q_m3_fidelity": 0.93951,
+          "best_same_patch_phys4q_raw_error": 0.09102,
+          "best_same_patch_phys4q_raw_fidelity": 0.90898,
+          "code642_qed_m3_fidelity": 0.99712,
+          "code642_qed_raw_error": 0.00527,
+          "code642_qed_raw_fidelity": 0.99473,
+          "equal_shot_budget_code642_wins": true,
+          "equal_shot_budget_rmse_code642": 0.00554,
+          "equal_shot_budget_rmse_phys4q": 0.09125,
+          "logical_entangling_layers": 0,
+          "m3_error_suppression_lambda": 21.033,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 17.278,
+          "raw_survival_eta_keep": 0.85852
+        },
+        {
+          "best_same_patch_phys4q_m3_fidelity": 0.73788,
+          "best_same_patch_phys4q_raw_error": 0.28471,
+          "best_same_patch_phys4q_raw_fidelity": 0.71529,
+          "code642_qed_m3_fidelity": 0.95995,
+          "code642_qed_raw_error": 0.04443,
+          "code642_qed_raw_fidelity": 0.95557,
+          "equal_shot_budget_code642_wins": true,
+          "equal_shot_budget_rmse_code642": 0.04474,
+          "equal_shot_budget_rmse_phys4q": 0.28488,
+          "logical_entangling_layers": 4,
+          "m3_error_suppression_lambda": 6.544,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 6.407,
+          "raw_survival_eta_keep": 0.75199
+        },
+        {
+          "best_same_patch_phys4q_m3_fidelity": 0.62468,
+          "best_same_patch_phys4q_raw_error": 0.39307,
+          "best_same_patch_phys4q_raw_fidelity": 0.60693,
+          "code642_qed_m3_fidelity": 0.9285,
+          "code642_qed_raw_error": 0.07786,
+          "code642_qed_raw_fidelity": 0.92214,
+          "equal_shot_budget_code642_wins": true,
+          "equal_shot_budget_rmse_code642": 0.07819,
+          "equal_shot_budget_rmse_phys4q": 0.39321,
+          "logical_entangling_layers": 8,
+          "m3_error_suppression_lambda": 5.249,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 5.049,
+          "raw_survival_eta_keep": 0.67306
+        },
+        {
+          "best_same_patch_phys4q_m3_fidelity": 0.45304,
+          "best_same_patch_phys4q_raw_error": 0.55786,
+          "best_same_patch_phys4q_raw_fidelity": 0.44214,
+          "code642_qed_m3_fidelity": 0.86396,
+          "code642_qed_raw_error": 0.14506,
+          "code642_qed_raw_fidelity": 0.85494,
+          "equal_shot_budget_code642_wins": true,
+          "equal_shot_budget_rmse_code642": 0.14543,
+          "equal_shot_budget_rmse_phys4q": 0.55797,
+          "logical_entangling_layers": 16,
+          "m3_error_suppression_lambda": 4.021,
+          "patches_beating_same_patch_phys_raw": 12,
+          "raw_error_suppression_lambda": 3.846,
+          "raw_survival_eta_keep": 0.571
+        }
+      ]
+    }
+  },
+  "verification_checks": {
+    "kingston_certified_hmin_lb_positive": true,
+    "kingston_code422_raw_breakeven_all_depths": true,
+    "kingston_code642_raw_breakeven_all_depths": true,
+    "kingston_nist_toeplitz_pass": true,
+    "kingston_raw_chsh_violates_2": true,
+    "marrakesh_certified_hmin_lb_positive": true,
+    "marrakesh_code422_raw_breakeven_all_depths": true,
+    "marrakesh_code642_raw_breakeven_all_depths": true,
+    "marrakesh_nist_toeplitz_pass": true,
+    "marrakesh_raw_chsh_violates_2": true,
+    "midcircuit_flag_suppresses_hook_faults": true
+  }
+}
