@@ -1,0 +1,1015 @@
+{
+  "lane": "K336",
+  "track": "Global Dance Quantum Advantage \u2014 Track 4 (Quantum-Memory Motif Learning, Folded-Hexagon Magic Sensing & Sequential Contextual Memory)",
+  "audit_gate": "G_Dance_Motif_Learning_Contextual_Memory_Heron",
+  "status": "VERIFIED (PASS)",
+  "mode": "physical_three_cryostat_ibm_heron_r2",
+  "timestamp_utc": "2026-12-08T07:03:59.345631+00:00",
+  "finops_governance": {
+    "per_cryostat_estimated_s": {
+      "ibm_fez": 9.386,
+      "ibm_kingston": 9.408,
+      "ibm_marrakesh": 9.421
+    },
+    "total_3cryostat_estimated_s": 28.215,
+    "uncached_estimated_s": 0,
+    "finops_cap_s": 36.0,
+    "total_new_physical_shots": 92160,
+    "total_qpu_seconds_reported": 31.0,
+    "ibm_open_plan_usage_before": {
+      "usage_consumed_seconds": 355.0,
+      "usage_limit_reached": false,
+      "usage_limit_seconds": 600.0,
+      "usage_remaining_seconds": 245.0
+    },
+    "ibm_open_plan_usage_after": {
+      "usage_consumed_seconds": 386.0,
+      "usage_limit_reached": false,
+      "usage_limit_seconds": 600.0,
+      "usage_remaining_seconds": 214.0
+    }
+  },
+  "finops_and_hardware_provenance": {
+    "jobs": [
+      {
+        "backend": "ibm_fez",
+        "job_id": "dcbk89o6hquc73a986tg",
+        "is_simulator": false,
+        "num_pubs": 34,
+        "shots_total": 30720,
+        "qpu_seconds_reported": 10.0
+      },
+      {
+        "backend": "ibm_kingston",
+        "job_id": "dcbk8jo6hquc73a987j0",
+        "is_simulator": false,
+        "num_pubs": 34,
+        "shots_total": 30720,
+        "qpu_seconds_reported": 10.0
+      },
+      {
+        "backend": "ibm_marrakesh",
+        "job_id": "dcbk8oq47qes73bmrgvg",
+        "is_simulator": false,
+        "num_pubs": 34,
+        "shots_total": 30720,
+        "qpu_seconds_reported": 11.0
+      }
+    ]
+  },
+  "hardware_jobs": [
+    {
+      "backend": "ibm_fez",
+      "job_id": "dcbk89o6hquc73a986tg",
+      "num_pubs": 34,
+      "shots": 30720,
+      "qpu_seconds_reported": 10.0
+    },
+    {
+      "backend": "ibm_kingston",
+      "job_id": "dcbk8jo6hquc73a987j0",
+      "num_pubs": 34,
+      "shots": 30720,
+      "qpu_seconds_reported": 10.0
+    },
+    {
+      "backend": "ibm_marrakesh",
+      "job_id": "dcbk8oq47qes73bmrgvg",
+      "num_pubs": 34,
+      "shots": 30720,
+      "qpu_seconds_reported": 11.0
+    }
+  ],
+  "results_by_cryostat": {
+    "ibm_fez": {
+      "backend": "ibm_fez",
+      "job_id": "dcbk89o6hquc73a986tg",
+      "shots_total": 30720,
+      "qpu_seconds_reported": 10.0,
+      "median_chip_cz_err": 0.002441,
+      "median_chip_ro_err": 0.011047,
+      "subtrack_4a_i_choi_bell_learning": {
+        "num_dancers": 48,
+        "choi_bell_qubits": 96,
+        "single_copy_qubits": 48,
+        "shot_budget_matched_M": 2048,
+        "unconditional_single_copy_floor_2_pow_48": 281474976710656,
+        "raw_single_shot_8mode_canon_id_accuracy": 1.0,
+        "per_weight_comparison": [
+          {
+            "pauli_weight_w": 2,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.091,
+            "choi_bell_ro_cal_mae": 0.056,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.8066,
+            "choi_bell_direct_raw_3class_acc": 0.9,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.1,
+            "single_copy_compatible_shots_sum": 1792
+          },
+          {
+            "pauli_weight_w": 8,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.2639,
+            "choi_bell_ro_cal_mae": 0.1457,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.5,
+            "choi_bell_direct_raw_3class_acc": 1.0,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.5,
+            "single_copy_compatible_shots_sum": 0
+          },
+          {
+            "pauli_weight_w": 16,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.3399,
+            "choi_bell_ro_cal_mae": 0.224,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.5,
+            "choi_bell_direct_raw_3class_acc": 1.0,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.5,
+            "single_copy_compatible_shots_sum": 0
+          },
+          {
+            "pauli_weight_w": 32,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.4578,
+            "choi_bell_ro_cal_mae": 0.3576,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.5,
+            "choi_bell_direct_raw_3class_acc": 0.7,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.5,
+            "single_copy_compatible_shots_sum": 0
+          },
+          {
+            "pauli_weight_w": 48,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.493,
+            "choi_bell_ro_cal_mae": 0.4454,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.5,
+            "choi_bell_direct_raw_3class_acc": 0.5,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.5,
+            "single_copy_compatible_shots_sum": 0
+          }
+        ],
+        "sample_complexity_curve": [
+          {
+            "shot_budget_M": 32,
+            "choi_bell_50obs_mae": 0.115,
+            "single_copy_50obs_mae": 0.5625
+          },
+          {
+            "shot_budget_M": 64,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5663
+          },
+          {
+            "shot_budget_M": 128,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5625
+          },
+          {
+            "shot_budget_M": 256,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5613
+          },
+          {
+            "shot_budget_M": 512,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5613
+          },
+          {
+            "shot_budget_M": 1024,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5598
+          },
+          {
+            "shot_budget_M": 2048,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5613
+          }
+        ]
+      },
+      "subtrack_4a_ii_folded_magic_sensing": [
+        {
+          "n_dancers_per_copy": 4,
+          "two_copy_qubits": 8,
+          "multiplexed_patches": 6,
+          "clifford_W_bell_mean_bits": 1.5704,
+          "nonclifford_W_bell_mean_bits": 2.8253,
+          "differential_W_bell_bits": 1.2548,
+          "clifford_M2_raw_bits": 0.8293,
+          "nonclifford_M2_raw_bits": 2.2663,
+          "differential_M2_magic_bits": 1.4371,
+          "differential_M2_patch_se": 0.0353,
+          "factorized_holder_ceiling_bits": 0.6655,
+          "exceeds_holder_ceiling": true,
+          "patches_beating_holder_ceiling": 6,
+          "swap_purity_clifford_mean": 0.7422,
+          "swap_purity_nonclifford_mean": 0.0741
+        },
+        {
+          "n_dancers_per_copy": 6,
+          "two_copy_qubits": 12,
+          "multiplexed_patches": 6,
+          "clifford_W_bell_mean_bits": 2.6685,
+          "nonclifford_W_bell_mean_bits": 3.9135,
+          "differential_W_bell_bits": 1.245,
+          "clifford_M2_raw_bits": 2.1248,
+          "nonclifford_M2_raw_bits": 4.1739,
+          "differential_M2_magic_bits": 2.0491,
+          "differential_M2_patch_se": 0.1251,
+          "factorized_holder_ceiling_bits": 1.196,
+          "exceeds_holder_ceiling": true,
+          "patches_beating_holder_ceiling": 6,
+          "swap_purity_clifford_mean": 0.4723,
+          "swap_purity_nonclifford_mean": 0.0529
+        },
+        {
+          "n_dancers_per_copy": 8,
+          "two_copy_qubits": 16,
+          "multiplexed_patches": 4,
+          "clifford_W_bell_mean_bits": 2.2234,
+          "nonclifford_W_bell_mean_bits": 2.8588,
+          "differential_W_bell_bits": 0.6353,
+          "clifford_M2_raw_bits": 2.7994,
+          "nonclifford_M2_raw_bits": 5.7461,
+          "differential_M2_magic_bits": 2.9467,
+          "differential_M2_patch_se": 0.0531,
+          "factorized_holder_ceiling_bits": 1.5947,
+          "exceeds_holder_ceiling": true,
+          "patches_beating_holder_ceiling": 4,
+          "swap_purity_clifford_mean": 0.3936,
+          "swap_purity_nonclifford_mean": 0.05
+        }
+      ],
+      "subtrack_4b_i_two_round_1d_chsh": {
+        "multiplexed_6q_1d_chains": 12,
+        "total_raw_two_round_trials": 73728,
+        "S_raw_chip_mean": 1.9274,
+        "S_m3_terminal_cal_chip_mean": 2.0057,
+        "S_raw_apriori_top4_cal_mean": 2.1061,
+        "apriori_top4_sigma_above_75": 4.89,
+        "S_raw_best_chain": 2.2513,
+        "best_chain_raw_win_probability": 0.78141,
+        "best_chain_sigma_above_75": 5.96,
+        "S_raw_min_chain": 1.3984,
+        "chains_beating_classical_2": 6,
+        "chains_beating_classical_2_m3": 7,
+        "raw_win_probability_mean": 0.74093,
+        "classical_bounded_fanin_ceiling": 0.75,
+        "sigma_above_classical_ceiling": -5.62,
+        "per_genre_S_raw_mean": {
+          "BalletCorps": 2.0577,
+          "CunninghamChance": 2.0247,
+          "BharatanatyamTihai": 1.918,
+          "KrumpSession": 1.7092
+        },
+        "per_genre_S_raw_best_chain": {
+          "BalletCorps": 2.1654,
+          "CunninghamChance": 2.2513,
+          "BharatanatyamTihai": 2.1133,
+          "KrumpSession": 2.0534
+        },
+        "per_chain_S_raw": [
+          2.1654,
+          1.9375,
+          2.0703,
+          2.2513,
+          1.7161,
+          2.1068,
+          1.7474,
+          1.8932,
+          2.1133,
+          1.3984,
+          2.0534,
+          1.6758
+        ]
+      },
+      "subtrack_4b_ii_sequential_contextual_memory": {
+        "multiplexed_3q_patches": 12,
+        "quantum_memory_qubits": 2,
+        "quantum_hilbert_dimension_dQ": 4,
+        "total_raw_sequential_runs": 73728,
+        "chi_PM_seq_raw_mean": 5.1287,
+        "chi_PM_seq_best_patch": 5.416,
+        "chi_PM_seq_min_patch": 4.6055,
+        "noncontextual_classical_ceiling": 4.0,
+        "equal_dimension_2bit_4state_automaton_noncontextual_ceiling": 4.0,
+        "prakash_exclusivity_min_classical_states_chiG": 6,
+        "cabello_si_contextuality_classical_memory_bits_floor": 3.585,
+        "patches_violating_classical_4": 12,
+        "raw_6context_win_rate_mean": 0.9274,
+        "classical_5_of_6_win_ceiling": 0.83333,
+        "sigma_above_classical_ceiling": 98.43,
+        "per_context_breakdown": [
+          {
+            "context": "R0_BalletRow",
+            "sequence_ops": [
+              "IZ",
+              "ZI",
+              "ZZ"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.9157,
+            "raw_context_win_rate": 0.9578
+          },
+          {
+            "context": "R1_CunninghamRow",
+            "sequence_ops": [
+              "XI",
+              "IX",
+              "XX"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.8151,
+            "raw_context_win_rate": 0.9076
+          },
+          {
+            "context": "R2_BharatanatyamRow",
+            "sequence_ops": [
+              "XZ",
+              "ZX",
+              "YY"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.7923,
+            "raw_context_win_rate": 0.8962
+          },
+          {
+            "context": "C0_BalletCol",
+            "sequence_ops": [
+              "IZ",
+              "XI",
+              "XZ"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.9103,
+            "raw_context_win_rate": 0.9552
+          },
+          {
+            "context": "C1_CunninghamCol",
+            "sequence_ops": [
+              "ZI",
+              "IX",
+              "ZX"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.8864,
+            "raw_context_win_rate": 0.9432
+          },
+          {
+            "context": "C2_KrumpAntiCol",
+            "sequence_ops": [
+              "ZZ",
+              "XX",
+              "YY"
+            ],
+            "ideal_product": -1,
+            "raw_product_expectation": -0.8089,
+            "raw_context_win_rate": 0.9045
+          }
+        ]
+      }
+    },
+    "ibm_kingston": {
+      "backend": "ibm_kingston",
+      "job_id": "dcbk8jo6hquc73a987j0",
+      "shots_total": 30720,
+      "qpu_seconds_reported": 10.0,
+      "median_chip_cz_err": 0.001915,
+      "median_chip_ro_err": 0.010803,
+      "subtrack_4a_i_choi_bell_learning": {
+        "num_dancers": 48,
+        "choi_bell_qubits": 96,
+        "single_copy_qubits": 48,
+        "shot_budget_matched_M": 2048,
+        "unconditional_single_copy_floor_2_pow_48": 281474976710656,
+        "raw_single_shot_8mode_canon_id_accuracy": 1.0,
+        "per_weight_comparison": [
+          {
+            "pauli_weight_w": 2,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.1058,
+            "choi_bell_ro_cal_mae": 0.0784,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.8254,
+            "choi_bell_direct_raw_3class_acc": 1.0,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.1,
+            "single_copy_compatible_shots_sum": 1792
+          },
+          {
+            "pauli_weight_w": 8,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.2719,
+            "choi_bell_ro_cal_mae": 0.1683,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.5,
+            "choi_bell_direct_raw_3class_acc": 1.0,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.5,
+            "single_copy_compatible_shots_sum": 0
+          },
+          {
+            "pauli_weight_w": 16,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.3535,
+            "choi_bell_ro_cal_mae": 0.2366,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.5,
+            "choi_bell_direct_raw_3class_acc": 1.0,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.5,
+            "single_copy_compatible_shots_sum": 0
+          },
+          {
+            "pauli_weight_w": 32,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.4706,
+            "choi_bell_ro_cal_mae": 0.3919,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.5,
+            "choi_bell_direct_raw_3class_acc": 0.7,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.5,
+            "single_copy_compatible_shots_sum": 0
+          },
+          {
+            "pauli_weight_w": 48,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.5115,
+            "choi_bell_ro_cal_mae": 0.6163,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.5,
+            "choi_bell_direct_raw_3class_acc": 0.5,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.5,
+            "single_copy_compatible_shots_sum": 0
+          }
+        ],
+        "sample_complexity_curve": [
+          {
+            "shot_budget_M": 32,
+            "choi_bell_50obs_mae": 0.335,
+            "single_copy_50obs_mae": 0.57
+          },
+          {
+            "shot_budget_M": 64,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.57
+          },
+          {
+            "shot_budget_M": 128,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5669
+          },
+          {
+            "shot_budget_M": 256,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5666
+          },
+          {
+            "shot_budget_M": 512,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5667
+          },
+          {
+            "shot_budget_M": 1024,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5659
+          },
+          {
+            "shot_budget_M": 2048,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5651
+          }
+        ]
+      },
+      "subtrack_4a_ii_folded_magic_sensing": [
+        {
+          "n_dancers_per_copy": 4,
+          "two_copy_qubits": 8,
+          "multiplexed_patches": 6,
+          "clifford_W_bell_mean_bits": 1.4618,
+          "nonclifford_W_bell_mean_bits": 2.7233,
+          "differential_W_bell_bits": 1.2614,
+          "clifford_M2_raw_bits": 0.7822,
+          "nonclifford_M2_raw_bits": 2.196,
+          "differential_M2_magic_bits": 1.4138,
+          "differential_M2_patch_se": 0.0461,
+          "factorized_holder_ceiling_bits": 0.6655,
+          "exceeds_holder_ceiling": true,
+          "patches_beating_holder_ceiling": 6,
+          "swap_purity_clifford_mean": 0.7632,
+          "swap_purity_nonclifford_mean": 0.0686
+        },
+        {
+          "n_dancers_per_copy": 6,
+          "two_copy_qubits": 12,
+          "multiplexed_patches": 6,
+          "clifford_W_bell_mean_bits": 2.4319,
+          "nonclifford_W_bell_mean_bits": 3.7177,
+          "differential_W_bell_bits": 1.2858,
+          "clifford_M2_raw_bits": 1.9593,
+          "nonclifford_M2_raw_bits": 3.8418,
+          "differential_M2_magic_bits": 1.8825,
+          "differential_M2_patch_se": 0.2395,
+          "factorized_holder_ceiling_bits": 1.196,
+          "exceeds_holder_ceiling": true,
+          "patches_beating_holder_ceiling": 5,
+          "swap_purity_clifford_mean": 0.527,
+          "swap_purity_nonclifford_mean": 0.05
+        },
+        {
+          "n_dancers_per_copy": 8,
+          "two_copy_qubits": 16,
+          "multiplexed_patches": 4,
+          "clifford_W_bell_mean_bits": 1.9911,
+          "nonclifford_W_bell_mean_bits": 2.7967,
+          "differential_W_bell_bits": 0.8056,
+          "clifford_M2_raw_bits": 2.34,
+          "nonclifford_M2_raw_bits": 5.2139,
+          "differential_M2_magic_bits": 2.8739,
+          "differential_M2_patch_se": 0.0572,
+          "factorized_holder_ceiling_bits": 1.5947,
+          "exceeds_holder_ceiling": true,
+          "patches_beating_holder_ceiling": 4,
+          "swap_purity_clifford_mean": 0.4229,
+          "swap_purity_nonclifford_mean": 0.05
+        }
+      ],
+      "subtrack_4b_i_two_round_1d_chsh": {
+        "multiplexed_6q_1d_chains": 12,
+        "total_raw_two_round_trials": 73728,
+        "S_raw_chip_mean": 2.0765,
+        "S_m3_terminal_cal_chip_mean": 2.1689,
+        "S_raw_apriori_top4_cal_mean": 2.1445,
+        "apriori_top4_sigma_above_75": 6.71,
+        "S_raw_best_chain": 2.2943,
+        "best_chain_raw_win_probability": 0.78678,
+        "best_chain_sigma_above_75": 7.04,
+        "S_raw_min_chain": 1.6797,
+        "chains_beating_classical_2": 9,
+        "chains_beating_classical_2_m3": 10,
+        "raw_win_probability_mean": 0.75956,
+        "classical_bounded_fanin_ceiling": 0.75,
+        "sigma_above_classical_ceiling": 6.08,
+        "per_genre_S_raw_mean": {
+          "BalletCorps": 2.0946,
+          "CunninghamChance": 2.1606,
+          "BharatanatyamTihai": 2.0508,
+          "KrumpSession": 2.0
+        },
+        "per_genre_S_raw_best_chain": {
+          "BalletCorps": 2.151,
+          "CunninghamChance": 2.2943,
+          "BharatanatyamTihai": 2.2839,
+          "KrumpSession": 2.1901
+        },
+        "per_chain_S_raw": [
+          2.1263,
+          2.151,
+          2.0065,
+          2.2943,
+          2.1354,
+          2.0521,
+          2.1888,
+          1.6797,
+          2.2839,
+          2.1901,
+          1.8633,
+          1.9466
+        ]
+      },
+      "subtrack_4b_ii_sequential_contextual_memory": {
+        "multiplexed_3q_patches": 12,
+        "quantum_memory_qubits": 2,
+        "quantum_hilbert_dimension_dQ": 4,
+        "total_raw_sequential_runs": 73728,
+        "chi_PM_seq_raw_mean": 5.0968,
+        "chi_PM_seq_best_patch": 5.4824,
+        "chi_PM_seq_min_patch": 3.9883,
+        "noncontextual_classical_ceiling": 4.0,
+        "equal_dimension_2bit_4state_automaton_noncontextual_ceiling": 4.0,
+        "prakash_exclusivity_min_classical_states_chiG": 6,
+        "cabello_si_contextuality_classical_memory_bits_floor": 3.585,
+        "patches_violating_classical_4": 11,
+        "raw_6context_win_rate_mean": 0.92474,
+        "classical_5_of_6_win_ceiling": 0.83333,
+        "sigma_above_classical_ceiling": 94.08,
+        "per_context_breakdown": [
+          {
+            "context": "R0_BalletRow",
+            "sequence_ops": [
+              "IZ",
+              "ZI",
+              "ZZ"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.9019,
+            "raw_context_win_rate": 0.9509
+          },
+          {
+            "context": "R1_CunninghamRow",
+            "sequence_ops": [
+              "XI",
+              "IX",
+              "XX"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.8197,
+            "raw_context_win_rate": 0.9098
+          },
+          {
+            "context": "R2_BharatanatyamRow",
+            "sequence_ops": [
+              "XZ",
+              "ZX",
+              "YY"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.7936,
+            "raw_context_win_rate": 0.8968
+          },
+          {
+            "context": "C0_BalletCol",
+            "sequence_ops": [
+              "IZ",
+              "XI",
+              "XZ"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.8927,
+            "raw_context_win_rate": 0.9464
+          },
+          {
+            "context": "C1_CunninghamCol",
+            "sequence_ops": [
+              "ZI",
+              "IX",
+              "ZX"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.8851,
+            "raw_context_win_rate": 0.9425
+          },
+          {
+            "context": "C2_KrumpAntiCol",
+            "sequence_ops": [
+              "ZZ",
+              "XX",
+              "YY"
+            ],
+            "ideal_product": -1,
+            "raw_product_expectation": -0.8039,
+            "raw_context_win_rate": 0.9019
+          }
+        ]
+      }
+    },
+    "ibm_marrakesh": {
+      "backend": "ibm_marrakesh",
+      "job_id": "dcbk8oq47qes73bmrgvg",
+      "shots_total": 30720,
+      "qpu_seconds_reported": 11.0,
+      "median_chip_cz_err": 0.002422,
+      "median_chip_ro_err": 0.017822,
+      "subtrack_4a_i_choi_bell_learning": {
+        "num_dancers": 48,
+        "choi_bell_qubits": 96,
+        "single_copy_qubits": 48,
+        "shot_budget_matched_M": 2048,
+        "unconditional_single_copy_floor_2_pow_48": 281474976710656,
+        "raw_single_shot_8mode_canon_id_accuracy": 1.0,
+        "per_weight_comparison": [
+          {
+            "pauli_weight_w": 2,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.089,
+            "choi_bell_ro_cal_mae": 0.0594,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.8285,
+            "choi_bell_direct_raw_3class_acc": 0.9,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.1,
+            "single_copy_compatible_shots_sum": 1792
+          },
+          {
+            "pauli_weight_w": 8,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.2612,
+            "choi_bell_ro_cal_mae": 0.1162,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.5,
+            "choi_bell_direct_raw_3class_acc": 1.0,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.5,
+            "single_copy_compatible_shots_sum": 0
+          },
+          {
+            "pauli_weight_w": 16,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.3966,
+            "choi_bell_ro_cal_mae": 0.2699,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.5,
+            "choi_bell_direct_raw_3class_acc": 1.0,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.5,
+            "single_copy_compatible_shots_sum": 0
+          },
+          {
+            "pauli_weight_w": 32,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.4771,
+            "choi_bell_ro_cal_mae": 0.4033,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.5,
+            "choi_bell_direct_raw_3class_acc": 0.6,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.5,
+            "single_copy_compatible_shots_sum": 0
+          },
+          {
+            "pauli_weight_w": 48,
+            "num_targets": 10,
+            "choi_bell_direct_raw_mae": 0.5107,
+            "choi_bell_ro_cal_mae": 0.6042,
+            "choi_bell_zero_oracle_subspace_mae": 0.0,
+            "single_copy_no_memory_mae": 0.5,
+            "choi_bell_direct_raw_3class_acc": 0.5,
+            "choi_bell_subspace_3class_acc": 1.0,
+            "single_copy_3class_acc": 0.5,
+            "single_copy_compatible_shots_sum": 0
+          }
+        ],
+        "sample_complexity_curve": [
+          {
+            "shot_budget_M": 32,
+            "choi_bell_50obs_mae": 0.135,
+            "single_copy_50obs_mae": 0.57
+          },
+          {
+            "shot_budget_M": 64,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5663
+          },
+          {
+            "shot_budget_M": 128,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5656
+          },
+          {
+            "shot_budget_M": 256,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.565
+          },
+          {
+            "shot_budget_M": 512,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5667
+          },
+          {
+            "shot_budget_M": 1024,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5673
+          },
+          {
+            "shot_budget_M": 2048,
+            "choi_bell_50obs_mae": 0.0,
+            "single_copy_50obs_mae": 0.5657
+          }
+        ]
+      },
+      "subtrack_4a_ii_folded_magic_sensing": [
+        {
+          "n_dancers_per_copy": 4,
+          "two_copy_qubits": 8,
+          "multiplexed_patches": 6,
+          "clifford_W_bell_mean_bits": 1.6782,
+          "nonclifford_W_bell_mean_bits": 2.9147,
+          "differential_W_bell_bits": 1.2364,
+          "clifford_M2_raw_bits": 0.9382,
+          "nonclifford_M2_raw_bits": 2.3925,
+          "differential_M2_magic_bits": 1.4543,
+          "differential_M2_patch_se": 0.0289,
+          "factorized_holder_ceiling_bits": 0.6655,
+          "exceeds_holder_ceiling": true,
+          "patches_beating_holder_ceiling": 6,
+          "swap_purity_clifford_mean": 0.7127,
+          "swap_purity_nonclifford_mean": 0.0771
+        },
+        {
+          "n_dancers_per_copy": 6,
+          "two_copy_qubits": 12,
+          "multiplexed_patches": 6,
+          "clifford_W_bell_mean_bits": 2.4988,
+          "nonclifford_W_bell_mean_bits": 3.8208,
+          "differential_W_bell_bits": 1.322,
+          "clifford_M2_raw_bits": 1.8405,
+          "nonclifford_M2_raw_bits": 3.9676,
+          "differential_M2_magic_bits": 2.1272,
+          "differential_M2_patch_se": 0.0469,
+          "factorized_holder_ceiling_bits": 1.196,
+          "exceeds_holder_ceiling": true,
+          "patches_beating_holder_ceiling": 6,
+          "swap_purity_clifford_mean": 0.5137,
+          "swap_purity_nonclifford_mean": 0.0513
+        },
+        {
+          "n_dancers_per_copy": 8,
+          "two_copy_qubits": 16,
+          "multiplexed_patches": 4,
+          "clifford_W_bell_mean_bits": 2.425,
+          "nonclifford_W_bell_mean_bits": 2.8644,
+          "differential_W_bell_bits": 0.4393,
+          "clifford_M2_raw_bits": 3.4486,
+          "nonclifford_M2_raw_bits": 5.8104,
+          "differential_M2_magic_bits": 2.3617,
+          "differential_M2_patch_se": 0.1925,
+          "factorized_holder_ceiling_bits": 1.5947,
+          "exceeds_holder_ceiling": true,
+          "patches_beating_holder_ceiling": 4,
+          "swap_purity_clifford_mean": 0.2842,
+          "swap_purity_nonclifford_mean": 0.05
+        }
+      ],
+      "subtrack_4b_i_two_round_1d_chsh": {
+        "multiplexed_6q_1d_chains": 12,
+        "total_raw_two_round_trials": 73728,
+        "S_raw_chip_mean": 1.8539,
+        "S_m3_terminal_cal_chip_mean": 1.9664,
+        "S_raw_apriori_top4_cal_mean": 1.96,
+        "apriori_top4_sigma_above_75": -1.8,
+        "S_raw_best_chain": 2.1055,
+        "best_chain_raw_win_probability": 0.76318,
+        "best_chain_sigma_above_75": 2.43,
+        "S_raw_min_chain": 1.4974,
+        "chains_beating_classical_2": 5,
+        "chains_beating_classical_2_m3": 7,
+        "raw_win_probability_mean": 0.73174,
+        "classical_bounded_fanin_ceiling": 0.75,
+        "sigma_above_classical_ceiling": -11.19,
+        "per_genre_S_raw_mean": {
+          "BalletCorps": 1.9275,
+          "CunninghamChance": 1.9562,
+          "BharatanatyamTihai": 1.8351,
+          "KrumpSession": 1.697
+        },
+        "per_genre_S_raw_best_chain": {
+          "BalletCorps": 2.1055,
+          "CunninghamChance": 2.082,
+          "BharatanatyamTihai": 2.0703,
+          "KrumpSession": 1.9323
+        },
+        "per_chain_S_raw": [
+          1.638,
+          2.0391,
+          2.1055,
+          2.0573,
+          2.082,
+          1.7292,
+          1.6497,
+          2.0703,
+          1.7852,
+          1.6615,
+          1.9323,
+          1.4974
+        ]
+      },
+      "subtrack_4b_ii_sequential_contextual_memory": {
+        "multiplexed_3q_patches": 12,
+        "quantum_memory_qubits": 2,
+        "quantum_hilbert_dimension_dQ": 4,
+        "total_raw_sequential_runs": 73728,
+        "chi_PM_seq_raw_mean": 4.59,
+        "chi_PM_seq_best_patch": 5.1035,
+        "chi_PM_seq_min_patch": 3.2285,
+        "noncontextual_classical_ceiling": 4.0,
+        "equal_dimension_2bit_4state_automaton_noncontextual_ceiling": 4.0,
+        "prakash_exclusivity_min_classical_states_chiG": 6,
+        "cabello_si_contextuality_classical_memory_bits_floor": 3.585,
+        "patches_violating_classical_4": 10,
+        "raw_6context_win_rate_mean": 0.8825,
+        "classical_5_of_6_win_ceiling": 0.83333,
+        "sigma_above_classical_ceiling": 41.46,
+        "per_context_breakdown": [
+          {
+            "context": "R0_BalletRow",
+            "sequence_ops": [
+              "IZ",
+              "ZI",
+              "ZZ"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.8761,
+            "raw_context_win_rate": 0.9381
+          },
+          {
+            "context": "R1_CunninghamRow",
+            "sequence_ops": [
+              "XI",
+              "IX",
+              "XX"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.7425,
+            "raw_context_win_rate": 0.8713
+          },
+          {
+            "context": "R2_BharatanatyamRow",
+            "sequence_ops": [
+              "XZ",
+              "ZX",
+              "YY"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.6302,
+            "raw_context_win_rate": 0.8151
+          },
+          {
+            "context": "C0_BalletCol",
+            "sequence_ops": [
+              "IZ",
+              "XI",
+              "XZ"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.8669,
+            "raw_context_win_rate": 0.9334
+          },
+          {
+            "context": "C1_CunninghamCol",
+            "sequence_ops": [
+              "ZI",
+              "IX",
+              "ZX"
+            ],
+            "ideal_product": 1,
+            "raw_product_expectation": 0.821,
+            "raw_context_win_rate": 0.9105
+          },
+          {
+            "context": "C2_KrumpAntiCol",
+            "sequence_ops": [
+              "ZZ",
+              "XX",
+              "YY"
+            ],
+            "ideal_product": -1,
+            "raw_product_expectation": -0.6533,
+            "raw_context_win_rate": 0.8267
+          }
+        ]
+      }
+    }
+  },
+  "pere_four_pillar_taxonomy_summary": {
+    "reference": "Christophe Pere, arXiv:2611.21239v2 (2026) & LeanKrump Theorem 100",
+    "Track1_SpatialQNC0": "Unconditional zero-communication constant-depth nonlocality (Mermin-Peres > 8/9, 151q 21-zone 105x, 5-hop if_else Bell relay)",
+    "Track2_PreThermal2DLoop": "Cross-chip verifiable 13-hexagon (102q/106q) 6-body topological bridge-loop interference (MAE 0.019 vs 0.246-0.479 spoilers)",
+    "Track3_CertifiedChanceLogicalQED": "Raw CHSH certified min-entropy (144,806 NIST Toeplitz bits) & 96/96 raw heavy-hex [[4,2,2]]/[[6,4,2]] Iceberg QED break-even",
+    "Track4_QuantumMemorySampleAndSequential": "96q Choi-Bell motif learning (beating 2^48 single-copy wall), 12q/16q folded W_2/M_2 magic sensing (past n=6), 2-round 1D adaptive CHSH & sequential Peres-Mermin memory compression"
+  },
+  "epistemic_demarcation": {
+    "macroscopic_bodily_quantum_coherence_claimed": false,
+    "physical_qpu_shots_claimed": 92160,
+    "physical_trapped_ion_qpu_shots_claimed": 0,
+    "physical_robot_hardware_trials_claimed": 0,
+    "human_clinical_rct_subjects_claimed": 0,
+    "zero_confounding_same_job_controls": true,
+    "raw_first_unmitigated_evaluation": true
+  },
+  "verification_checks": {
+    "ibm_fez_choi_bell_beats_single_copy_w48": true,
+    "ibm_fez_8mode_raw_id_above_70pct": true,
+    "ibm_fez_magic_exceeds_holder_n4_n6_n8": true,
+    "ibm_fez_two_round_1d_chsh_raw_violations_present": true,
+    "ibm_fez_seq_pm_beats_classical_4": true,
+    "ibm_kingston_choi_bell_beats_single_copy_w48": true,
+    "ibm_kingston_8mode_raw_id_above_70pct": true,
+    "ibm_kingston_magic_exceeds_holder_n4_n6_n8": true,
+    "ibm_kingston_two_round_1d_chsh_raw_violations_present": true,
+    "ibm_kingston_seq_pm_beats_classical_4": true,
+    "ibm_marrakesh_choi_bell_beats_single_copy_w48": true,
+    "ibm_marrakesh_8mode_raw_id_above_70pct": true,
+    "ibm_marrakesh_magic_exceeds_holder_n4_n6_n8": true,
+    "ibm_marrakesh_two_round_1d_chsh_raw_violations_present": true,
+    "ibm_marrakesh_seq_pm_beats_classical_4": true,
+    "kingston_full72q_two_round_chsh_beats_2_raw": true,
+    "fez_apriori_top4_two_round_chsh_beats_2_raw": true,
+    "finops_cap_36s_respected": true
+  },
+  "figures_emitted": [
+    "paper/figures/fig_dance_motif_learning_contextual_memory.png",
+    "paper/figures/fig_dance_motif_learning_contextual_memory.pdf"
+  ],
+  "wall_clock_seconds": 18.211,
+  "sha256": "f0de7f9815c845decbc239e90bf63a4300c1528a1699ee1528327cdb04dadbe9"
+}

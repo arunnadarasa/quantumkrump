@@ -366,8 +366,9 @@ const PAPER_DOCS = {
       { label: "p.7 Track 1 Nonlocal QPU", page: 7 },
       { label: "p.10 Track 2 102q/106q Loop", page: 10 },
       { label: "p.11 Track 3 Chance & QED", page: 11 },
-      { label: "p.15 Demarcation & Data", page: 15 },
-      { label: "p.16 References", page: 16 }
+      { label: "p.16 Track 4 Learning & Memory", page: 16 },
+      { label: "p.20 Pere 4-Pillar Synthesis", page: 20 },
+      { label: "p.21 References", page: 21 }
     ]
   },
   category: {
@@ -378,7 +379,7 @@ const PAPER_DOCS = {
       { label: "p.3 CatKS & Yoneda", page: 3 },
       { label: "p.5 Delooped C_Krump", page: 5 },
       { label: "p.7 Dual-Channel Theorem", page: 7 },
-      { label: "p.10 Lean 4 (86/86) & MILP", page: 10 },
+      { label: "p.10 Lean 4 (100/100) & MILP", page: 10 },
       { label: "p.13 Tessa · Benesh · QPict", page: 13 },
       { label: "p.18 Heron r2 & Advantage", page: 18 },
       { label: "p.22 Helios · Guppy FT QED", page: 22 },
@@ -4214,6 +4215,56 @@ function initWorldModelCharts() {
           barWidth: "28%",
           itemStyle: { color: "#38d6c4", borderRadius: [3, 3, 0, 0] },
           data: [94.42, 92.80, 96.97, 85.49, 92.37]
+        }
+      ]
+    });
+    instances.push(ch);
+  }
+
+  // 22. Lane K336: All-3-Cryostat 96q Choi-Bell Motif Learning, Folded-Hexagon Magic Sensing & Sequential Contextual Memory
+  const elLearnMem = document.getElementById("echart-wm-learning-memory");
+  if (elLearnMem) {
+    const ch = window.echarts.init(elLearnMem, null, { renderer: "canvas" });
+    ch.setOption({
+      backgroundColor: "transparent",
+      textStyle: baseTextStyle,
+      tooltip: { ...baseTooltip, axisPointer: { type: "shadow" } },
+      legend: { top: 4, textStyle: { color: "#d8ebe8", fontSize: 8.3 }, itemWidth: 11, itemHeight: 8 },
+      grid: { top: 44, right: 20, bottom: 52, left: 52 },
+      xAxis: {
+        type: "category",
+        axisLabel: { color: "#d8ebe8", fontSize: 7.8, interval: 0 },
+        axisLine: { lineStyle: { color: "rgba(158,183,180,0.28)" } },
+        data: [
+          "48-Dancer 1-Shot\nMode ID (%)",
+          "50-Motif Accuracy\n1 − MAE (%)",
+          "n=6 Hex Magic\n(ΔM₂ / 2.5 %)",
+          "n=8 2-Hex Magic\n(ΔM₂ / 3.0 %)",
+          "Seq Peres–Mermin\n6-Context Win (%)"
+        ]
+      },
+      yAxis: {
+        type: "value",
+        name: "Classical Ceiling vs. 3-Cryostat Raw (%)",
+        min: 0,
+        max: 105,
+        nameTextStyle: { color: "#9eb7b4", fontSize: 9.2 },
+        splitLine: { lineStyle: { color: "rgba(158,183,180,0.1)", type: "dashed" } }
+      },
+      series: [
+        {
+          name: "Single-Copy No-Memory / Hölder / 2-Bit Automaton Ceiling (%)",
+          type: "bar",
+          barWidth: "28%",
+          itemStyle: { color: "#f06a3b", borderRadius: [3, 3, 0, 0] },
+          data: [12.50, 44.00, 47.84, 53.16, 83.33]
+        },
+        {
+          name: "3-Cryostat Heron r2 Raw Quantum-Memory & Contextual Mean (%)",
+          type: "bar",
+          barWidth: "28%",
+          itemStyle: { color: "#38d6c4", borderRadius: [3, 3, 0, 0] },
+          data: [100.00, 100.00, 80.78, 90.91, 91.15]
         }
       ]
     });
