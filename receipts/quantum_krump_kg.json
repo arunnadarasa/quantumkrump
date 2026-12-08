@@ -9,8 +9,8 @@
   },
   "metadata": {
     "name": "Quantum Krump Universal Knowledge Graph",
-    "version": "3.5.0",
-    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology across four global dance pillars (Classical Ballet, Cunningham/Forsythe Contemporary, Bharatanatyam Korvai-Tihai, and Krump Session), anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (100/100 zero-sorry theorems across 14 modules), live three-cryostat 156-qubit IBM Heron r2 physical superconducting QPU validation & Global Dance Quantum Advantage (ibm_fez, ibm_kingston & ibm_marrakesh: 403,456 physical shots in 141.0s across Lanes K329, K332, K335 & K336 via Qiskit/skills, Dyson 5,127-prototype search, 96.34% +111.5-sigma Mermin-Peres, 105x 151q depth-3 graph-state win, 85.54% 5-hop if_else stadium relay, 102q/106q 13-hexagon loop verification, 144,806 NIST-verified raw Toeplitz certified random bits for Cunningham 64-hexagram scores & anti-rigging 16-dancer battle brackets, and 96/96 zero-SWAP [[4,2,2]] & [[6,4,2]] Iceberg QED raw break-even at Lambda_raw = 2.68x-32.95x, plus 96q Choi-Bell 100% 1-shot 48-dancer motif learning vs 2^48 single-copy wall, 47/48 mirror-folded 8q-16q W_2/M_2 magic patches, 2-round 1D adaptive CHSH & +98.4-sigma 2q sequential Peres-Mermin memory compression), Google DeepMind Antigravity provenance-verified literature curation & two-tier citation/claim auditing, Quantinuum Platform v26.2 multi-stack closure at 0.00 HQC (Helios-1E-lite, H2-Emulator, H2-1LE, SelenePlus, AerUnitary + serverless Modal eu-west selene_sim 0.3.8 & Tierkreis 3.2.0 DAG, Lane K334), live Moth cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot-v3 Physical AI humanoid control, Platonic-KRWM zero-pair bilingual English/French telemetry & 5-line Benesh reasoning (arXiv:2611.41696v1, Lane K333), Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production.",
+    "version": "3.6.0",
+    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology across four global dance pillars (Classical Ballet, Cunningham/Forsythe Contemporary, Bharatanatyam Korvai-Tihai, and Krump Session), anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (106/106 zero-sorry theorems across 15 modules), live three-cryostat 156-qubit IBM Heron r2 physical superconducting QPU validation, Global Dance Quantum Advantage & Toward Physical AI Quantum Advantage (ibm_fez, ibm_kingston & ibm_marrakesh: 455,680 physical shots in 162.0s across Lanes K329, K332, K335, K336 & K337 via Qiskit/skills, Dyson 5,127-prototype search, 96.34% +111.5-sigma Mermin-Peres, 105x 151q depth-3 graph-state win, 85.54% 5-hop if_else stadium relay, 102q/106q 13-hexagon loop verification, 144,806 NIST-verified raw Toeplitz certified random bits for Cunningham 64-hexagram scores & anti-rigging 16-dancer battle brackets, 96/96 zero-SWAP [[4,2,2]] & [[6,4,2]] Iceberg QED raw break-even at Lambda_raw = 2.68x-32.95x, 96q Choi-Bell 100% 1-shot 48-dancer motif learning vs 2^48 single-copy wall, 47/48 mirror-folded 8q-16q W_2/M_2 magic patches, 2-round 1D adaptive CHSH & +98.4-sigma 2q sequential Peres-Mermin memory compression, and 5-line Benesh BMN2G1 Physical AI symbolic firewall: Gate G4 low-level torque null audit, 2xG1 zero-cue fleet coordination, 48/48 DFS Bell-MMG nuisance-cancelling dimers -> +25 ms MuJoCo ALERT shield, and zero-confounding 16q PySCF CAS(8e,8o) Li(mu-O)2Co cathode redox SQD -> 13S Contact-UAN), Google DeepMind Antigravity provenance-verified literature curation & two-tier citation/claim auditing, Quantinuum Platform v26.2 multi-stack closure at 0.00 HQC (Helios-1E-lite, H2-Emulator, H2-1LE, SelenePlus, AerUnitary + serverless Modal eu-west selene_sim 0.3.8 & Tierkreis 3.2.0 DAG, Lane K334), live Moth cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot-v3 Physical AI humanoid control, Platonic-KRWM zero-pair bilingual English/French telemetry & 5-line Benesh reasoning (arXiv:2611.41696v1, Lane K333), Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production.",
     "author": "Arun Nadarasa & Dakota Simao (Twin Bad Liks / Jr Outrage)",
     "federation": "Angels of Krump Movement Federation",
     "acknowledgment": "This work was supported in part by complimentary access to Google Antigravity and Gemini 4 Argon to accelerate scientific workflows.",
@@ -18,8 +18,8 @@
     "license": "CC-BY-4.0 / Apache-2.0",
     "repository": "https://arunnadarasa.github.io/quantumkrump/",
     "stats": {
-      "nodes_count": 125,
-      "edges_count": 252,
+      "nodes_count": 127,
+      "edges_count": 257,
       "domains_count": 10
     }
   },
@@ -1048,11 +1048,11 @@
     },
     {
       "id": "node_lean4_ckrump",
-      "name": "Lean 4.35.0 Formal Kernel Proof (92/92)",
+      "name": "Lean 4.35.0 Formal Kernel Proof (106/106)",
       "domain": "category_theory",
       "category": "Machine-Checked Formal Proof",
-      "formula": "92/92 \\text{ theorems}, \\; 0 \\text{ sorry}, \\; 3{,}970 \\text{ LOC across } 13 \\text{ modules}",
-      "description": "Dependency-free Lean 4.35.0 verification package (LeanKrump v1.7.0, SHA-256 a28128ca91560672...) machine-checking 92/92 zero-sorry theorems across 13 files (15 strictly axiom-free, 77 standard foundations): CatKS Yoneda, C_Krump(Theta) Frobenius coherence, FHilb Dual-Channel Demultiplexing, Rosenberg HUBO->QUBO, Tessa lattice, 5-line Benesh Pauli bijection, Quantum Picturalism/QCM/Actias, 4-genre Mermin-Peres & heavy-hex graph-state advantage, Platonic JEPA alignment laws, Quantinuum Platform v26.2 repump/DD/RUS/Iceberg QED, and raw CHSH guessing contraction, GF(2) Toeplitz 2^-m seed bijection, anti-rigging battle brackets & heavy-hex [[4,2,2]]/[[6,4,2]] flag-hook QED.",
+      "formula": "106/106 \\text{ theorems}, \\; 0 \\text{ sorry}, \\; 4{,}745 \\text{ LOC across } 15 \\text{ modules}",
+      "description": "Dependency-free Lean 4.35.0 verification package (LeanKrump v1.9.0, SHA-256 b0c1174fb95b83df...) machine-checking 106/106 zero-sorry theorems across 15 files (15 strictly axiom-free, 91 standard foundations): CatKS Yoneda, C_Krump(Theta) Frobenius coherence, FHilb Dual-Channel Demultiplexing, Rosenberg HUBO->QUBO, Tessa lattice, 5-line Benesh Pauli bijection, Quantum Picturalism/QCM/Actias, 4-genre Mermin-Peres & heavy-hex graph-state advantage, Platonic JEPA alignment laws, Quantinuum Platform v26.2 repump/DD/RUS/Iceberg QED, raw CHSH guessing contraction, GF(2) Toeplitz 2^-m seed bijection, anti-rigging battle brackets & heavy-hex [[4,2,2]]/[[6,4,2]] flag-hook QED, Choi-Bell 4^n orthogonality, C_12 mirror-fold magic, contextual memory & Pere 4-pillar taxonomy, and Physical AI BMN2G1 CBF invariance, cloud-QPU latency wall, DFS Bell-MMG nuisance invariance, ALERT lead margin, zero-confounding identical-recovery SQD & 13S Nernst delithiation bus sag.",
       "x": 964.0,
       "y": 468.0
     },
@@ -1188,11 +1188,11 @@
     },
     {
       "id": "node_ibm_heron_physical_qpu",
-      "name": "Live 156-Qubit IBM Heron r2 Physical Superconducting QPU Validation (Lane K329)",
+      "name": "Live 156-Qubit IBM Heron r2 Physical Superconducting QPU Validation (Lanes K329, K332, K335, K336 & K337)",
       "domain": "quantum_hardware",
       "category": "Superconducting QPU Execution & Qiskit/skills",
-      "formula": "311{,}296 \\text{ physical shots in } 110.0\\text{ s across } 3 \\times 156\\text{q Heron r2 QPUs}",
-      "description": "Three-cryostat physical superconducting QPU validation across ibm_fez, ibm_kingston, and ibm_marrakesh (311,296 physical shots in 110.0s across Lanes K329, K332 & K335; 258.0s Open Plan quota preserved): 23.74-sigma CHSH, 97.36% duet tomography, 96.34% (+111.5-sigma) 4-genre Mermin-Peres, 105x 151q depth-3 heavy-hex graph-state win, 85.54% 5-hop if_else stadium relay, 102q/106q 13-hexagon loop agreement to 4e-5, 144,806 NIST-verified raw Toeplitz certified bits, and 96/96 [[4,2,2]]/[[6,4,2]] logical QED raw break-even.",
+      "formula": "455{,}680 \\text{ physical shots in } 162.0\\text{ s across } 3 \\times 156\\text{q Heron r2 QPUs}",
+      "description": "Three-cryostat physical superconducting QPU validation across ibm_fez, ibm_kingston, and ibm_marrakesh (455,680 physical shots in 162.0s across Lanes K329, K332, K335, K336 & K337; 185.0s Open Plan quota preserved): 23.74-sigma CHSH, 97.36% duet tomography, 96.34% (+111.5-sigma) 4-genre Mermin-Peres, 105x 151q depth-3 heavy-hex graph-state win, 85.54% 5-hop if_else stadium relay, 102q/106q 13-hexagon loop agreement to 4e-5, 144,806 NIST-verified raw Toeplitz certified bits, 96/96 [[4,2,2]]/[[6,4,2]] logical QED raw break-even, 100% 1-shot 96q Choi-Bell motif learning, 47/48 folded magic rings, +98.4-sigma sequential Peres-Mermin contextual memory, 48/48 DFS Bell-MMG nuisance-cancelling dimers, and 0.4 mV cross-cryostat 16q PySCF Li(mu-O)2Co cathode redox SQD.",
       "x": 862.0,
       "y": 354.0
     },
@@ -1325,6 +1325,26 @@
       "description": "LeanKrump/MotifLearningContextualMemory.lean (Theorems 93-100, completing the 100/100 zero-sorry, zero-native_decide Lean 4.35.0 century milestone across 14 files, 4,383 LOC, SHA-256 baccc956b60d993c...): kernel-proves Choi-Bell symplectic bilinearity & 4-point Walsh-Hadamard orthogonality, single-copy Z-frame 2^-n slicing (2^48 > 2.81e14, 3^8 > 2,048), isotropic stabilizer Bell-difference closure & non-Clifford collision magic contraction, 12-cycle mirror-fold involution with direct boundary Bell edges (0,11) & (5,6), 16-branch two-relay 1D XOR Pauli-frame feedforward invariance & 3/4 post-frame local classical ceiling (Lee et al. arXiv:2609.21237), Prakash exclusivity proper-coloring bound & K_5 pigeonhole 4-state classical automaton no-go (arXiv:2607.00507), and Pere 4-pillar multi-label advantage taxonomy completeness (arXiv:2611.21239).",
       "x": 546.0,
       "y": 124.0
+    },
+    {
+      "id": "node_physai_quantum_advantage_heron",
+      "name": "Toward Physical AI Quantum Advantage: BMN2G1 Firewall, DFS Bell-MMG & 16q Cathode SQD (Lane K337)",
+      "domain": "epistemic_governance",
+      "category": "Hardware-Validated Physical AI × Quantum Firewall",
+      "formula": "\\text{Surv}_{\\text{160ms}}=0/5,\\; \\text{SNR}_{\\text{Bell-MMG}}=16.72\\;(+25\\text{ ms ALERT}),\\; |\\Delta V_{\\mathrm{SQD}}|=6.7\\text{ mV},\\; \\mathrm{RMSE}_{\\tau}=0.43\\text{ N}\\cdot\\text{m}",
+      "description": "Standalone referee-hardened Physical AI x Quantum benchmark (Lane K337, 52,224 new untwirled physical shots in 21.0s <= 27.0s cap replicated live across ibm_fez Job dcbsk7saia7s73ethi80, ibm_kingston Job dcbskaso36ts73d69si0 & ibm_marrakesh Job dcbslvo6hquc73a9mvog + 200 Hz MuJoCo 4.0.1 29-DoF Unitree G1 + PySCF 2.15.0; SHA-256 e5fc2d1ca62389ec...): (Pillar 0) Gate G4 low-level torque null audit proves 160-240 ms cloud-QPU delay causes 0/5 survival (1.09-1.17s topple) and 0 ms 32-shot noise inflates p99 torso jerk 7.84x vs 4.02 us local CBF-QP (5/5 survival); (Pillar 1) 0.0s Heron r2 Mermin-Peres (94.27% raw > 8/9) & 96q Choi-Bell (100% 1-shot ID) tokens routed above BMN2G1 coordinate a shared-world 2x Unitree G1 (nq=72) dyad with 0/18 collisions vs 2/18 (220 contacts) unshielded; (Pillar 2) 48/48 multiplexed 2q DFS Bell-MMG dimers defeat same-qubit single-copy controls across 5 common-mode nuisance phases (SNR 15.80-16.72 vs 0.03-0.05; 240/240 hits vs 48/240; 0/48 FA), providing +25 ms MuJoCo ALERT lead (34.03 cm min separation, 0/12 breaches, -10.4% jerk vs 6/12 camera); and (Pillar 3) zero-confounding identical-recovery 16q PySCF CAS(8e,8o) Li(mu-O)2Co cathode redox SQD agrees across 3 cryostats to 0.4 mV at K=48 (0.1038-0.1042 V; 0.0067 V at K=96 vs 8.30 V RHF/Uniform, 1.68 V HF-MCMC, 1.03 V SA; Gate G4 Selected-CI 0.0190 V), cutting 13S Contact-UAN Stomp_Heavy leg torque RMSE to 0.430 N*m vs 21.55 N*m (0 physical robot trials; OPEN ISO 13482 & NHS DCB0129 hazards).",
+      "x": 388.0,
+      "y": 318.0
+    },
+    {
+      "id": "node_physai_quantum_firewall_lean_theorems",
+      "name": "LeanKrump v1.9.0 Physical AI Symbolic Firewall, Bell-MMG & Zero-Confounding SQD Theorems (101-106)",
+      "domain": "category_theory",
+      "category": "Machine-Checked Formal Proof",
+      "formula": "h_{t+1}(u^\\star)\\ge 0,\\; \\xi_d = \\lambda^d\\xi_0,\\; \\mathcal{U}(z_\\nu,z_\\delta)|\\Psi^+\\rangle = \\overline{z_\\delta}^2|01\\rangle + z_\\delta^2|10\\rangle,\\; E_{\\mathrm{FCI}}\\le E_{\\mathrm{SQD}}\\;(106/106)",
+      "description": "LeanKrump/PhysicalAIQuantumFirewall.lean (Theorems 101-106, advancing LeanKrump v1.9.0 to 106/106 zero-sorry, zero-native_decide Lean 4.35.0 theorems across 15 files, 4,745 LOC, SHA-256 b0c1174fb95b83df...): kernel-proves (101) universal BMN2G1 symbolic firewall CBF forward invariance across arbitrary noisy quantum tokens vs direct shot-noise breach; (102) exponential capture-point divergence xi_d = lambda^d xi_0 past ankle CoP authority under d-step cloud-QPU delay; (103) universal [CommRing R] nuisance invariance of DFS Bell probe |Psi+> with 2*delta_MMG phase doubling vs single-copy Ramsey symmetric washout (Sirotin et al. arXiv:2611.05868); (104) strict ALERT minimum-separation expansion under neuromuscular MMG lead time; (105) zero-confounding identical-recovery SQD variational soundness, subset monotonicity, zero post-processing bias & genuine support-discovery certificate; and (106) 13S Nernst delithiation redox bus-sag & QDD back-EMF torque headroom monotonicity.",
+      "x": 896.0,
+      "y": 496.0
     }
   ],
   "edges": [
@@ -3086,6 +3106,41 @@
       "source": "node_choi_bell_contextual_memory_lean_theorems",
       "target": "node_lean4_ckrump",
       "relation": "completes_100_of_100_zero_sorry_leankrump_v1_8_0_suite"
+    },
+    {
+      "id": "edge_k337_runs_on_heron_3cryostats",
+      "source": "node_physai_quantum_advantage_heron",
+      "target": "node_ibm_heron_physical_qpu",
+      "relation": "executes_52224_untwirled_bell_mmg_and_16q_sqd_shots_across_3_heron_cryostats",
+      "weight": 0.99
+    },
+    {
+      "id": "edge_k337_enforces_bmn2g1_firewall",
+      "source": "node_physai_quantum_advantage_heron",
+      "target": "node_benesh_quantum_choreology",
+      "relation": "gates_quantum_coordination_sensing_and_materials_above_5line_benesh_firewall",
+      "weight": 0.99
+    },
+    {
+      "id": "edge_k337_replays_nonlocal_and_choi_canons",
+      "source": "node_physai_quantum_advantage_heron",
+      "target": "node_motif_learning_contextual_memory_heron",
+      "relation": "drives_2xg1_zero_cue_fleet_coordination_from_sealed_heron_tokens",
+      "weight": 0.96
+    },
+    {
+      "id": "edge_lean101_106_certifies_k337",
+      "source": "node_physai_quantum_firewall_lean_theorems",
+      "target": "node_physai_quantum_advantage_heron",
+      "relation": "kernel_proves_cbf_firewall_bell_mmg_and_zero_confounding_sqd_for",
+      "weight": 0.99
+    },
+    {
+      "id": "edge_lean101_106_advances_leankrump_106",
+      "source": "node_physai_quantum_firewall_lean_theorems",
+      "target": "node_lean4_ckrump",
+      "relation": "advances_leankrump_v1_9_0_to_106_of_106_zero_sorry_theorems",
+      "weight": 0.99
     }
   ]
 }

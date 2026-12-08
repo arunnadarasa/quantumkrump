@@ -342,6 +342,27 @@ const PAPER_DOCS = {
       { label: "Refs & End", page: -1 }
     ]
   },
+  physai_quantum_exec: {
+    file: "downloads/physical-ai-quantum-advantage-executive-summary.pdf",
+    filename: "physical-ai-quantum-advantage-executive-summary.pdf",
+    bookmarks: [
+      { label: "p.1 Physical AI × Quantum — Exec Brief", page: 1 }
+    ]
+  },
+  physai_quantum: {
+    file: "downloads/physical-ai-quantum-advantage-paper.pdf",
+    filename: "physical-ai-quantum-advantage-paper.pdf",
+    bookmarks: [
+      { label: "p.1 Intro & Symbolic Firewall", page: 1 },
+      { label: "p.3 Lean 4.35.0 (106/106)", page: 3 },
+      { label: "p.6 Pillar 0 Torque Null Audit", page: 6 },
+      { label: "p.7 Pillar 1 2×G1 Fleet Sync", page: 7 },
+      { label: "p.8 Pillar 2 DFS Bell-MMG", page: 8 },
+      { label: "p.10 Pillar 3 16q Cathode SQD", page: 10 },
+      { label: "p.12 NHS DCB0129 & ISO 13482", page: 12 },
+      { label: "p.13 References", page: 13 }
+    ]
+  },
   advantage_exec: {
     file: "downloads/dance-quantum-advantage-executive-summary.pdf",
     filename: "dance-quantum-advantage-executive-summary.pdf",
@@ -379,7 +400,7 @@ const PAPER_DOCS = {
       { label: "p.3 CatKS & Yoneda", page: 3 },
       { label: "p.5 Delooped C_Krump", page: 5 },
       { label: "p.7 Dual-Channel Theorem", page: 7 },
-      { label: "p.10 Lean 4 (100/100) & MILP", page: 10 },
+      { label: "p.10 Lean 4 (106/106) & MILP", page: 10 },
       { label: "p.13 Tessa · Benesh · QPict", page: 13 },
       { label: "p.18 Heron r2 & Advantage", page: 18 },
       { label: "p.22 Helios · Guppy FT QED", page: 22 },
@@ -4265,6 +4286,56 @@ function initWorldModelCharts() {
           barWidth: "28%",
           itemStyle: { color: "#38d6c4", borderRadius: [3, 3, 0, 0] },
           data: [100.00, 100.00, 80.78, 90.91, 91.15]
+        }
+      ]
+    });
+    instances.push(ch);
+  }
+
+  // 23. Lane K337: Toward Physical AI Quantum Advantage (BMN2G1 Symbolic Firewall, 3-Cryostat Bell-MMG & 16q PySCF Cathode SQD)
+  const elPhysAIQ = document.getElementById("echart-wm-physai-quantum");
+  if (elPhysAIQ) {
+    const ch = window.echarts.init(elPhysAIQ, null, { renderer: "canvas" });
+    ch.setOption({
+      backgroundColor: "transparent",
+      textStyle: baseTextStyle,
+      tooltip: { ...baseTooltip, axisPointer: { type: "shadow" } },
+      legend: { top: 4, textStyle: { color: "#d8ebe8", fontSize: 8.3 }, itemWidth: 11, itemHeight: 8 },
+      grid: { top: 44, right: 20, bottom: 52, left: 52 },
+      xAxis: {
+        type: "category",
+        axisLabel: { color: "#d8ebe8", fontSize: 7.8, interval: 0 },
+        axisLine: { lineStyle: { color: "rgba(158,183,180,0.28)" } },
+        data: [
+          "Low-Level Torque\n5-Clip Survival (%)",
+          "2×G1 Dyad Clash\nCollision-Free (%)",
+          "48-Dimer Bell-MMG\nPhase Hit Rate (%)",
+          "MuJoCo ALERT\nHRI Safe Pass (%)",
+          "16q Cathode SQD\n1−|ΔV|/V_FCI (%)"
+        ]
+      },
+      yAxis: {
+        type: "value",
+        name: "Unshielded / Single-Copy vs. BMN2G1 + Heron r2 (%)",
+        min: 0,
+        max: 105,
+        nameTextStyle: { color: "#9eb7b4", fontSize: 9.0 },
+        splitLine: { lineStyle: { color: "rgba(158,183,180,0.1)", type: "dashed" } }
+      },
+      series: [
+        {
+          name: "Cloud-QPU Torque / Unshielded / 1-Copy / Zero-Oracle SA (%)",
+          type: "bar",
+          barWidth: "28%",
+          itemStyle: { color: "#f06a3b", borderRadius: [3, 3, 0, 0] },
+          data: [0.00, 88.89, 20.00, 50.00, 81.89]
+        },
+        {
+          name: "Local 4.02 µs CBF-QP + BMN2G1 + 3-Cryostat Heron r2 (%)",
+          type: "bar",
+          barWidth: "28%",
+          itemStyle: { color: "#38d6c4", borderRadius: [3, 3, 0, 0] },
+          data: [100.00, 100.00, 100.00, 100.00, 99.88]
         }
       ]
     });
