@@ -10,13 +10,13 @@
     "external_dependencies": "None (100% self-contained core Lean 4.35.0 + native Lean.Grind.CommRing)"
   },
   "hygiene_summary": {
-    "lean_source_files": 15,
-    "total_lines_of_lean": 4745,
+    "lean_source_files": 16,
+    "total_lines_of_lean": 5164,
     "sorry_count": 0,
     "admit_count": 0,
     "custom_axiom_count": 0,
     "native_decide_count": 0,
-    "verified_theorems_count": 106,
+    "verified_theorems_count": 114,
     "strictly_axiom_free_theorems": 15,
     "allowed_standard_foundation_axioms": [
       "Classical.choice",
@@ -27,6 +27,7 @@
   "scientific_errata_caught_by_lean4": "During machine formalization of Theorem 4.3(3), Lean 4 confirmed 100% of main theorem statements, all 4 Born-rule channel probabilities, the diagonal Fisher matrix I_C = I_Q = I_2, and all 16 two-qubit Pauli expectations, while tightening the intermediate relative signs in the Stage-4 Bell-basis expansion (Eq. bell_expansion: -cos(theta/2)cos(phi/2)|Psi^-> - i cos(theta/2)sin(phi/2)|Psi^+> - i sin(theta/2)cos(phi/2)|Phi^-> - sin(theta/2)sin(phi/2)|Phi^+> and U_Bell|Psi^-> = +|11>).",
   "source_file_sha256": {
     "formal/LeanKrump/LeanKrump/BeneshNotation.lean": "c1b7aafafde89e845ce6f5cd608f8f510de8c03cbd6127fd50cd3c915aa71684",
+    "formal/LeanKrump/LeanKrump/BeyondFCILogicalPhysAI.lean": "f42b95a0f7110e95393c4678668c189c80025bba7fadeadc1728f310f1ada5bf",
     "formal/LeanKrump/LeanKrump/CatKS.lean": "2a7918f250d6b786184b20af9e05e579b2f4c346801bee7150e0f3589183e88d",
     "formal/LeanKrump/LeanKrump/CertifiedChanceLogicalQED.lean": "ea36691f147e22afeb0742b77ec00d302e93744b8251c24027fadf2a94eb1ebf",
     "formal/LeanKrump/LeanKrump/DanceQuantumAdvantage.lean": "10847c6326f37b159a5edf7d98bfd25b01eb401c6a0a706872aedaf13b0760fc",
@@ -39,12 +40,12 @@
     "formal/LeanKrump/LeanKrump/QuantumPicturalismMusic.lean": "db83216704e7cbcbc55e4d51dbbe3d731c71d0f285e029b4c19f616f484f73ad",
     "formal/LeanKrump/LeanKrump/StageQUBO.lean": "24d341e89a48c8bdfa71bdf947080ae2a684763ae4e4a724b92600daba9cc6b0",
     "formal/LeanKrump/LeanKrump/TessaEncoding.lean": "7a411a0058e770dd1c1c57bddc40981f847ed79c4756e428d87d4e40a3d9bc20",
-    "formal/LeanKrump/LeanKrump.lean": "b430d975a818b999df997a3fb3891c0bd0cc00fccd7b6dde16598709cf70deea",
-    "formal/LeanKrump/Main.lean": "d80e592bc53b2752590c45fefdea8607062e994e1cde055d56beb414881d93ff"
+    "formal/LeanKrump/LeanKrump.lean": "38ac5ae9fc1b9edccdb1b2ddc59c29cf4ff30d8b01ed4aa317377c28eec4842c",
+    "formal/LeanKrump/Main.lean": "f8802257d2db1ba5bbfc0b8d5ffa6e752dc851b8ee85efd1a318bc89e74cb571"
   },
   "audit_executable_stdout": [
     "===================================================================",
-    "LeanKrump v1.9.0 \u2014 Lean 4.35.0 Kernel Formal Verification Audit",
+    "LeanKrump v2.0.0 \u2014 Lean 4.35.0 Kernel Formal Verification Audit",
     "===================================================================",
     "1. CatKS Yoneda L=4 Totals : (1, 11, 10, 11, 1, 8)",
     "2. CatKS Extended Totals   : (5, 72, 58, 68, 5, 42)",
@@ -60,7 +61,8 @@
     "12. Certified Chance & QED : Raw CHSH P_guess Contraction, GF(2) Toeplitz 2^-m Bijection, Anti-Rigging Brackets & Zero-SWAP [[4,2,2]]/[[6,4,2]] Flag QED KERNEL-VERIFIED",
     "13. Learning & Ctx Memory  : Choi-Bell 4^n Orthogonality, 2^-n Single-Copy Wall, W_2 Magic Closure, C_12 Fold, 2-Round 1D CHSH, Prakash chi(G) Memory & 4-Pillar Pere Taxonomy KERNEL-VERIFIED",
     "14. Physical AI Firewall   : BMN2G1 CBF Invariance, Cloud-QPU Latency Wall, Coherent Bell-MMG Nuisance Cancellation, +25ms ALERT Margin, Zero-Confounding SQD & 13S Redox Sag KERNEL-VERIFIED",
-    "STATUS: ALL 106 THEOREMS VERIFIED BY LEAN 4 KERNEL (ZERO UNPROVED OBLIGATIONS)"
+    "15. Beyond-FCI & 3D DFS    : [[6,4,2]] 4-Humanoid QED Clash Cut, 6-Pair CBF, 4q 2nd-Order DFS Gradient Invariance, 3-Axis Escape, 56q 1.6e15 Wall, Dual Sag+Kt(T) & NHS DCB0129 Gate KERNEL-VERIFIED",
+    "STATUS: ALL 114 THEOREMS VERIFIED BY LEAN 4 KERNEL (ZERO UNPROVED OBLIGATIONS)"
   ],
   "verified_theorems": [
     {
@@ -829,9 +831,65 @@
       "kernel_axioms": [
         "propext"
       ]
+    },
+    {
+      "lean_identifier": "LeanKrump.BeyondFCILogicalPhysAI.thm_code642_quartet_qed_quadratic_clash_suppression",
+      "paper_correspondence": "Lane K338 Thm 1: [[6,4,2]] 4-Humanoid Iceberg QED 18/18 Single-Fault Rejection & Quadratic Phrase-Clash Suppression",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.BeyondFCILogicalPhysAI.thm_four_humanoid_diamond_pairwise_cbf_invariance",
+      "paper_correspondence": "Lane K338 Thm 2: 4x Unitree G1 (116-DoF) Diamond Ensemble 6-Pairwise CBF Forward Invariance Above BMN2G1",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.BeyondFCILogicalPhysAI.thm_second_order_4q_dfs_gradient_and_uniform_invariance",
+      "paper_correspondence": "Lane K338 Thm 3: Universal CommRing R 4q Second-Order DFS |0110>+|1001> Uniform + Linear-Gradient Invariance vs. 2q Dimer Washout",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.BeyondFCILogicalPhysAI.thm_three_axis_dfs_vector_intent_orthogonal_alert_gain",
+      "paper_correspondence": "Lane K338 Thm 4: 3-Axis 3x4q Directional Partner-Intent Identifiability & Orthogonal ALERT Escape Separation Gain",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.BeyondFCILogicalPhysAI.thm_beyond_fci_56q_determinant_lower_bound_and_hermitian_projection",
+      "paper_correspondence": "Lane K338 Thm 5: Beyond-FCI 56q CAS(28e,28o) C(28,14)^2 > 1.6e15 Determinant Wall & Projected Subspace Hermiticity",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.BeyondFCILogicalPhysAI.thm_coupled_nernst_sag_and_qdd_magnet_thermal_derating",
+      "paper_correspondence": "Lane K338 Thm 6: Coupled 13S Cathode Sag x Fe2CoB 88.5C QDD Magnet Kt(T) Thermal Derating & Dual Contact-UAN Restoration",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.BeyondFCILogicalPhysAI.thm_flag_ft_logical_dfs_mmg_hook_detection",
+      "paper_correspondence": "Lane K338 Thm 7: Quantinuum/Selene Mid-Circuit Flag + Iceberg Stabilizer 100% Single-Data & Weight-2 Hook-Fault Rejection",
+      "kernel_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "lean_identifier": "LeanKrump.BeyondFCILogicalPhysAI.thm_open_physical_bench_safety_gate_dcb0129_iso13482",
+      "paper_correspondence": "Lane K338 Thm 8: NHS DCB0129 & ISO 13482 Mandatory Human-Override & HAZ-PHYSAI-01..03 Physical-Bench Closure Gate",
+      "kernel_axioms": [
+        "propext"
+      ]
     }
   ],
-  "lake_build_wall_clock_s": 4.632,
-  "total_audit_wall_clock_s": 6.163,
-  "sha256": "b0c1174fb95b83dfd00e71a1252831032c2c1ee1047a4d8951491fa530123aa1"
+  "lake_build_wall_clock_s": 23.265,
+  "total_audit_wall_clock_s": 24.795,
+  "sha256": "9f08470aee46c004d1e7d2f439ef5bd8dec932f36a84738f3ddf9b933c933367"
 }

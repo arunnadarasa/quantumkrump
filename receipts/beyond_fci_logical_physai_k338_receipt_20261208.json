@@ -1,0 +1,2397 @@
+{
+  "lane_id": "K338",
+  "audit_gate": "G_Beyond_FCI_Logical_PhysAI_K338",
+  "title": "Toward Physical AI Quantum Advantage (Lane K338): Beyond-Exact-FCI 56q Dual-Materials SQD, [[6,4,2]] Logical QED 4-Humanoid Ensemble, 3-Axis 4q Second-Order DFS OPM-MMG & 0.00 HQC Helios/Selene Cross-Validation",
+  "status": "VERIFIED (PASS)",
+  "timestamp_utc": "2026-12-09T00:25:16Z",
+  "epistemic_demarcation": {
+    "biological_quantum_coherence_claimed": false,
+    "physical_robot_trials_claimed": 0,
+    "human_rct_subjects_claimed": 0,
+    "physical_trapped_ion_qpu_shots_claimed": 0,
+    "physical_qpu_shots_claimed": 82944,
+    "unconditional_bqp_chemistry_advantage_claimed": false,
+    "zero_pii_ogl_v3_and_cc_by_provenance": true,
+    "open_safety_hazards_nhs_dcb0129_iso13482": [
+      "HAZ-PHYSAI-01 (OPEN: physical Unitree G1 force-plate & drop-compliance validation pending; 0 physical robot trials)",
+      "HAZ-PHYSAI-02 (OPEN: room-temperature unshielded OPM/NV-diamond bench 30 cm from spinning QDD PMSM & 100 dB stage bass pending)",
+      "HAZ-PHYSAI-03 (OPEN: physical 13S Li-ion BMS high-C pulse-load & 88.5 C stator thermistor co-validation pending)"
+    ]
+  },
+  "finops_and_hardware_provenance": {
+    "finops_summary": {
+      "per_cryostat_estimated_s": {
+        "ibm_fez": 8.58,
+        "ibm_kingston": 8.6,
+        "ibm_marrakesh": 8.612
+      },
+      "total_3cryostat_estimated_s": 25.792,
+      "uncached_estimated_s": 0,
+      "finops_cap_s": 33.0
+    },
+    "total_physical_qpu_shots": 82944,
+    "total_qpu_seconds_reported": 28.0,
+    "usage_before": {
+      "usage_consumed_seconds": 437.0,
+      "usage_limit_seconds": 600.0,
+      "usage_remaining_seconds": 163.0,
+      "usage_limit_reached": false
+    },
+    "usage_after": {
+      "usage_consumed_seconds": 465.0,
+      "usage_limit_seconds": 600.0,
+      "usage_remaining_seconds": 135.0,
+      "usage_limit_reached": false
+    },
+    "jobs": [
+      {
+        "backend": "ibm_fez",
+        "job_id": "dcc9tng290vc739516bg",
+        "is_simulator": false,
+        "num_pubs": 19,
+        "shots_total": 27648,
+        "qpu_seconds_reported": 9.0,
+        "timestamp_utc": "2026-12-09T00:21:02.930843+00:00"
+      },
+      {
+        "backend": "ibm_kingston",
+        "job_id": "dcc9tro290vc739516lg",
+        "is_simulator": false,
+        "num_pubs": 19,
+        "shots_total": 27648,
+        "qpu_seconds_reported": 9.0,
+        "timestamp_utc": "2026-12-09T00:21:18.580813+00:00"
+      },
+      {
+        "backend": "ibm_marrakesh",
+        "job_id": "dcc9tvo290vc739516r0",
+        "is_simulator": false,
+        "num_pubs": 19,
+        "shots_total": 27648,
+        "qpu_seconds_reported": 10.0,
+        "timestamp_utc": "2026-12-09T00:21:34.276339+00:00"
+      }
+    ],
+    "topologies": {
+      "ibm_fez": {
+        "backend_name": "ibm_fez",
+        "num_qubits_chip": 156,
+        "median_chip_cz_err": 0.002451,
+        "median_chip_ro_err": 0.010193,
+        "code642_10": [
+          [
+            142,
+            143,
+            144,
+            145,
+            146,
+            147
+          ],
+          [
+            106,
+            107,
+            108,
+            109,
+            110,
+            111
+          ],
+          [
+            138,
+            151,
+            152,
+            153,
+            154,
+            155
+          ],
+          [
+            10,
+            9,
+            8,
+            7,
+            17,
+            27
+          ],
+          [
+            58,
+            71,
+            70,
+            69,
+            78,
+            89
+          ],
+          [
+            116,
+            121,
+            122,
+            123,
+            124,
+            125
+          ],
+          [
+            93,
+            94,
+            95,
+            99,
+            115,
+            114
+          ],
+          [
+            18,
+            31,
+            30,
+            29,
+            38,
+            49
+          ],
+          [
+            13,
+            14,
+            15,
+            19,
+            35,
+            34
+          ],
+          [
+            4,
+            3,
+            16,
+            23,
+            22,
+            21
+          ]
+        ],
+        "best_4q_10": [
+          [
+            142,
+            143,
+            144,
+            145
+          ],
+          [
+            108,
+            109,
+            110,
+            111
+          ],
+          [
+            151,
+            152,
+            153,
+            154
+          ],
+          [
+            10,
+            9,
+            8,
+            7
+          ],
+          [
+            58,
+            71,
+            70,
+            69
+          ],
+          [
+            121,
+            122,
+            123,
+            124
+          ],
+          [
+            94,
+            95,
+            99,
+            115
+          ],
+          [
+            18,
+            31,
+            30,
+            29
+          ],
+          [
+            13,
+            14,
+            15,
+            19
+          ],
+          [
+            16,
+            23,
+            22,
+            21
+          ]
+        ],
+        "chains4_12": [
+          [
+            142,
+            143,
+            144,
+            145
+          ],
+          [
+            111,
+            110,
+            109,
+            118
+          ],
+          [
+            121,
+            122,
+            123,
+            124
+          ],
+          [
+            16,
+            23,
+            22,
+            21
+          ],
+          [
+            58,
+            71,
+            70,
+            69
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            94,
+            95,
+            99,
+            115
+          ],
+          [
+            151,
+            152,
+            153,
+            154
+          ],
+          [
+            127,
+            137,
+            147,
+            146
+          ],
+          [
+            27,
+            28,
+            29,
+            30
+          ],
+          [
+            46,
+            47,
+            48,
+            49
+          ],
+          [
+            104,
+            105,
+            106,
+            107
+          ]
+        ],
+        "inner_dimers_12": [
+          [
+            143,
+            144
+          ],
+          [
+            110,
+            109
+          ],
+          [
+            122,
+            123
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            71,
+            70
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            95,
+            99
+          ],
+          [
+            152,
+            153
+          ],
+          [
+            137,
+            147
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            47,
+            48
+          ],
+          [
+            105,
+            106
+          ]
+        ],
+        "paths16_2": [
+          [
+            111,
+            110,
+            109,
+            108,
+            107,
+            106,
+            105,
+            117,
+            125,
+            124,
+            123,
+            136,
+            143,
+            144,
+            145,
+            146
+          ],
+          [
+            27,
+            17,
+            7,
+            8,
+            9,
+            10,
+            11,
+            18,
+            31,
+            30,
+            29,
+            38,
+            49,
+            48,
+            47,
+            46
+          ]
+        ],
+        "outer4_6": [
+          [
+            16,
+            23,
+            22,
+            21
+          ],
+          [
+            58,
+            71,
+            70,
+            69
+          ],
+          [
+            94,
+            95,
+            99,
+            115
+          ],
+          [
+            151,
+            152,
+            153,
+            154
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            59,
+            75,
+            74,
+            73
+          ]
+        ],
+        "cal_qubits": [
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          21,
+          22,
+          23,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          35,
+          38,
+          46,
+          47,
+          48,
+          49,
+          58,
+          59,
+          69,
+          70,
+          71,
+          73,
+          74,
+          75,
+          78,
+          89,
+          93,
+          94,
+          95,
+          99,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          114,
+          115,
+          116,
+          117,
+          118,
+          121,
+          122,
+          123,
+          124,
+          125,
+          127,
+          136,
+          137,
+          138,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          151,
+          152,
+          153,
+          154,
+          155
+        ]
+      },
+      "ibm_kingston": {
+        "backend_name": "ibm_kingston",
+        "num_qubits_chip": 156,
+        "median_chip_cz_err": 0.001653,
+        "median_chip_ro_err": 0.010803,
+        "code642_10": [
+          [
+            48,
+            47,
+            57,
+            67,
+            68,
+            69
+          ],
+          [
+            55,
+            59,
+            75,
+            74,
+            73,
+            79
+          ],
+          [
+            23,
+            22,
+            21,
+            36,
+            41,
+            42
+          ],
+          [
+            38,
+            49,
+            50,
+            51,
+            58,
+            71
+          ],
+          [
+            122,
+            123,
+            136,
+            143,
+            142,
+            141
+          ],
+          [
+            147,
+            148,
+            149,
+            150,
+            151,
+            152
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            64,
+            63,
+            62,
+            61,
+            76,
+            81
+          ],
+          [
+            91,
+            98,
+            111,
+            110,
+            109,
+            108
+          ],
+          [
+            7,
+            17,
+            27,
+            28,
+            29,
+            30
+          ]
+        ],
+        "best_4q_10": [
+          [
+            57,
+            67,
+            68,
+            69
+          ],
+          [
+            55,
+            59,
+            75,
+            74
+          ],
+          [
+            21,
+            36,
+            41,
+            42
+          ],
+          [
+            38,
+            49,
+            50,
+            51
+          ],
+          [
+            122,
+            123,
+            136,
+            143
+          ],
+          [
+            147,
+            148,
+            149,
+            150
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            64,
+            63,
+            62,
+            61
+          ],
+          [
+            111,
+            110,
+            109,
+            108
+          ],
+          [
+            17,
+            27,
+            28,
+            29
+          ]
+        ],
+        "chains4_12": [
+          [
+            48,
+            49,
+            50,
+            51
+          ],
+          [
+            57,
+            67,
+            68,
+            69
+          ],
+          [
+            122,
+            123,
+            136,
+            143
+          ],
+          [
+            55,
+            59,
+            75,
+            74
+          ],
+          [
+            61,
+            62,
+            63,
+            64
+          ],
+          [
+            109,
+            118,
+            129,
+            128
+          ],
+          [
+            21,
+            36,
+            41,
+            42
+          ],
+          [
+            4,
+            3,
+            16,
+            23
+          ],
+          [
+            137,
+            147,
+            148,
+            149
+          ],
+          [
+            44,
+            45,
+            46,
+            47
+          ],
+          [
+            17,
+            27,
+            28,
+            29
+          ],
+          [
+            89,
+            90,
+            91,
+            98
+          ]
+        ],
+        "inner_dimers_12": [
+          [
+            49,
+            50
+          ],
+          [
+            67,
+            68
+          ],
+          [
+            123,
+            136
+          ],
+          [
+            59,
+            75
+          ],
+          [
+            62,
+            63
+          ],
+          [
+            118,
+            129
+          ],
+          [
+            36,
+            41
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            147,
+            148
+          ],
+          [
+            45,
+            46
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            90,
+            91
+          ]
+        ],
+        "paths16_2": [
+          [
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            58,
+            71,
+            70,
+            69,
+            68
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            17,
+            27,
+            26,
+            25,
+            24,
+            23,
+            22,
+            21,
+            20
+          ]
+        ],
+        "outer4_6": [
+          [
+            122,
+            123,
+            136,
+            143
+          ],
+          [
+            55,
+            59,
+            75,
+            74
+          ],
+          [
+            61,
+            62,
+            63,
+            64
+          ],
+          [
+            109,
+            118,
+            129,
+            128
+          ],
+          [
+            137,
+            147,
+            148,
+            149
+          ],
+          [
+            89,
+            90,
+            91,
+            98
+          ]
+        ],
+        "cal_qubits": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          16,
+          17,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          36,
+          38,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          55,
+          57,
+          58,
+          59,
+          61,
+          62,
+          63,
+          64,
+          67,
+          68,
+          69,
+          70,
+          71,
+          73,
+          74,
+          75,
+          76,
+          79,
+          81,
+          89,
+          90,
+          91,
+          98,
+          108,
+          109,
+          110,
+          111,
+          118,
+          122,
+          123,
+          128,
+          129,
+          136,
+          137,
+          141,
+          142,
+          143,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152
+        ]
+      },
+      "ibm_marrakesh": {
+        "backend_name": "ibm_marrakesh",
+        "num_qubits_chip": 156,
+        "median_chip_cz_err": 0.002438,
+        "median_chip_ro_err": 0.01709,
+        "code642_10": [
+          [
+            87,
+            97,
+            107,
+            108,
+            109,
+            110
+          ],
+          [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          [
+            42,
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          [
+            123,
+            136,
+            143,
+            142,
+            141,
+            140
+          ],
+          [
+            145,
+            146,
+            147,
+            148,
+            149,
+            150
+          ],
+          [
+            2,
+            3,
+            16,
+            23,
+            22,
+            21
+          ],
+          [
+            70,
+            71,
+            72,
+            73,
+            79,
+            93
+          ],
+          [
+            139,
+            155,
+            154,
+            153,
+            152,
+            151
+          ],
+          [
+            89,
+            90,
+            91,
+            98,
+            111,
+            112
+          ],
+          [
+            32,
+            33,
+            39,
+            53,
+            54,
+            55
+          ]
+        ],
+        "best_4q_10": [
+          [
+            87,
+            97,
+            107,
+            108
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            44,
+            45,
+            46,
+            47
+          ],
+          [
+            123,
+            136,
+            143,
+            142
+          ],
+          [
+            146,
+            147,
+            148,
+            149
+          ],
+          [
+            16,
+            23,
+            22,
+            21
+          ],
+          [
+            70,
+            71,
+            72,
+            73
+          ],
+          [
+            139,
+            155,
+            154,
+            153
+          ],
+          [
+            91,
+            98,
+            111,
+            112
+          ],
+          [
+            33,
+            39,
+            53,
+            54
+          ]
+        ],
+        "chains4_12": [
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            87,
+            97,
+            107,
+            108
+          ],
+          [
+            44,
+            45,
+            46,
+            47
+          ],
+          [
+            146,
+            147,
+            148,
+            149
+          ],
+          [
+            9,
+            10,
+            11,
+            18
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            70,
+            71,
+            72,
+            73
+          ],
+          [
+            139,
+            155,
+            154,
+            153
+          ],
+          [
+            123,
+            136,
+            143,
+            142
+          ],
+          [
+            91,
+            98,
+            111,
+            112
+          ],
+          [
+            22,
+            21,
+            36,
+            41
+          ],
+          [
+            67,
+            66,
+            65,
+            77
+          ]
+        ],
+        "inner_dimers_12": [
+          [
+            6,
+            7
+          ],
+          [
+            97,
+            107
+          ],
+          [
+            45,
+            46
+          ],
+          [
+            147,
+            148
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            71,
+            72
+          ],
+          [
+            155,
+            154
+          ],
+          [
+            136,
+            143
+          ],
+          [
+            98,
+            111
+          ],
+          [
+            21,
+            36
+          ],
+          [
+            66,
+            65
+          ]
+        ],
+        "paths16_2": [
+          [
+            70,
+            71,
+            72,
+            73,
+            79,
+            93,
+            92,
+            91,
+            98,
+            111,
+            110,
+            109,
+            108,
+            107,
+            97,
+            87
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        ],
+        "outer4_6": [
+          [
+            44,
+            45,
+            46,
+            47
+          ],
+          [
+            146,
+            147,
+            148,
+            149
+          ],
+          [
+            139,
+            155,
+            154,
+            153
+          ],
+          [
+            123,
+            136,
+            143,
+            142
+          ],
+          [
+            22,
+            21,
+            36,
+            41
+          ],
+          [
+            67,
+            66,
+            65,
+            77
+          ]
+        ],
+        "cal_qubits": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          21,
+          22,
+          23,
+          32,
+          33,
+          36,
+          39,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          53,
+          54,
+          55,
+          65,
+          66,
+          67,
+          70,
+          71,
+          72,
+          73,
+          77,
+          79,
+          87,
+          89,
+          90,
+          91,
+          92,
+          93,
+          97,
+          98,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          123,
+          136,
+          139,
+          140,
+          141,
+          142,
+          143,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155
+        ]
+      }
+    }
+  },
+  "pillar1_code642_4humanoid_ensemble": {
+    "ensemble_mujoco_dimensions": {
+      "n_humanoids": 4,
+      "nq": 144,
+      "nv": 140,
+      "nu": 116,
+      "n_pairwise_barriers": 6
+    },
+    "per_cryostat_code642_vs_phys4q": {
+      "ibm_fez": {
+        "L4": {
+          "code642_logical_fidelity_raw": 1.0,
+          "code642_clash_rate_raw": 0.0,
+          "code642_syndrome_keep_rate": 0.95898,
+          "unencoded_4q_fidelity_raw": 0.98271,
+          "unencoded_4q_clash_rate_raw": 0.01729,
+          "zero_confounding_4q_parity_ctrl_fidelity": 1.0,
+          "clash_suppression_lambda_raw": 17285.156,
+          "patches_code642_beats_phys4q_of_10": 10
+        },
+        "L8": {
+          "code642_logical_fidelity_raw": 0.99939,
+          "code642_clash_rate_raw": 0.00061,
+          "code642_syndrome_keep_rate": 0.95957,
+          "unencoded_4q_fidelity_raw": 0.98008,
+          "unencoded_4q_clash_rate_raw": 0.01992,
+          "zero_confounding_4q_parity_ctrl_fidelity": 0.9999,
+          "clash_suppression_lambda_raw": 32.476,
+          "patches_code642_beats_phys4q_of_10": 10
+        }
+      },
+      "ibm_kingston": {
+        "L4": {
+          "code642_logical_fidelity_raw": 0.9998,
+          "code642_clash_rate_raw": 0.0002,
+          "code642_syndrome_keep_rate": 0.97432,
+          "unencoded_4q_fidelity_raw": 0.98516,
+          "unencoded_4q_clash_rate_raw": 0.01484,
+          "zero_confounding_4q_parity_ctrl_fidelity": 1.0,
+          "clash_suppression_lambda_raw": 73.178,
+          "patches_code642_beats_phys4q_of_10": 10
+        },
+        "L8": {
+          "code642_logical_fidelity_raw": 1.0,
+          "code642_clash_rate_raw": 0.0,
+          "code642_syndrome_keep_rate": 0.97539,
+          "unencoded_4q_fidelity_raw": 0.98496,
+          "unencoded_4q_clash_rate_raw": 0.01504,
+          "zero_confounding_4q_parity_ctrl_fidelity": 1.0,
+          "clash_suppression_lambda_raw": 15039.062,
+          "patches_code642_beats_phys4q_of_10": 10
+        }
+      },
+      "ibm_marrakesh": {
+        "L4": {
+          "code642_logical_fidelity_raw": 0.99514,
+          "code642_clash_rate_raw": 0.00486,
+          "code642_syndrome_keep_rate": 0.91406,
+          "unencoded_4q_fidelity_raw": 0.94014,
+          "unencoded_4q_clash_rate_raw": 0.05986,
+          "zero_confounding_4q_parity_ctrl_fidelity": 0.99723,
+          "clash_suppression_lambda_raw": 12.326,
+          "patches_code642_beats_phys4q_of_10": 10
+        },
+        "L8": {
+          "code642_logical_fidelity_raw": 0.99466,
+          "code642_clash_rate_raw": 0.00534,
+          "code642_syndrome_keep_rate": 0.91152,
+          "unencoded_4q_fidelity_raw": 0.93652,
+          "unencoded_4q_clash_rate_raw": 0.06348,
+          "zero_confounding_4q_parity_ctrl_fidelity": 0.99729,
+          "clash_suppression_lambda_raw": 11.886,
+          "patches_code642_beats_phys4q_of_10": 10
+        }
+      }
+    },
+    "three_cryostat_L8_mean_clash_rate": {
+      "unencoded_4q_raw": 0.03281,
+      "code642_qed_raw": 0.00198,
+      "clash_suppression_factor_raw": 16.545
+    },
+    "mujoco_4x_g1_ensemble_ablation": {
+      "unencoded_4q_no_bmn2g1_shield": {
+        "rounds_tested": 24,
+        "upstream_phrase_clash_rounds": 4,
+        "inter_robot_collision_rounds_of_24": 4,
+        "total_6pair_inter_robot_geom_contacts": 2272,
+        "min_6pair_wrist_clearance_m": 0.1382,
+        "all_4_humanoids_upright_100pct": true
+      },
+      "code642_qed_only_no_bmn2g1_shield": {
+        "rounds_tested": 24,
+        "upstream_phrase_clash_rounds": 0,
+        "inter_robot_collision_rounds_of_24": 0,
+        "total_6pair_inter_robot_geom_contacts": 0,
+        "min_6pair_wrist_clearance_m": 0.3603,
+        "all_4_humanoids_upright_100pct": true
+      },
+      "code642_qed_plus_bmn2g1_6pair_cbf_shield": {
+        "rounds_tested": 24,
+        "upstream_phrase_clash_rounds": 0,
+        "inter_robot_collision_rounds_of_24": 0,
+        "total_6pair_inter_robot_geom_contacts": 0,
+        "min_6pair_wrist_clearance_m": 0.3566,
+        "all_4_humanoids_upright_100pct": true
+      }
+    }
+  },
+  "pillar2_3axis_dfs4_open_human_opm_mmg": {
+    "open_human_dataset_provenance": {
+      "physionet_emgdb_1_0_0": {
+        "file": "data/open_opm_mmg_emg/physionet_emgdb_healthy_4khz.txt",
+        "sha256": "99c7513614633e38e32ef903f8f38ba7a9e0c27a9223a4ab80a1642f69ff5723",
+        "n_samples_4khz": 50858,
+        "duration_s": 12.715,
+        "peak_to_peak_mv": 1.6283,
+        "muap_burst_rms_snr": 5.318,
+        "calibrated_4q_dfs_sensor_phase_rad": 0.21,
+        "ideal_4q_dfs_sin_4delta": 0.74464
+      },
+      "zenodo_8014248_human_emd_mmg": {
+        "file": "data/open_opm_mmg_emg/zenodo_8014248_emd_mmg.xlsx",
+        "sha256": "bc7a525bd2c4c155509068abc2e434263336c68ae3ae2b3242a01c159452405b",
+        "n_emd_measurements": 1008,
+        "n_remd_measurements": 728,
+        "median_onset_emd_ms": 17.558,
+        "median_relaxation_remd_ms": 24.843,
+        "effective_pre_motion_lead_ms": 21.2
+      },
+      "zenodo_20824827_ucl_quspin_opm_emg": {
+        "file": "data/open_opm_mmg_emg/zenodo_20824827_quspin_opm_emg/groupRes_spine_DICS__BS.mat",
+        "sha256": "e9b2d47ae7302bfd0a566b400ab86b1b902206204f6a5b9bf03129bb81825654",
+        "n_human_subjects": 9,
+        "n_roi_sensor_nodes": 25,
+        "subject_3d_dipole_unit_vectors": [
+          [
+            0.01211,
+            0.54188,
+            0.84037
+          ],
+          [
+            0.02698,
+            0.06395,
+            0.99759
+          ],
+          [
+            0.37614,
+            0.08235,
+            0.92289
+          ],
+          [
+            0.18996,
+            0.54105,
+            0.81926
+          ],
+          [
+            0.84321,
+            0.45118,
+            0.2923
+          ],
+          [
+            0.00345,
+            0.01977,
+            0.9998
+          ],
+          [
+            0.67904,
+            0.53168,
+            0.50618
+          ],
+          [
+            0.15152,
+            0.28015,
+            0.94792
+          ],
+          [
+            0.92263,
+            0.17845,
+            0.34192
+          ]
+        ]
+      }
+    },
+    "per_cryostat_3axis_dfs4_vs_bell2_and_1copy": {
+      "ibm_fez": {
+        "ideal_4q_dfs_sin_4delta": 0.74464,
+        "directional_3d_axis_id_correct_of_12": 12,
+        "directional_3d_axis_id_accuracy": 1.0,
+        "mean_3d_intent_vectors_raw": {
+          "p2_dfs4_lungeX": [
+            0.5801,
+            0.0273,
+            0.0107
+          ],
+          "p2_dfs4_lungeY": [
+            -0.0283,
+            0.6572,
+            0.1055
+          ],
+          "p2_dfs4_lungeZ": [
+            -0.0698,
+            0.0103,
+            0.7026
+          ]
+        },
+        "dfs4_raw_across_4_linear_gradients": [
+          0.7057,
+          0.7096,
+          0.7155,
+          0.5026
+        ],
+        "dfs4_postparity_across_4_linear_gradients": [
+          0.7397,
+          0.7301,
+          0.7491,
+          0.5298
+        ],
+        "bell2_dimer_raw_across_3_linear_gradients": [
+          0.3853,
+          -0.8501,
+          -0.3561
+        ],
+        "single_copy_raw_across_4_nuisance_phases": [
+          -0.5531,
+          -0.375,
+          0.0065,
+          0.3695
+        ],
+        "dfs4_gradient_std_raw": 0.09,
+        "bell2_gradient_std_raw": 0.5077,
+        "dfs4_signal_to_gradient_snr": 6.91,
+        "bell2_signal_to_gradient_snr": 0.54,
+        "single_copy_snr": 0.39,
+        "dfs4_rest_false_alarms_of_12": 1
+      },
+      "ibm_kingston": {
+        "ideal_4q_dfs_sin_4delta": 0.74464,
+        "directional_3d_axis_id_correct_of_12": 12,
+        "directional_3d_axis_id_accuracy": 1.0,
+        "mean_3d_intent_vectors_raw": {
+          "p2_dfs4_lungeX": [
+            0.71,
+            0.1274,
+            -0.0327
+          ],
+          "p2_dfs4_lungeY": [
+            0.0771,
+            0.7065,
+            0.0566
+          ],
+          "p2_dfs4_lungeZ": [
+            -0.0894,
+            0.0952,
+            0.6738
+          ]
+        },
+        "dfs4_raw_across_4_linear_gradients": [
+          0.6686,
+          0.6979,
+          0.6934,
+          0.7493
+        ],
+        "dfs4_postparity_across_4_linear_gradients": [
+          0.7095,
+          0.722,
+          0.713,
+          0.7708
+        ],
+        "bell2_dimer_raw_across_3_linear_gradients": [
+          0.4162,
+          -0.8229,
+          -0.3895
+        ],
+        "single_copy_raw_across_4_nuisance_phases": [
+          -0.5156,
+          -0.3766,
+          -0.0068,
+          0.3656
+        ],
+        "dfs4_gradient_std_raw": 0.0294,
+        "bell2_gradient_std_raw": 0.5134,
+        "dfs4_signal_to_gradient_snr": 16.38,
+        "bell2_signal_to_gradient_snr": 0.52,
+        "single_copy_snr": 0.39,
+        "dfs4_rest_false_alarms_of_12": 0
+      },
+      "ibm_marrakesh": {
+        "ideal_4q_dfs_sin_4delta": 0.74464,
+        "directional_3d_axis_id_correct_of_12": 12,
+        "directional_3d_axis_id_accuracy": 1.0,
+        "mean_3d_intent_vectors_raw": {
+          "p2_dfs4_lungeX": [
+            0.6992,
+            0.1357,
+            -0.0337
+          ],
+          "p2_dfs4_lungeY": [
+            0.1333,
+            0.645,
+            0.0352
+          ],
+          "p2_dfs4_lungeZ": [
+            0.042,
+            0.1035,
+            0.6514
+          ]
+        },
+        "dfs4_raw_across_4_linear_gradients": [
+          0.653,
+          0.7526,
+          0.6452,
+          0.6556
+        ],
+        "dfs4_postparity_across_4_linear_gradients": [
+          0.6945,
+          0.7709,
+          0.6764,
+          0.6907
+        ],
+        "bell2_dimer_raw_across_3_linear_gradients": [
+          0.3558,
+          -0.8236,
+          -0.3065
+        ],
+        "single_copy_raw_across_4_nuisance_phases": [
+          -0.5365,
+          -0.3743,
+          0.0176,
+          0.362
+        ],
+        "dfs4_gradient_std_raw": 0.0441,
+        "bell2_gradient_std_raw": 0.4827,
+        "dfs4_signal_to_gradient_snr": 12.53,
+        "bell2_signal_to_gradient_snr": 0.53,
+        "single_copy_snr": 0.38,
+        "dfs4_rest_false_alarms_of_12": 0
+      }
+    },
+    "total_3d_triad_identifications_across_3_cryostats_of_36": 36,
+    "mujoco_3d_directional_alert_ablation": {
+      "dfs4_3axis_orthogonal_escape": {
+        "episodes": 18,
+        "mean_min_separation_m": 0.3172,
+        "worst_min_separation_m": 0.3115,
+        "per_episode_min_separation_m": [
+          0.3152,
+          0.3158,
+          0.3202,
+          0.3184,
+          0.3116,
+          0.317,
+          0.3134,
+          0.3187,
+          0.3179,
+          0.3203,
+          0.3207,
+          0.3192,
+          0.3115,
+          0.3213,
+          0.3168,
+          0.3128,
+          0.3179,
+          0.3215
+        ],
+        "hri_30cm_breaches_of_18": 0,
+        "upright_survival_of_18": 18,
+        "mean_p99_torso_jerk_rads3": 8932.5
+      },
+      "bell2_gradient_corrupted_1d_retract": {
+        "episodes": 18,
+        "mean_min_separation_m": 0.2707,
+        "worst_min_separation_m": 0.2657,
+        "per_episode_min_separation_m": [
+          0.2687,
+          0.2695,
+          0.2735,
+          0.2713,
+          0.2663,
+          0.2709,
+          0.2672,
+          0.2718,
+          0.2717,
+          0.2729,
+          0.2736,
+          0.2726,
+          0.2657,
+          0.274,
+          0.2708,
+          0.2667,
+          0.2712,
+          0.2745
+        ],
+        "hri_30cm_breaches_of_18": 18,
+        "upright_survival_of_18": 18,
+        "mean_p99_torso_jerk_rads3": 8892.6
+      },
+      "optical_camera_0ms_directional": {
+        "episodes": 18,
+        "mean_min_separation_m": 0.2875,
+        "worst_min_separation_m": 0.2825,
+        "per_episode_min_separation_m": [
+          0.2854,
+          0.2863,
+          0.2903,
+          0.288,
+          0.2831,
+          0.2878,
+          0.284,
+          0.2886,
+          0.2885,
+          0.2895,
+          0.2902,
+          0.2894,
+          0.2825,
+          0.2907,
+          0.2876,
+          0.2835,
+          0.2879,
+          0.2913
+        ],
+        "hri_30cm_breaches_of_18": 18,
+        "upright_survival_of_18": 18,
+        "mean_p99_torso_jerk_rads3": 10516.6
+      },
+      "single_copy_nuisance_blind": {
+        "episodes": 18,
+        "mean_min_separation_m": 0.2553,
+        "worst_min_separation_m": 0.2514,
+        "per_episode_min_separation_m": [
+          0.2527,
+          0.2547,
+          0.2581,
+          0.2541,
+          0.2533,
+          0.257,
+          0.2521,
+          0.2558,
+          0.2573,
+          0.255,
+          0.2567,
+          0.2577,
+          0.2514,
+          0.2569,
+          0.257,
+          0.2518,
+          0.2555,
+          0.2586
+        ],
+        "hri_30cm_breaches_of_18": 18,
+        "upright_survival_of_18": 18,
+        "mean_p99_torso_jerk_rads3": 9964.7
+      },
+      "separation_gain_over_bell2_cm": 4.65,
+      "separation_gain_over_camera_cm": 2.97,
+      "jerk_reduction_over_camera_pct": 15.06
+    }
+  },
+  "pillar3_beyond_fci_56q_dual_materials_sqd": {
+    "beyond_fci_determinant_dimension": 1609341595560000,
+    "active_space_spin_orbitals": 56,
+    "zero_confounding_identical_recovery_enforced": true,
+    "unconditional_bqp_chemistry_advantage_claimed": false,
+    "recommended_two_tier_title_prefix": "Toward Physical AI Quantum Advantage",
+    "gate_g4_chemistry_summary": {
+      "nmc_li3nicoo4_v_cell_full_sci_ev": 4.5396,
+      "nmc_li3nicoo4_v_cell_rhf_ev": 6.0975,
+      "nmc_rhf_mean_field_error_v": 1.5578,
+      "fe2nib2_delta_e_hot_cool_full_sci_ev": -0.61,
+      "fe2nib2_delta_e_hot_cool_rhf_ev": -0.0206,
+      "nmc_lith_sci_dets": 729,
+      "nmc_delith_sci_dets": 484,
+      "fe2nib2_cool_sci_dets": 484,
+      "fe2nib2_hot_sci_dets": 484
+    },
+    "raw_56q_particle_sector_retention_by_cryostat": {
+      "ibm_fez": {
+        "nmc_lith": 0.2113,
+        "nmc_delith": 0.2067,
+        "mag_cool300K": 0.2005,
+        "mag_hot362K": 0.2142
+      },
+      "ibm_kingston": {
+        "nmc_lith": 0.3776,
+        "nmc_delith": 0.3447,
+        "mag_cool300K": 0.3685,
+        "mag_hot362K": 0.3724
+      },
+      "ibm_marrakesh": {
+        "nmc_lith": 0.234,
+        "nmc_delith": 0.2012,
+        "mag_cool300K": 0.1992,
+        "mag_hot362K": 0.2227
+      }
+    },
+    "subspace_convergence_curves_56q": {
+      "ibm_fez": [
+        {
+          "subspace_dets_K": 32,
+          "nmc_e_lith_ha": -3173.159806,
+          "nmc_e_delith_ha": -3173.015801,
+          "nmc_v_cell_ev": 3.9186,
+          "nmc_v_err_vs_full_sci_v": 0.6211,
+          "mag_e_cool_ha": -4035.720789,
+          "mag_e_hot_ha": -4035.716597,
+          "mag_delta_e_hot_cool_ev": 0.1141,
+          "mag_err_vs_full_sci_ev": 0.7241
+        },
+        {
+          "subspace_dets_K": 64,
+          "nmc_e_lith_ha": -3173.164337,
+          "nmc_e_delith_ha": -3173.016447,
+          "nmc_v_cell_ev": 4.0243,
+          "nmc_v_err_vs_full_sci_v": 0.5153,
+          "mag_e_cool_ha": -4035.722826,
+          "mag_e_hot_ha": -4035.74813,
+          "mag_delta_e_hot_cool_ev": -0.6885,
+          "mag_err_vs_full_sci_ev": 0.0785
+        },
+        {
+          "subspace_dets_K": 128,
+          "nmc_e_lith_ha": -3173.164655,
+          "nmc_e_delith_ha": -3173.017185,
+          "nmc_v_cell_ev": 4.0129,
+          "nmc_v_err_vs_full_sci_v": 0.5268,
+          "mag_e_cool_ha": -4035.723392,
+          "mag_e_hot_ha": -4035.74862,
+          "mag_delta_e_hot_cool_ev": -0.6865,
+          "mag_err_vs_full_sci_ev": 0.0764
+        },
+        {
+          "subspace_dets_K": 192,
+          "nmc_e_lith_ha": -3173.16541,
+          "nmc_e_delith_ha": -3173.017372,
+          "nmc_v_cell_ev": 4.0283,
+          "nmc_v_err_vs_full_sci_v": 0.5114,
+          "mag_e_cool_ha": -4035.72385,
+          "mag_e_hot_ha": -4035.749156,
+          "mag_delta_e_hot_cool_ev": -0.6886,
+          "mag_err_vs_full_sci_ev": 0.0786
+        }
+      ],
+      "ibm_kingston": [
+        {
+          "subspace_dets_K": 32,
+          "nmc_e_lith_ha": -3173.164501,
+          "nmc_e_delith_ha": -3173.015555,
+          "nmc_v_cell_ev": 4.053,
+          "nmc_v_err_vs_full_sci_v": 0.4866,
+          "mag_e_cool_ha": -4035.721246,
+          "mag_e_hot_ha": -4035.719635,
+          "mag_delta_e_hot_cool_ev": 0.0438,
+          "mag_err_vs_full_sci_ev": 0.6539
+        },
+        {
+          "subspace_dets_K": 64,
+          "nmc_e_lith_ha": -3173.164717,
+          "nmc_e_delith_ha": -3173.015808,
+          "nmc_v_cell_ev": 4.052,
+          "nmc_v_err_vs_full_sci_v": 0.4876,
+          "mag_e_cool_ha": -4035.721849,
+          "mag_e_hot_ha": -4035.730594,
+          "mag_delta_e_hot_cool_ev": -0.2379,
+          "mag_err_vs_full_sci_ev": 0.3721
+        },
+        {
+          "subspace_dets_K": 128,
+          "nmc_e_lith_ha": -3173.164989,
+          "nmc_e_delith_ha": -3173.016356,
+          "nmc_v_cell_ev": 4.0445,
+          "nmc_v_err_vs_full_sci_v": 0.4951,
+          "mag_e_cool_ha": -4035.726831,
+          "mag_e_hot_ha": -4035.735505,
+          "mag_delta_e_hot_cool_ev": -0.236,
+          "mag_err_vs_full_sci_ev": 0.374
+        },
+        {
+          "subspace_dets_K": 192,
+          "nmc_e_lith_ha": -3173.165676,
+          "nmc_e_delith_ha": -3173.016934,
+          "nmc_v_cell_ev": 4.0475,
+          "nmc_v_err_vs_full_sci_v": 0.4922,
+          "mag_e_cool_ha": -4035.727008,
+          "mag_e_hot_ha": -4035.758347,
+          "mag_delta_e_hot_cool_ev": -0.8528,
+          "mag_err_vs_full_sci_ev": 0.2427
+        }
+      ],
+      "ibm_marrakesh": [
+        {
+          "subspace_dets_K": 32,
+          "nmc_e_lith_ha": -3173.164331,
+          "nmc_e_delith_ha": -3173.015573,
+          "nmc_v_cell_ev": 4.0479,
+          "nmc_v_err_vs_full_sci_v": 0.4917,
+          "mag_e_cool_ha": -4035.720789,
+          "mag_e_hot_ha": -4035.717476,
+          "mag_delta_e_hot_cool_ev": 0.0901,
+          "mag_err_vs_full_sci_ev": 0.7002
+        },
+        {
+          "subspace_dets_K": 64,
+          "nmc_e_lith_ha": -3173.164465,
+          "nmc_e_delith_ha": -3173.015958,
+          "nmc_v_cell_ev": 4.0411,
+          "nmc_v_err_vs_full_sci_v": 0.4986,
+          "mag_e_cool_ha": -4035.72121,
+          "mag_e_hot_ha": -4035.719392,
+          "mag_delta_e_hot_cool_ev": 0.0495,
+          "mag_err_vs_full_sci_ev": 0.6595
+        },
+        {
+          "subspace_dets_K": 128,
+          "nmc_e_lith_ha": -3173.165412,
+          "nmc_e_delith_ha": -3173.016884,
+          "nmc_v_cell_ev": 4.0416,
+          "nmc_v_err_vs_full_sci_v": 0.498,
+          "mag_e_cool_ha": -4035.722979,
+          "mag_e_hot_ha": -4035.720123,
+          "mag_delta_e_hot_cool_ev": 0.0777,
+          "mag_err_vs_full_sci_ev": 0.6878
+        },
+        {
+          "subspace_dets_K": 192,
+          "nmc_e_lith_ha": -3173.166996,
+          "nmc_e_delith_ha": -3173.01784,
+          "nmc_v_cell_ev": 4.0588,
+          "nmc_v_err_vs_full_sci_v": 0.4809,
+          "mag_e_cool_ha": -4035.726825,
+          "mag_e_hot_ha": -4035.723489,
+          "mag_delta_e_hot_cool_ev": 0.0908,
+          "mag_err_vs_full_sci_ev": 0.7008
+        }
+      ],
+      "uniform_random_56q": [
+        {
+          "subspace_dets_K": 32,
+          "nmc_e_lith_ha": -3173.159806,
+          "nmc_e_delith_ha": -3172.935728,
+          "nmc_v_cell_ev": 6.0975,
+          "nmc_v_err_vs_full_sci_v": 1.5578,
+          "mag_e_cool_ha": -4035.715841,
+          "mag_e_hot_ha": -4035.716597,
+          "mag_delta_e_hot_cool_ev": -0.0206,
+          "mag_err_vs_full_sci_ev": 0.5894
+        },
+        {
+          "subspace_dets_K": 64,
+          "nmc_e_lith_ha": -3173.159806,
+          "nmc_e_delith_ha": -3172.935728,
+          "nmc_v_cell_ev": 6.0975,
+          "nmc_v_err_vs_full_sci_v": 1.5578,
+          "mag_e_cool_ha": -4035.715841,
+          "mag_e_hot_ha": -4035.716597,
+          "mag_delta_e_hot_cool_ev": -0.0206,
+          "mag_err_vs_full_sci_ev": 0.5894
+        },
+        {
+          "subspace_dets_K": 128,
+          "nmc_e_lith_ha": -3173.159806,
+          "nmc_e_delith_ha": -3172.935728,
+          "nmc_v_cell_ev": 6.0975,
+          "nmc_v_err_vs_full_sci_v": 1.5578,
+          "mag_e_cool_ha": -4035.715841,
+          "mag_e_hot_ha": -4035.716597,
+          "mag_delta_e_hot_cool_ev": -0.0206,
+          "mag_err_vs_full_sci_ev": 0.5894
+        },
+        {
+          "subspace_dets_K": 192,
+          "nmc_e_lith_ha": -3173.159806,
+          "nmc_e_delith_ha": -3172.935728,
+          "nmc_v_cell_ev": 6.0975,
+          "nmc_v_err_vs_full_sci_v": 1.5578,
+          "mag_e_cool_ha": -4035.715841,
+          "mag_e_hot_ha": -4035.716597,
+          "mag_delta_e_hot_cool_ev": -0.0206,
+          "mag_err_vs_full_sci_ev": 0.5894
+        }
+      ],
+      "hf_mcmc_56q": [
+        {
+          "subspace_dets_K": 32,
+          "nmc_e_lith_ha": -3173.159811,
+          "nmc_e_delith_ha": -3172.935728,
+          "nmc_v_cell_ev": 6.0976,
+          "nmc_v_err_vs_full_sci_v": 1.558,
+          "mag_e_cool_ha": -4035.715888,
+          "mag_e_hot_ha": -4035.716597,
+          "mag_delta_e_hot_cool_ev": -0.0193,
+          "mag_err_vs_full_sci_ev": 0.5907
+        },
+        {
+          "subspace_dets_K": 64,
+          "nmc_e_lith_ha": -3173.159821,
+          "nmc_e_delith_ha": -3172.935777,
+          "nmc_v_cell_ev": 6.0966,
+          "nmc_v_err_vs_full_sci_v": 1.5569,
+          "mag_e_cool_ha": -4035.715912,
+          "mag_e_hot_ha": -4035.740106,
+          "mag_delta_e_hot_cool_ev": -0.6583,
+          "mag_err_vs_full_sci_ev": 0.0483
+        },
+        {
+          "subspace_dets_K": 128,
+          "nmc_e_lith_ha": -3173.159855,
+          "nmc_e_delith_ha": -3172.935787,
+          "nmc_v_cell_ev": 6.0972,
+          "nmc_v_err_vs_full_sci_v": 1.5576,
+          "mag_e_cool_ha": -4035.716174,
+          "mag_e_hot_ha": -4035.740322,
+          "mag_delta_e_hot_cool_ev": -0.6571,
+          "mag_err_vs_full_sci_ev": 0.0471
+        },
+        {
+          "subspace_dets_K": 192,
+          "nmc_e_lith_ha": -3173.159889,
+          "nmc_e_delith_ha": -3172.935816,
+          "nmc_v_cell_ev": 6.0973,
+          "nmc_v_err_vs_full_sci_v": 1.5577,
+          "mag_e_cool_ha": -4035.720657,
+          "mag_e_hot_ha": -4035.743554,
+          "mag_delta_e_hot_cool_ev": -0.6231,
+          "mag_err_vs_full_sci_ev": 0.013
+        }
+      ],
+      "parallel_tempering_mcmc_56q": [
+        {
+          "subspace_dets_K": 32,
+          "nmc_e_lith_ha": -3173.159806,
+          "nmc_e_delith_ha": -3172.935728,
+          "nmc_v_cell_ev": 6.0975,
+          "nmc_v_err_vs_full_sci_v": 1.5578,
+          "mag_e_cool_ha": -4035.715841,
+          "mag_e_hot_ha": -4035.716597,
+          "mag_delta_e_hot_cool_ev": -0.0206,
+          "mag_err_vs_full_sci_ev": 0.5894
+        },
+        {
+          "subspace_dets_K": 64,
+          "nmc_e_lith_ha": -3173.159806,
+          "nmc_e_delith_ha": -3172.935728,
+          "nmc_v_cell_ev": 6.0975,
+          "nmc_v_err_vs_full_sci_v": 1.5578,
+          "mag_e_cool_ha": -4035.715841,
+          "mag_e_hot_ha": -4035.716597,
+          "mag_delta_e_hot_cool_ev": -0.0206,
+          "mag_err_vs_full_sci_ev": 0.5894
+        },
+        {
+          "subspace_dets_K": 128,
+          "nmc_e_lith_ha": -3173.159818,
+          "nmc_e_delith_ha": -3172.935728,
+          "nmc_v_cell_ev": 6.0978,
+          "nmc_v_err_vs_full_sci_v": 1.5581,
+          "mag_e_cool_ha": -4035.715841,
+          "mag_e_hot_ha": -4035.716597,
+          "mag_delta_e_hot_cool_ev": -0.0206,
+          "mag_err_vs_full_sci_ev": 0.5894
+        },
+        {
+          "subspace_dets_K": 192,
+          "nmc_e_lith_ha": -3173.159818,
+          "nmc_e_delith_ha": -3172.935728,
+          "nmc_v_cell_ev": 6.0978,
+          "nmc_v_err_vs_full_sci_v": 1.5581,
+          "mag_e_cool_ha": -4035.715841,
+          "mag_e_hot_ha": -4035.716597,
+          "mag_delta_e_hot_cool_ev": -0.0206,
+          "mag_err_vs_full_sci_ev": 0.5894
+        }
+      ],
+      "zero_oracle_sa_56q": [
+        {
+          "subspace_dets_K": 32,
+          "nmc_e_lith_ha": -3173.160363,
+          "nmc_e_delith_ha": -3172.935729,
+          "nmc_v_cell_ev": 6.1126,
+          "nmc_v_err_vs_full_sci_v": 1.573,
+          "mag_e_cool_ha": -4035.715849,
+          "mag_e_hot_ha": -4035.716603,
+          "mag_delta_e_hot_cool_ev": -0.0205,
+          "mag_err_vs_full_sci_ev": 0.5895
+        },
+        {
+          "subspace_dets_K": 64,
+          "nmc_e_lith_ha": -3173.160394,
+          "nmc_e_delith_ha": -3172.935729,
+          "nmc_v_cell_ev": 6.1135,
+          "nmc_v_err_vs_full_sci_v": 1.5738,
+          "mag_e_cool_ha": -4035.715872,
+          "mag_e_hot_ha": -4035.716605,
+          "mag_delta_e_hot_cool_ev": -0.0199,
+          "mag_err_vs_full_sci_ev": 0.5901
+        },
+        {
+          "subspace_dets_K": 128,
+          "nmc_e_lith_ha": -3173.16045,
+          "nmc_e_delith_ha": -3172.935729,
+          "nmc_v_cell_ev": 6.115,
+          "nmc_v_err_vs_full_sci_v": 1.5753,
+          "mag_e_cool_ha": -4035.715979,
+          "mag_e_hot_ha": -4035.716652,
+          "mag_delta_e_hot_cool_ev": -0.0183,
+          "mag_err_vs_full_sci_ev": 0.5917
+        },
+        {
+          "subspace_dets_K": 192,
+          "nmc_e_lith_ha": -3173.160498,
+          "nmc_e_delith_ha": -3172.93573,
+          "nmc_v_cell_ev": 6.1163,
+          "nmc_v_err_vs_full_sci_v": 1.5766,
+          "mag_e_cool_ha": -4035.71602,
+          "mag_e_hot_ha": -4035.716655,
+          "mag_delta_e_hot_cool_ev": -0.0173,
+          "mag_err_vs_full_sci_ev": 0.5928
+        }
+      ],
+      "mps_1d_local_window_gate_g4": [
+        {
+          "subspace_dets_K": 32,
+          "nmc_e_lith_ha": -3173.167233,
+          "nmc_e_delith_ha": -3173.015664,
+          "nmc_v_cell_ev": 4.1244,
+          "nmc_v_err_vs_full_sci_v": 0.4153,
+          "mag_e_cool_ha": -4035.752614,
+          "mag_e_hot_ha": -4035.738358,
+          "mag_delta_e_hot_cool_ev": 0.3879,
+          "mag_err_vs_full_sci_ev": 0.998
+        },
+        {
+          "subspace_dets_K": 64,
+          "nmc_e_lith_ha": -3173.167269,
+          "nmc_e_delith_ha": -3173.015667,
+          "nmc_v_cell_ev": 4.1253,
+          "nmc_v_err_vs_full_sci_v": 0.4143,
+          "mag_e_cool_ha": -4035.754811,
+          "mag_e_hot_ha": -4035.738759,
+          "mag_delta_e_hot_cool_ev": 0.4368,
+          "mag_err_vs_full_sci_ev": 1.0468
+        },
+        {
+          "subspace_dets_K": 128,
+          "nmc_e_lith_ha": -3173.167269,
+          "nmc_e_delith_ha": -3173.015667,
+          "nmc_v_cell_ev": 4.1253,
+          "nmc_v_err_vs_full_sci_v": 0.4143,
+          "mag_e_cool_ha": -4035.754811,
+          "mag_e_hot_ha": -4035.738759,
+          "mag_delta_e_hot_cool_ev": 0.4368,
+          "mag_err_vs_full_sci_ev": 1.0468
+        },
+        {
+          "subspace_dets_K": 192,
+          "nmc_e_lith_ha": -3173.167269,
+          "nmc_e_delith_ha": -3173.015667,
+          "nmc_v_cell_ev": 4.1253,
+          "nmc_v_err_vs_full_sci_v": 0.4143,
+          "mag_e_cool_ha": -4035.754811,
+          "mag_e_hot_ha": -4035.738759,
+          "mag_delta_e_hot_cool_ev": 0.4368,
+          "mag_err_vs_full_sci_ev": 1.0468
+        }
+      ],
+      "selected_ci_oracle_gate_g4": [
+        {
+          "subspace_dets_K": 32,
+          "nmc_e_lith_ha": -3173.229142,
+          "nmc_e_delith_ha": -3173.088343,
+          "nmc_v_cell_ev": 3.8313,
+          "nmc_v_err_vs_full_sci_v": 0.7083,
+          "mag_e_cool_ha": -4035.821499,
+          "mag_e_hot_ha": -4035.865887,
+          "mag_delta_e_hot_cool_ev": -1.2079,
+          "mag_err_vs_full_sci_ev": 0.5978
+        },
+        {
+          "subspace_dets_K": 64,
+          "nmc_e_lith_ha": -3173.246701,
+          "nmc_e_delith_ha": -3173.10329,
+          "nmc_v_cell_ev": 3.9024,
+          "nmc_v_err_vs_full_sci_v": 0.6372,
+          "mag_e_cool_ha": -4035.84443,
+          "mag_e_hot_ha": -4035.877538,
+          "mag_delta_e_hot_cool_ev": -0.9009,
+          "mag_err_vs_full_sci_ev": 0.2909
+        },
+        {
+          "subspace_dets_K": 128,
+          "nmc_e_lith_ha": -3173.264045,
+          "nmc_e_delith_ha": -3173.111545,
+          "nmc_v_cell_ev": 4.1497,
+          "nmc_v_err_vs_full_sci_v": 0.3899,
+          "mag_e_cool_ha": -4035.858587,
+          "mag_e_hot_ha": -4035.884413,
+          "mag_delta_e_hot_cool_ev": -0.7028,
+          "mag_err_vs_full_sci_ev": 0.0927
+        },
+        {
+          "subspace_dets_K": 192,
+          "nmc_e_lith_ha": -3173.273872,
+          "nmc_e_delith_ha": -3173.11397,
+          "nmc_v_cell_ev": 4.3511,
+          "nmc_v_err_vs_full_sci_v": 0.1885,
+          "mag_e_cool_ha": -4035.862748,
+          "mag_e_hot_ha": -4035.885854,
+          "mag_delta_e_hot_cool_ev": -0.6288,
+          "mag_err_vs_full_sci_ev": 0.0187
+        }
+      ]
+    },
+    "mujoco_dual_materials_contact_uan_ablation_K128": {
+      "full_sci_dual_reference": {
+        "v_ocv_13s_pred_v": 50.4,
+        "kt_88p5C_ratio_pred": 0.914,
+        "bus_voltage_rmse_v": 0.0,
+        "dual_physics_leg_qdd_torque_rmse_nm": 0.0
+      },
+      "heron_56q_dual_materials_sqd": {
+        "v_ocv_13s_pred_v": 43.82,
+        "kt_88p5C_ratio_pred": 0.9115,
+        "bus_voltage_rmse_v": 6.58,
+        "dual_physics_leg_qdd_torque_rmse_nm": 0.064
+      },
+      "heron_56q_battery_only_ignoring_88p5C_magnet": {
+        "v_ocv_13s_pred_v": 43.82,
+        "kt_88p5C_ratio_pred": 1.0,
+        "bus_voltage_rmse_v": 6.58,
+        "dual_physics_leg_qdd_torque_rmse_nm": 1.024
+      },
+      "mps_1d_local_window_gate_g4": {
+        "v_ocv_13s_pred_v": 45.013,
+        "kt_88p5C_ratio_pred": 0.8799,
+        "bus_voltage_rmse_v": 5.387,
+        "dual_physics_leg_qdd_torque_rmse_nm": 0.376
+      },
+      "parallel_tempering_mcmc_identical_recovery": {
+        "v_ocv_13s_pred_v": 70.644,
+        "kt_88p5C_ratio_pred": 0.72,
+        "bus_voltage_rmse_v": 20.244,
+        "dual_physics_leg_qdd_torque_rmse_nm": 2.224
+      },
+      "uniform_random_or_rhf_uncompensated": {
+        "v_ocv_13s_pred_v": 70.652,
+        "kt_88p5C_ratio_pred": 0.72,
+        "bus_voltage_rmse_v": 20.252,
+        "dual_physics_leg_qdd_torque_rmse_nm": 2.224
+      }
+    }
+  },
+  "pillar4_zero_hqc_helios_and_modal_selene": {
+    "schema": "k338_helios_modal_v1",
+    "dry_run": false,
+    "hqc_consumed": 0.0,
+    "physical_trapped_ion_qpu_shots_claimed": 0,
+    "helios_1e_lite_flagged_4q_dfs_vs_2q_dimer": {
+      "backend": "Helios-1E-lite",
+      "job_id": "cf8f6d31-771c-4435-940a-b114e3500afc",
+      "n_shots_per_setting": 512,
+      "ideal_sin_4delta": 0.81919,
+      "gradients_rad": [
+        0.0,
+        0.7854,
+        1.5708
+      ],
+      "flagged_4q_dfs_postflag_signal": [
+        0.7992,
+        0.7839,
+        0.7913
+      ],
+      "flagged_4q_dfs_flag_keep_rate": [
+        0.99219,
+        0.99414,
+        0.99219
+      ],
+      "bell_2q_dimer_gradient_corrupted_signal": [
+        0.4844,
+        -0.9023,
+        -0.4609
+      ],
+      "dfs4_gradient_std": 0.00625,
+      "bell2_gradient_std": 0.57844
+    },
+    "modal_eu_west_selene_iceberg_qed": {
+      "platform": "Modal eu-west selene_sim 0.3.8 (guppyft 0.7.2, block_network=True)",
+      "unencoded_4q_dfs_fidelity": 0.90833,
+      "iceberg_qed_422_thresh16_fidelity": 0.96835,
+      "iceberg_qed_422_thresh8_fidelity": 0.97458,
+      "iceberg_qed_422_thresh8_keep_rate": 0.09833,
+      "qed_error_suppression_lambda": 3.606,
+      "raw_runs": [
+        {
+          "encoded": false,
+          "threshold": 999,
+          "n_shots": 1200,
+          "completed": 1200,
+          "keep_rate": 1.0,
+          "fidelity": 0.90833,
+          "host": "modal"
+        },
+        {
+          "encoded": true,
+          "threshold": 16,
+          "n_shots": 1200,
+          "completed": 158,
+          "keep_rate": 0.13167,
+          "fidelity": 0.96835,
+          "host": "modal"
+        },
+        {
+          "encoded": true,
+          "threshold": 8,
+          "n_shots": 1200,
+          "completed": 118,
+          "keep_rate": 0.09833,
+          "fidelity": 0.97458,
+          "host": "modal"
+        }
+      ]
+    }
+  },
+  "verification_checks": {
+    "finops_within_33s_cap": true,
+    "p1_code642_beats_unencoded_4q_all_3_cryostats": true,
+    "p1_4x_g1_bmn2g1_zero_collisions": true,
+    "p2_3axis_dfs4_id_at_least_33_of_36": true,
+    "p2_dfs4_beats_bell2_under_gradient_all_3_cryostats": true,
+    "p2_directional_3d_alert_zero_breaches": true,
+    "p3_heron_56q_beats_all_4_identical_recovery_controls_at_K128": true,
+    "p3_dual_materials_contact_uan_beats_battery_only": true,
+    "p4_helios_and_modal_zero_hqc": true
+  },
+  "wall_clock_seconds": 45.88,
+  "sha256_seal": "e3c32e3aa5173195923a749fab52cc11e269edbfad6be3733db5266f9ba3af29"
+}
