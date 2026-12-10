@@ -1,4 +1,28 @@
-# Quantum Krump Platform
+# Quantum Krump
+
+> **🌐 Research portal: [arunnadarasa.github.io/quantumkrump](https://arunnadarasa.github.io/quantumkrump/)**
+>
+> This `main` branch holds the original **Quantinuum Bradford Hackathon 2025** prototype (2nd Place, Open Innovation Track). The project has since grown into a full research programme. Papers, figures, interactive demos, and sealed benchmark receipts are published on the [`gh-pages`](https://github.com/arunnadarasa/quantumkrump/tree/gh-pages) branch.
+
+## 📄 Open-Access Papers (December 2026)
+
+| Paper | Pages | PDF |
+| :--- | :---: | :--- |
+| Quantum Krump: Master Reference Monograph (10 languages) | 83 | [EN](https://arunnadarasa.github.io/quantumkrump/downloads/quantum-krump-preprint.pdf) |
+| Global Dance Quantum Advantage (+ EN/FR 1-page briefs) | 24 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/dance-quantum-advantage-paper.pdf) |
+| Toward Physical AI Quantum Advantage (+ 1-page brief) | 21 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/physical-ai-quantum-advantage-paper.pdf) |
+| Functorial Krump: Applied Category Theory | 28 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/categorical-krump-choreography-paper.pdf) |
+| KrumpRobot: Humanoid Physical AI (zero quantum circuits) | 37 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/krumprobot-physical-ai-paper.pdf) |
+| Embodied Quantum Pedagogy | 18 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/quantum-krump-pedagogy-paper.pdf) |
+| Krump SwarmWorld: Collective Intelligence | 15 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/krump-swarmworld-paper.pdf) |
+
+**At a glance:** 114/114 machine-checked `Lean 4.35.0` theorems · 538,624 physical QPU shots across three 156-qubit IBM Heron r2 processors (`ibm_fez`, `ibm_kingston`, `ibm_marrakesh`) · Quantinuum `Helios-1E-lite` emulation (0 physical trapped-ion shots) · 48 audited benchmark lanes · `MuJoCo 4.0.1` Unitree G1 digital twin (0 physical robot trials to date).
+
+**Authors:** Arun Nadarasa & Dakota Simao, with Kemono Lebe-Riot.
+
+---
+
+## Original Hackathon Prototype (2025)
 
 A quantum computing platform that fuses quantum circuit execution with Krump dance choreography generation, powered by Guppy quantum programming and Selene quantum emulation.
 
