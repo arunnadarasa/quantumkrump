@@ -1,22 +1,56 @@
-# Quantum Krump & KrumpRobot — Academic Research & Project Portal (`gh-pages`)
+# Quantum Krump & KrumpRobot — Academic Research Portal (`gh-pages`)
 
-Live GitHub Pages site: **https://arunnadarasa.github.io/quantumkrump/**
+**Live site: https://arunnadarasa.github.io/quantumkrump/**
 
-This orphan `gh-pages` branch serves the static academic research portal for **Quantum Krump** (**Arun Nadarasa** & **Dakota Simao**) while preserving the original Quantinuum Bradford Hackathon 2025 prototype on `main`.
+This `gh-pages` branch serves the static open-access research portal for **Quantum Krump** (**Arun Nadarasa**, **Dakota Simao** & **Kemono Lebe-Riot**). The original Quantinuum Bradford Hackathon 2025 prototype (2nd Place, Open Innovation Track) is preserved on [`main`](https://github.com/arunnadarasa/quantumkrump/tree/main).
 
-## Included Open-Access Artifacts
+## At a Glance
 
-- **Publication Suite (`downloads/`)**:
-  - [`quantum-krump-preprint.pdf`](downloads/quantum-krump-preprint.pdf) — 64-page Master Reference Monograph (plus localized editions in `fr`, `de`, `nl`, `ja`, `ko`, `zh`, `fil`, `hi`, `ta`, and archival `v1`).
-  - [`categorical-krump-choreography-paper.pdf`](downloads/categorical-krump-choreography-paper.pdf) — 14-page Standalone Applied Category Theory Preprint (`DisCoPy` 1.2.2, `SymPy` 1.14, `pytket` 2.18).
-  - [`quantum-krump-pedagogy-paper.pdf`](downloads/quantum-krump-pedagogy-paper.pdf) — 15-page Focused Embodied Quantum Pedagogy Companion Preprint (including `QK-WM` `Learner-WM` QISCIT POMDP).
-  - [`krumprobot-physical-ai-paper.pdf`](downloads/krumprobot-physical-ai-paper.pdf) — 20-page Standalone `KrumpRobot` Physical AI & Humanoid Robotics Preprint (**zero quantum circuits**; `MuJoCo 4.0.1` Unitree G1 WBC, `Cartwheel Control` stepping, and `KR-WM-MPC` slippery-ice/push world model).
-- **Interactive Modules (`index.html`, `assets/app.js`, `assets/styles.css`)**:
-  - 3D Bloch Kinesphere simulator with drag-to-orbit projection and Krump unitary gate presets (`STOMP · H`, `JAB · X`, `CHEST POP · Z`, `ARM SWING · Rx(π/2)`, `BUCK HOP · S`, projective collapse).
-  - Laban Effort × Krump × Quantum operator mapper and 8 Basic Effort Actions explorer.
-  - 5-layer `DisCoPy` Frobenius string-diagram stepper (`C_Krump -> FHilb`) and copyable 10-qubit dynamic Quantinuum Guppy Playpond code.
-  - Uncropped 4-panel `Motion2MixamoRig` & `KrumpRobot` synchronized video (`motion/compare.mp4`, `motion/mixamo_character.mp4`) and 6-phrase `1:38` (`58-bar @ 140 BPM`) audio timeline (`motion/krump_track.mp3`).
-  - **Dual Domain-Isolated World Models (`#world-models`)**: Interactive `QK-WM` Session call-out (`SC01..SC08`) & `Arena-WM (H=4)` vs. `Myopic (H=1)` inspector + `KR-WM-MPC` 29-DoF Unitree G1 `μ = 0.12` ice & `135–195 N` lateral-push explorer + dark-mode interactive Apache ECharts with high-res 4-panel PNG zoom toggles.
-  - **Interactive Knowledge Graph (`#knowledge-graph`, `v2.1.0`)**: 97-node, 170-edge typed ontology explorer with radial Sector Map, `◎ 1-Hop Focus` isolation, Spotlight Hubs, and fullscreen controls.
-- **Sealed Provenance Receipts (`receipts/`, Lanes `K301a..K317`)**:
-  - Timestamped JSON benchmark receipts across Quantinuum Nexus `Helios-1E-lite` (2,048 emulator shots; **0 physical QPU hardware shots claimed**), `DisCoPy`, Modal Cloud, `QKMLM`, `AlphaGenome 2`, `KrumpRobot`, `Cartwheel Control`, `KR-WM`, `QK-WM`, and TypeSafe `Jev 1.14` (`jev-1.14.0`).
+| Metric | Value |
+| :--- | :--- |
+| Machine-checked theorems | **114/114** zero-`sorry` (`Lean 4.35.0`, `LeanKrump v2.0.0`) |
+| Physical superconducting QPU shots | **538,624** in 190.0 s across 156-qubit IBM Heron r2 (`ibm_fez`, `ibm_kingston`, `ibm_marrakesh`) |
+| Trapped-ion work | Quantinuum `Helios-1E-lite` & Modal `selene_sim` emulation (**0 physical trapped-ion shots**) |
+| Audited benchmark lanes | **48** (JSON receipts in [`receipts/`](receipts/)) |
+| Robotics | `MuJoCo 4.0.1` Unitree G1 digital twin (**0 physical robot trials to date**) |
+| Knowledge graph | `v3.7.0` — 129 nodes, 263 edges |
+
+All quantum-advantage claims follow a referee-calibrated *"Toward …"* framing with Gate G4 classical baselines (`1D MPS/DMRG`, `Selected-CI`, `Parallel-Tempering MCMC`, `Simulated Annealing`) disclosed alongside every result.
+
+## Publication Suite ([`downloads/`](downloads/))
+
+| Paper | Pages | Focus |
+| :--- | :---: | :--- |
+| [Master Reference Monograph](downloads/quantum-krump-preprint.pdf) | 83 | Full curriculum, proofs and benchmarks. Translated editions: [FR](downloads/quantum-krump-preprint-fr.pdf) · [DE](downloads/quantum-krump-preprint-de.pdf) · [NL](downloads/quantum-krump-preprint-nl.pdf) · [JA](downloads/quantum-krump-preprint-ja.pdf) · [KO](downloads/quantum-krump-preprint-ko.pdf) · [ZH](downloads/quantum-krump-preprint-zh.pdf) · [FIL](downloads/quantum-krump-preprint-fil.pdf) · [HI](downloads/quantum-krump-preprint-hi.pdf) · [TA](downloads/quantum-krump-preprint-ta.pdf) · archival [v1](downloads/quantum-krump-preprint-v1.pdf) |
+| [Global Dance Quantum Advantage](downloads/dance-quantum-advantage-paper.pdf) | 24 | Zero-cue ensemble coordination, certified chance, logical QED break-even, one-shot motif learning. 1-page briefs: [EN](downloads/dance-quantum-advantage-executive-summary.pdf) · [FR](downloads/dance-quantum-advantage-executive-summary-fr.pdf) |
+| [Toward Physical AI Quantum Advantage](downloads/physical-ai-quantum-advantage-paper.pdf) | 21 | Benesh symbolic safety firewall, `[[6,4,2]]` 4-humanoid QED, 3-axis OPM-MMG sensing, beyond-FCI 56-qubit dual-materials SQD. [1-page brief](downloads/physical-ai-quantum-advantage-executive-summary.pdf) |
+| [Functorial Krump](downloads/categorical-krump-choreography-paper.pdf) | 28 | Dagger-compact Frobenius calculus for multi-track choreography |
+| [KrumpRobot](downloads/krumprobot-physical-ai-paper.pdf) | 37 | Humanoid Physical AI with **zero quantum circuits** |
+| [Embodied Quantum Pedagogy](downloads/quantum-krump-pedagogy-paper.pdf) | 18 | 90-minute classroom delivery and Benesh rehearsal cards |
+| [Krump SwarmWorld](downloads/krump-swarmworld-paper.pdf) | 15 | Falsifiable stigmergic evolution across Session collectives |
+
+## Interactive Modules (`index.html`, `assets/app.js`)
+
+- 3D Bloch Kinesphere simulator with Krump gate presets (`STOMP · H`, `JAB · X`, `CHEST POP · Z`, `ARM SWING · Rx(π/2)`).
+- Laban Effort × Krump × Quantum mapper and 5-line Benesh stave viewer.
+- In-panel PDF reader for every paper, with 10-language monograph selector and BibTeX export.
+- 24 interactive ECharts benchmark figures (`Fig. WM-1` to `Fig. WM-24`) with high-resolution PNG zoom.
+- Interactive knowledge-graph explorer (`v3.7.0`).
+
+## Provenance Receipts ([`receipts/`](receipts/))
+
+Timestamped JSON receipts for the benchmark lanes (`K301`–`K338`, most SHA-256 sealed), including IBM Heron r2 job IDs, Quantinuum Nexus job IDs, `Lean 4` verification, `PySCF`, and `MuJoCo` runs.
+
+## Citation
+
+```bibtex
+@article{nadarasa2026quantumkrump,
+  title  = {Quantum Krump: Teaching Superposition, Entanglement and Interference through Krump, Laban Movement Analysis and Applied Category Theory},
+  author = {Nadarasa, Arun and Simao, Dakota},
+  year   = {2026},
+  month  = {December},
+  url    = {https://arunnadarasa.github.io/quantumkrump/downloads/quantum-krump-preprint.pdf}
+}
+```
+
+Per-paper BibTeX entries are available in the portal's **Cite** section.
