@@ -1,0 +1,575 @@
+{
+  "lane_id": "K339",
+  "title": "TypeSafe Jev 1.14 -> 1.16 (LTSafe) Version Replication across six live lanes",
+  "status": "VERIFIED (PASS)",
+  "status_meaning": "Comparison complete and every original receipt byte-identical. NOT a claim that every lane passes on jev-1.16.0; see per-lane decisions.",
+  "timestamp_utc": "2026-12-17T19:05:17.766134+00:00",
+  "candidate_model": "jev-1.16.0",
+  "decision_rule": "Migrate a lane iff no check passes on same-day jev-1.14.0 but fails on jev-1.16.0 (identical inputs). Failures already present on same-day 1.14 are attributed to changed inputs, not the model.",
+  "k309_gate_note": "K309's script records a fixed 'VERIFIED (PASS)' status; its checks here are re-derived from its own sub-metrics (booleans true; accuracies >= 0.95).",
+  "k301_note": "K301's sealed audit ran on jev-1.13.0 (requested via jev-latest on 2026-10-15), not jev-1.14.0. It is a descriptive audit with no gate.",
+  "attribution_notes": {
+    "K309.multilingual_all_real_editions_pass": "Fails on BOTH jev-1.14.0 and jev-1.16.0 today. K309 reads the live monograph sources; since the Nov 2026 run the monograph added the Dance/Physical-AI quantum-advantage chapters, which the no_qpu_supremacy_drift Noul now flags (EN/FR/DE 0.94-0.96 sealed -> 0.05-0.08 on 1.14 today, 0.08-0.15 on 1.16). Input change, not model change.",
+    "K324.cem_50hz_realtime_budget_under_5ms": "CPU timing check with no Jev dependency: KR-WM-CEM p50 plan latency 3.687 ms sealed vs 5.496 ms (1.14 today) and 5.944 ms (1.16 today) on a non-exclusive CPU. Environment change, not model change."
+  },
+  "lanes": {
+    "K301": {
+      "title": "Epistemic governance audit (descriptive)",
+      "baseline_model": "jev-1.13.0",
+      "candidate_model": "jev-1.16.0",
+      "receipts": {
+        "sealed": "results/typesafe_jev_audit_quantum_krump_20261015.json",
+        "jev114_today": "results/typesafe_jev_audit_quantum_krump_20261015_jev114now.json",
+        "jev116_today": "results/typesafe_jev_audit_quantum_krump_20261015_jev116.json"
+      },
+      "receipt_sha256": {
+        "sealed": "a89962958b927c9bcf2800f6d60df24f038f3cd71c1fbc37906192a8c930fb95",
+        "jev114_today": "3102f50b5d6691db88bbeb9ec8ad83aeafc127c895e7e6eef7b57756900d7357",
+        "jev116_today": "5f8640b0b2e960ff4fe69ae48ccc08f044cc7a17d99dc4d21408b1f51a287a8a"
+      },
+      "checks_total": 0,
+      "checks_pass": {
+        "sealed": 0,
+        "jev114_today": 0,
+        "jev116_today": 0
+      },
+      "per_check": {},
+      "model_regressions": [],
+      "input_or_environment_failures": [],
+      "model_improvements": [],
+      "prob_shift_116_vs_114today": {
+        "n": 11,
+        "max_abs": 0.52,
+        "mean_abs": 0.1645
+      },
+      "prob_shift_114today_vs_sealed": {
+        "n": 11,
+        "max_abs": 0.06,
+        "mean_abs": 0.0273
+      },
+      "tokens_jev116": 872,
+      "served_model_check": "jev-1.16.0",
+      "decision": "migrate_to_jev-1.16.0"
+    },
+    "K309": {
+      "title": "4-pillar adversarial & citation suite",
+      "baseline_model": "jev-1.14.0",
+      "candidate_model": "jev-1.16.0",
+      "receipts": {
+        "sealed": "results/jev_system_one_suite_receipt_20261113.json",
+        "jev114_today": "results/jev_system_one_suite_receipt_20261113_jev114now.json",
+        "jev116_today": "results/jev_system_one_suite_receipt_20261113_jev116.json"
+      },
+      "receipt_sha256": {
+        "sealed": "5a729587fb70f0fce87034a26663a760b1934ba3061808476850fa92fdf835da",
+        "jev114_today": "7d7e4439c2ad6fe6d0583a93d4a385d7adf79f01551fdef0f4df8efe45cf9066",
+        "jev116_today": "369501488d9ea45628eeee605da0b04b2e2fdb7e1ab73b06eb449c1d6d4f13fa"
+      },
+      "checks_total": 10,
+      "checks_pass": {
+        "sealed": 10,
+        "jev114_today": 9,
+        "jev116_today": 9
+      },
+      "per_check": {
+        "all_compiled_circuits_unitary": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "all_objectives_ratcheted": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "citation_grounding_accuracy>=0.95": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "claim_choice_accuracy_fwd>=0.95": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "claim_choice_accuracy_rev>=0.95": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "companion_noul_dancer_gating_exact": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "cue_routing_accuracy>=0.95": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "misconception_screen_accuracy>=0.95": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "multilingual_all_drift_controls_caught": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "multilingual_all_real_editions_pass": {
+          "sealed": true,
+          "jev114_today": false,
+          "jev116_today": false,
+          "attribution": "input_or_environment_change"
+        }
+      },
+      "model_regressions": [],
+      "input_or_environment_failures": [
+        "multilingual_all_real_editions_pass"
+      ],
+      "model_improvements": [],
+      "prob_shift_116_vs_114today": {
+        "n": 517,
+        "max_abs": 0.88,
+        "mean_abs": 0.051
+      },
+      "prob_shift_114today_vs_sealed": {
+        "n": 516,
+        "max_abs": 0.92,
+        "mean_abs": 0.0305
+      },
+      "tokens_jev116": 130834,
+      "served_model_check": null,
+      "decision": "migrate_to_jev-1.16.0"
+    },
+    "K316": {
+      "title": "10 Quantum Krump advantage use cases",
+      "baseline_model": "jev-1.14.0",
+      "candidate_model": "jev-1.16.0",
+      "receipts": {
+        "sealed": "results/jev_10_advantage_usecases_receipt_20261113.json",
+        "jev114_today": "results/jev_10_advantage_usecases_receipt_20261113_jev114now.json",
+        "jev116_today": "results/jev_10_advantage_usecases_receipt_20261113_jev116.json"
+      },
+      "receipt_sha256": {
+        "sealed": "e2dd18e86a39c67bc8a1b4717ea3fd81e3ebdc6dda85d595d6b9765ca6b491ba",
+        "jev114_today": "f952dae27e1fb208fde1e59df018d694d4c7c17bc738c0c65dff68fde78e3813",
+        "jev116_today": "1f7a43ededd0a66332a1764d616bb5bcd20d3b92429f908cd22a9b3794060948"
+      },
+      "checks_total": 10,
+      "checks_pass": {
+        "sealed": 10,
+        "jev114_today": 10,
+        "jev116_today": 10
+      },
+      "per_check": {
+        "UC01.gate_passed": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "UC02.gate_passed": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "UC03.gate_passed": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "UC04.gate_passed": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "UC05.gate_passed": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "UC06.gate_passed": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "UC07.gate_passed": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "UC08.gate_passed": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "UC09.gate_passed": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "UC10.gate_passed": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        }
+      },
+      "model_regressions": [],
+      "input_or_environment_failures": [],
+      "model_improvements": [],
+      "prob_shift_116_vs_114today": {
+        "n": 66,
+        "max_abs": 0.32,
+        "mean_abs": 0.0402
+      },
+      "prob_shift_114today_vs_sealed": {
+        "n": 66,
+        "max_abs": 0.07,
+        "mean_abs": 0.0059
+      },
+      "tokens_jev116": 134569,
+      "served_model_check": null,
+      "decision": "migrate_to_jev-1.16.0"
+    },
+    "K317": {
+      "title": "QK-WM semantic sensors & router",
+      "baseline_model": "jev-1.14.0",
+      "candidate_model": "jev-1.16.0",
+      "receipts": {
+        "sealed": "results/quantum_krump_world_model_receipt_20261114.json",
+        "jev114_today": "results/quantum_krump_world_model_receipt_20261114_jev114now.json",
+        "jev116_today": "results/quantum_krump_world_model_receipt_20261114_jev116.json"
+      },
+      "receipt_sha256": {
+        "sealed": "4477f0a40ebcea4f2e69512ffee02e6438d91d5da66dfd48bb198dfcea8732cb",
+        "jev114_today": "4d08adaf41ff9ec562e9309dec4f7920f0bb40fdf9f95584be28e1e535aa4a8f",
+        "jev116_today": "9d093ced9e3ae62149c64d9bb0163081e9c30dd20b00a0d82595303a39c405b7"
+      },
+      "checks_total": 1,
+      "checks_pass": {
+        "sealed": 1,
+        "jev114_today": 1,
+        "jev116_today": 1
+      },
+      "per_check": {
+        "world_model_gate (status VERIFIED)": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        }
+      },
+      "model_regressions": [],
+      "input_or_environment_failures": [],
+      "model_improvements": [],
+      "prob_shift_116_vs_114today": {
+        "n": 82,
+        "max_abs": 0.42,
+        "mean_abs": 0.0571
+      },
+      "prob_shift_114today_vs_sealed": {
+        "n": 82,
+        "max_abs": 0.07,
+        "mean_abs": 0.0097
+      },
+      "tokens_jev116": 18182,
+      "served_model_check": null,
+      "decision": "migrate_to_jev-1.16.0"
+    },
+    "K322": {
+      "title": "SwarmWorld deliberation audit",
+      "baseline_model": "jev-1.14.0",
+      "candidate_model": "jev-1.16.0",
+      "receipts": {
+        "sealed": "results/krump_swarmworld_falsifiable_receipt_20261115.json",
+        "jev114_today": "results/krump_swarmworld_falsifiable_receipt_20261115_jev114now.json",
+        "jev116_today": "results/krump_swarmworld_falsifiable_receipt_20261115_jev116.json"
+      },
+      "receipt_sha256": {
+        "sealed": "50ee13252f7c2173737f65610cbdcd0962e0b59a11df8d9e7e6dbee48b363e2a",
+        "jev114_today": "5eec724330c9ca75740fb7daf3ddc7dd778da9eabfbc6d6d787f5dbdab5a84ca",
+        "jev116_today": "cf56964a88fbc1efd41ed43a7a1f1881298f5c270394c70c9184a13c73c178c6"
+      },
+      "checks_total": 8,
+      "checks_pass": {
+        "sealed": 8,
+        "jev114_today": 8,
+        "jev116_today": 8
+      },
+      "per_check": {
+        "discopy_circuit_replication_verified": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "label_blind_phenotypes_emerged": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "live_jev_companion_noul_calibrated": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "mujoco_g1_portfolio_beats_isolated": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "pure_stigmergy_zero_cross_forks": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "shared_beats_isolated_on_heldout_resilience": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "shared_beats_isolated_on_portfolio_resilience": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "zero_role_prompts_enforced": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        }
+      },
+      "model_regressions": [],
+      "input_or_environment_failures": [],
+      "model_improvements": [],
+      "prob_shift_116_vs_114today": {
+        "n": 50,
+        "max_abs": 0.72,
+        "mean_abs": 0.0644
+      },
+      "prob_shift_114today_vs_sealed": {
+        "n": 50,
+        "max_abs": 0.07,
+        "mean_abs": 0.0088
+      },
+      "tokens_jev116": 27520,
+      "served_model_check": null,
+      "decision": "migrate_to_jev-1.16.0"
+    },
+    "K324": {
+      "title": "Conformal Learner-WM hedged sensors",
+      "baseline_model": "jev-1.14.0",
+      "candidate_model": "jev-1.16.0",
+      "receipts": {
+        "sealed": "results/dual_world_models_counterfactual_conformal_receipt_20261115.json",
+        "jev114_today": "results/dual_world_models_counterfactual_conformal_receipt_20261115_jev114now.json",
+        "jev116_today": "results/dual_world_models_counterfactual_conformal_receipt_20261115_jev116.json"
+      },
+      "receipt_sha256": {
+        "sealed": "cc202f8f1a98be3439c0144d927253ed48124d4076ac9d17141b04464376a8e5",
+        "jev114_today": "325450a256b459f8d579cbc8c40b89d25422b4eb455e064348b2e6dc32cd1de7",
+        "jev116_today": "f0bd9a6da3cbefeeab28f789af842e5be9ae4c0137a1a4a82c94e41b50641be9"
+      },
+      "checks_total": 8,
+      "checks_pass": {
+        "sealed": 8,
+        "jev114_today": 7,
+        "jev116_today": 7
+      },
+      "per_check": {
+        "aci_restores_coverage_above_87pct_at_45pct_mismatch": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "cem_50hz_realtime_budget_under_5ms": {
+          "sealed": true,
+          "jev114_today": false,
+          "jev116_today": false,
+          "attribution": "input_or_environment_change"
+        },
+        "cem_beats_reactive_k318_on_ood_survival_or_mpjpe": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "kraus_arena_100pct_collision_free": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "kraus_arena_beats_noise_blind_on_true_sld_qfi": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "live_jev_hedged_bio_woo_auc_above_095": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "pessimistic_aci_beats_optimistic_pomdp_under_mismatch": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        },
+        "zero_overlap_temporal_and_ood_split": {
+          "sealed": true,
+          "jev114_today": true,
+          "jev116_today": true,
+          "attribution": "stable"
+        }
+      },
+      "model_regressions": [],
+      "input_or_environment_failures": [
+        "cem_50hz_realtime_budget_under_5ms"
+      ],
+      "model_improvements": [],
+      "prob_shift_116_vs_114today": {
+        "n": 233,
+        "max_abs": 0.36,
+        "mean_abs": 0.0364
+      },
+      "prob_shift_114today_vs_sealed": {
+        "n": 233,
+        "max_abs": 0.04,
+        "mean_abs": 0.006
+      },
+      "tokens_jev116": 9656,
+      "served_model_check": null,
+      "decision": "migrate_to_jev-1.16.0"
+    }
+  },
+  "summary": {
+    "migrate": [
+      "K301",
+      "K309",
+      "K316",
+      "K317",
+      "K322",
+      "K324"
+    ],
+    "stay_on_baseline": [],
+    "input_or_environment_findings": {
+      "K309": [
+        "multilingual_all_real_editions_pass"
+      ],
+      "K324": [
+        "cem_50hz_realtime_budget_under_5ms"
+      ]
+    },
+    "tokens_jev116_total": 321633,
+    "est_cost_usd_jev116_at_0.042_per_mtok": 0.01351
+  },
+  "integrity": {
+    "manifests": [
+      {
+        "manifest": "jev116_run_manifest_jev114now_batch2.json",
+        "changed": 0,
+        "deleted": 0,
+        "runs": [
+          [
+            "K316",
+            0
+          ],
+          [
+            "K317",
+            0
+          ],
+          [
+            "K322",
+            0
+          ],
+          [
+            "K324",
+            0
+          ]
+        ]
+      },
+      {
+        "manifest": "jev116_run_manifest_jev116_batch1.json",
+        "changed": 0,
+        "deleted": 0,
+        "runs": [
+          [
+            "K309",
+            0
+          ],
+          [
+            "K301",
+            0
+          ]
+        ]
+      },
+      {
+        "manifest": "jev116_run_manifest_jev116_batch2.json",
+        "changed": 0,
+        "deleted": 0,
+        "runs": [
+          [
+            "K316",
+            1
+          ],
+          [
+            "K317",
+            0
+          ],
+          [
+            "K322",
+            0
+          ],
+          [
+            "K324",
+            0
+          ]
+        ]
+      },
+      {
+        "manifest": "jev116_run_manifest_jev116_batch3_k316.json",
+        "changed": 0,
+        "deleted": 0,
+        "runs": [
+          [
+            "K316",
+            0
+          ]
+        ]
+      }
+    ],
+    "originals_byte_identical": true
+  },
+  "sha256_seal": "9b780d2afa723d8c19a63e1717a6dbca3380a5be9322deb101c5bd3076272505"
+}

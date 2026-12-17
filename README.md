@@ -11,9 +11,9 @@ This `gh-pages` branch serves the static open-access research portal for **Quant
 | Machine-checked theorems | **114/114** zero-`sorry` (`Lean 4.35.0`, `LeanKrump v2.0.0`) |
 | Physical superconducting QPU shots | **538,624** in 190.0 s across 156-qubit IBM Heron r2 (`ibm_fez`, `ibm_kingston`, `ibm_marrakesh`) |
 | Trapped-ion work | Quantinuum `Helios-1E-lite` & Modal `selene_sim` emulation (**0 physical trapped-ion shots**) |
-| Audited benchmark lanes | **48** (JSON receipts in [`receipts/`](receipts/)) |
+| Audited benchmark lanes | **49** (JSON receipts in [`receipts/`](receipts/), including `Lane K339` `TypeSafe Jev 1.16` LTSafe 6-lane replication) |
 | Robotics | `MuJoCo 4.0.1` Unitree G1 digital twin (**0 physical robot trials to date**) |
-| Knowledge graph | `v3.7.0` — 129 nodes, 263 edges |
+| Knowledge graph | `v3.8.0` — 131 nodes, 271 edges |
 
 All quantum-advantage claims follow a referee-calibrated *"Toward …"* framing with Gate G4 classical baselines (`1D MPS/DMRG`, `Selected-CI`, `Parallel-Tempering MCMC`, `Simulated Annealing`) disclosed alongside every result.
 
@@ -21,7 +21,7 @@ All quantum-advantage claims follow a referee-calibrated *"Toward …"* framing 
 
 | Paper | Pages | Focus |
 | :--- | :---: | :--- |
-| [Master Reference Monograph](downloads/quantum-krump-preprint.pdf) | 83 | Full curriculum, proofs and benchmarks. Translated editions: [FR](downloads/quantum-krump-preprint-fr.pdf) · [DE](downloads/quantum-krump-preprint-de.pdf) · [NL](downloads/quantum-krump-preprint-nl.pdf) · [JA](downloads/quantum-krump-preprint-ja.pdf) · [KO](downloads/quantum-krump-preprint-ko.pdf) · [ZH](downloads/quantum-krump-preprint-zh.pdf) · [FIL](downloads/quantum-krump-preprint-fil.pdf) · [HI](downloads/quantum-krump-preprint-hi.pdf) · [TA](downloads/quantum-krump-preprint-ta.pdf) · archival [v1](downloads/quantum-krump-preprint-v1.pdf) |
+| [Master Reference Monograph](downloads/quantum-krump-preprint.pdf) | 84 | Full curriculum, proofs and benchmarks. Translated editions: [FR](downloads/quantum-krump-preprint-fr.pdf) · [DE](downloads/quantum-krump-preprint-de.pdf) · [NL](downloads/quantum-krump-preprint-nl.pdf) · [JA](downloads/quantum-krump-preprint-ja.pdf) · [KO](downloads/quantum-krump-preprint-ko.pdf) · [ZH](downloads/quantum-krump-preprint-zh.pdf) · [FIL](downloads/quantum-krump-preprint-fil.pdf) · [HI](downloads/quantum-krump-preprint-hi.pdf) · [TA](downloads/quantum-krump-preprint-ta.pdf) · archival [v1](downloads/quantum-krump-preprint-v1.pdf) |
 | [Global Dance Quantum Advantage](downloads/dance-quantum-advantage-paper.pdf) | 24 | Zero-cue ensemble coordination, certified chance, logical QED break-even, one-shot motif learning. 1-page briefs: [EN](downloads/dance-quantum-advantage-executive-summary.pdf) · [FR](downloads/dance-quantum-advantage-executive-summary-fr.pdf) |
 | [Toward Physical AI Quantum Advantage](downloads/physical-ai-quantum-advantage-paper.pdf) | 21 | Benesh symbolic safety firewall, `[[6,4,2]]` 4-humanoid QED, 3-axis OPM-MMG sensing, beyond-FCI 56-qubit dual-materials SQD. [1-page brief](downloads/physical-ai-quantum-advantage-executive-summary.pdf) |
 | [Functorial Krump](downloads/categorical-krump-choreography-paper.pdf) | 28 | Dagger-compact Frobenius calculus for multi-track choreography |
@@ -34,12 +34,12 @@ All quantum-advantage claims follow a referee-calibrated *"Toward …"* framing 
 - 3D Bloch Kinesphere simulator with Krump gate presets (`STOMP · H`, `JAB · X`, `CHEST POP · Z`, `ARM SWING · Rx(π/2)`).
 - Laban Effort × Krump × Quantum mapper and 5-line Benesh stave viewer.
 - In-panel PDF reader for every paper, with 10-language monograph selector and BibTeX export.
-- 24 interactive ECharts benchmark figures (`Fig. WM-1` to `Fig. WM-24`) with high-resolution PNG zoom.
-- Interactive knowledge-graph explorer (`v3.7.0`).
+- 25 interactive ECharts benchmark figures (`Fig. WM-1` to `Fig. WM-25`) with high-resolution PNG zoom.
+- Interactive knowledge-graph explorer (`v3.8.0`).
 
 ## Provenance Receipts ([`receipts/`](receipts/))
 
-Timestamped JSON receipts for the benchmark lanes (`K301`–`K338`, most SHA-256 sealed), including IBM Heron r2 job IDs, Quantinuum Nexus job IDs, `Lean 4` verification, `PySCF`, and `MuJoCo` runs.
+Timestamped JSON receipts for the benchmark lanes (`K301`–`K339`, most SHA-256 sealed), including IBM Heron r2 job IDs, Quantinuum Nexus job IDs, `Lean 4` verification, `PySCF`, `MuJoCo`, and `TypeSafe Jev 1.16` LTSafe replication runs.
 
 ## Citation
 

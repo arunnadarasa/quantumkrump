@@ -9,8 +9,8 @@
   },
   "metadata": {
     "name": "Quantum Krump Universal Knowledge Graph",
-    "version": "3.7.0",
-    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology across four global dance pillars (Classical Ballet, Cunningham/Forsythe Contemporary, Bharatanatyam Korvai-Tihai, and Krump Session), anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (114/114 zero-sorry theorems across 16 modules), live three-cryostat 156-qubit IBM Heron r2 physical superconducting QPU validation, Global Dance Quantum Advantage & Toward Physical AI Quantum Advantage (ibm_fez, ibm_kingston & ibm_marrakesh: 538,624 physical shots in 190.0s across Lanes K329, K332, K335, K336, K337 & K338 via Qiskit/skills, Dyson 5,127-prototype search, 96.34% +111.5-sigma Mermin-Peres, 105x 151q depth-3 graph-state win, 85.54% 5-hop if_else stadium relay, 102q/106q 13-hexagon loop verification, 144,806 NIST-verified raw Toeplitz certified random bits for Cunningham 64-hexagram scores & anti-rigging 16-dancer battle brackets, 96/96 zero-SWAP [[4,2,2]] & [[6,4,2]] Iceberg QED raw break-even at Lambda_raw = 2.68x-32.95x, 96q Choi-Bell 100% 1-shot 48-dancer motif learning vs 2^48 single-copy wall, 47/48 mirror-folded 8q-16q W_2/M_2 magic patches, 2-round 1D adaptive CHSH & +98.4-sigma 2q sequential Peres-Mermin memory compression, and 5-line Benesh BMN2G1 Physical AI symbolic firewall: Gate G4 low-level torque null audit, 60/60 zero-SWAP [[6,4,2]] 4x Unitree G1 116-DoF 0/24-collision ensemble coordination, 48/48 2q Bell-MMG & 36/36 3-axis 4q second-order DFS PhysioNet/Zenodo human OPM-MMG gradiometers -> 0/18 MuJoCo 3D orthogonal ALERT breaches, and zero-confounding 16q Li(mu-O)2Co & beyond-exact-FCI 56q CAS(28e,28o) 1.61e15-determinant Li3NiCoO4 NMC + Fe2NiB2 88.5C QDD magnet Dual-Materials PySCF SQD -> 0.064 N*m Contact-UAN), Google DeepMind Antigravity provenance-verified literature curation & two-tier citation/claim auditing, Quantinuum Platform v26.2 multi-stack closure at 0.00 HQC (Helios-1E-lite 5q flagged DFS-4 92.6x gradient-drift cut, H2-Emulator, H2-1LE, SelenePlus, AerUnitary + serverless Modal eu-west selene_sim 0.3.8 & Tierkreis 3.2.0 DAG, Lanes K334 & K338), live Moth cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot-v3 Physical AI humanoid control, Platonic-KRWM zero-pair bilingual English/French telemetry & 5-line Benesh reasoning (arXiv:2611.41696v1, Lane K333), Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production.",
+    "version": "3.8.0",
+    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology across four global dance pillars (Classical Ballet, Cunningham/Forsythe Contemporary, Bharatanatyam Korvai-Tihai, and Krump Session), anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (114/114 zero-sorry theorems across 16 modules), live three-cryostat 156-qubit IBM Heron r2 physical superconducting QPU validation, Global Dance Quantum Advantage & Toward Physical AI Quantum Advantage (ibm_fez, ibm_kingston & ibm_marrakesh: 538,624 physical shots in 190.0s across Lanes K329, K332, K335, K336, K337 & K338 via Qiskit/skills, Dyson 5,127-prototype search, 96.34% +111.5-sigma Mermin-Peres, 105x 151q depth-3 graph-state win, 85.54% 5-hop if_else stadium relay, 102q/106q 13-hexagon loop verification, 144,806 NIST-verified raw Toeplitz certified random bits for Cunningham 64-hexagram scores & anti-rigging 16-dancer battle brackets, 96/96 zero-SWAP [[4,2,2]] & [[6,4,2]] Iceberg QED raw break-even at Lambda_raw = 2.68x-32.95x, 96q Choi-Bell 100% 1-shot 48-dancer motif learning vs 2^48 single-copy wall, 47/48 mirror-folded 8q-16q W_2/M_2 magic patches, 2-round 1D adaptive CHSH & +98.4-sigma 2q sequential Peres-Mermin memory compression, and 5-line Benesh BMN2G1 Physical AI symbolic firewall: Gate G4 low-level torque null audit, 60/60 zero-SWAP [[6,4,2]] 4x Unitree G1 116-DoF 0/24-collision ensemble coordination, 48/48 2q Bell-MMG & 36/36 3-axis 4q second-order DFS PhysioNet/Zenodo human OPM-MMG gradiometers -> 0/18 MuJoCo 3D orthogonal ALERT breaches, and zero-confounding 16q Li(mu-O)2Co & beyond-exact-FCI 56q CAS(28e,28o) 1.61e15-determinant Li3NiCoO4 NMC + Fe2NiB2 88.5C QDD magnet Dual-Materials PySCF SQD -> 0.064 N*m Contact-UAN), TypeSafe Jev 1.16 LTSafe 6-lane System One version replication (Lane K339: 321,633 tokens, 0 model regressions across K301, K309, K316, K317, K322 & K324, 6/6 defaults migrated to pinned jev-1.16.0 with sealed jev-1.13.0/jev-1.14.0 receipts byte-identical), Google DeepMind Antigravity provenance-verified literature curation & two-tier citation/claim auditing, Quantinuum Platform v26.2 multi-stack closure at 0.00 HQC (Helios-1E-lite 5q flagged DFS-4 92.6x gradient-drift cut, H2-Emulator, H2-1LE, SelenePlus, AerUnitary + serverless Modal eu-west selene_sim 0.3.8 & Tierkreis 3.2.0 DAG, Lanes K334 & K338), live Moth cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot-v3 Physical AI humanoid control, Platonic-KRWM zero-pair bilingual English/French telemetry & 5-line Benesh reasoning (arXiv:2611.41696v1, Lane K333), Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production.",
     "author": "Arun Nadarasa & Dakota Simao (Twin Bad Liks / Jr Outrage)",
     "federation": "Angels of Krump Movement Federation",
     "acknowledgment": "This work was supported in part by complimentary access to Google Antigravity and Gemini 4 Argon to accelerate scientific workflows.",
@@ -18,8 +18,8 @@
     "license": "CC-BY-4.0 / Apache-2.0",
     "repository": "https://arunnadarasa.github.io/quantumkrump/",
     "stats": {
-      "nodes_count": 129,
-      "edges_count": 263,
+      "nodes_count": 131,
+      "edges_count": 271,
       "domains_count": 10
     }
   },
@@ -66,7 +66,7 @@
     },
     "epistemic_governance": {
       "name": "Epistemic Governance & Auditing",
-      "description": "TypeSafe Jev 1.14 closed-loop audits, classical floors, bounded analogies, hardware honesty, G_PhysicalAI, and G_Rhyme.",
+      "description": "TypeSafe Jev 1.13, 1.14 & 1.16 LTSafe System One closed-loop audits & 6-lane version replication (Lane K339), classical floors, bounded analogies, hardware honesty, G_PhysicalAI, and G_Rhyme.",
       "color": "#6366f1"
     },
     "empirical_pedagogy": {
@@ -718,11 +718,11 @@
     },
     {
       "id": "node_gov_typesafe_jev",
-      "name": "TypeSafe Jev 1.14 Claim-Verification Checklist",
+      "name": "TypeSafe Jev 1.13 Claim-Verification Checklist (Lane K301)",
       "domain": "epistemic_governance",
       "category": "Schema-Constrained Prose Audit",
-      "formula": "\\text{Model: } \\texttt{jev-1.14.0} \\; (\\text{Internal Claim-Bounding Checklist, Non-Peer-Review})",
-      "description": "Automated schema-constrained prose audit verifying classical floor disclosure, emulator-vs-QPU honesty, and metaphor bounding across manuscript drafts without claiming independent scientific peer review.",
+      "formula": "\\text{Model: } \\texttt{jev-1.13.0} \\; (\\text{Resolved via } \\texttt{jev-latest}\\text{, 15 Oct 2026})",
+      "description": "Automated schema-constrained prose audit (served by jev-1.13.0 via jev-latest on 15 Oct 2026; replicated on jev-1.14.0 and LTSafe jev-1.16.0 in Lane K339) verifying classical floor disclosure, emulator-vs-QPU honesty, and metaphor bounding across manuscript drafts without claiming independent scientific peer review.",
       "x": 286.2,
       "y": 351.2
     },
@@ -1002,7 +1002,7 @@
       "domain": "stage_optimization",
       "category": "World Model",
       "formula": "u_{t:t+H}^* = \\arg\\max \\sum_{h=1}^{4} \\gamma^{h-1} U_{\\text{goal}}(\\hat{s}_{t+h}), \\; \\text{collisions} = 0",
-      "description": "4-bar categorical Session lookahead world model pairing calibrated jev-1.14.0 call-out routing (100% option-order invariant) with DisCoPy unitary diagrams and OpenJij QUBO collision-free stage paths (mean QFI F_Q = 11.0, peak 36.0; 56.23 us CPU floor).",
+      "description": "4-bar categorical Session lookahead world model pairing calibrated jev-1.14.0 call-out routing (100% option-order invariant) with DisCoPy unitary diagrams and OpenJij QUBO collision-free stage paths (mean QFI F_Q = 11.0, peak 36.0; 56.23 us CPU floor). Replicated on pinned jev-1.16.0 LTSafe in Lane K339 (1/1 gate PASS, 0 regressions).",
       "x": 707.4,
       "y": 623.0
     },
@@ -1012,7 +1012,7 @@
       "domain": "empirical_pedagogy",
       "category": "World Model",
       "formula": "b_{t+1}(c) \\propto P(o_t \\mid c, d_t)\\,\\mathcal{T}(b_t, d_t), \\; \\text{AUROC} = 0.9245",
-      "description": "Bayesian 4-concept QISCIT classroom belief POMDP using jev-1.14.0 misconception sensors and Companion Noul Bio-Woo abstention; lifts simulated weakest-concept mastery floor by +18.97 pp over a fixed linear syllabus (synthetic cohort; N = 0 human RCT subjects).",
+      "description": "Bayesian 4-concept QISCIT classroom belief POMDP using jev-1.14.0 misconception sensors and Companion Noul Bio-Woo abstention; lifts simulated weakest-concept mastery floor by +18.97 pp over a fixed linear syllabus (synthetic cohort; N = 0 human RCT subjects). Replicated on pinned jev-1.16.0 LTSafe in Lane K339 (1/1 gate PASS, 0 regressions).",
       "x": 347.1,
       "y": 242.9
     },
@@ -1038,11 +1038,11 @@
     },
     {
       "id": "node_jev_advantage_suite",
-      "name": "Jev 1.14 4-Horizon Advantage Suite",
+      "name": "Jev 1.14 / 1.16 LTSafe 4-Horizon Advantage Suite (Lanes K309 & K316)",
       "domain": "epistemic_governance",
       "category": "System One Control",
       "formula": "10/10\\text{ gates PASS}: -64.6\\%\\text{ 2Q gates}, \\; 1.78\\times\\text{ noisy } F, \\; r = +0.985",
-      "description": "Ten audited TypeSafe jev-1.14.0 System One architectures spanning pedagogical diagnostics, Session routing, symmetry-aware 2Q gate compression, and Companion Noul epistemic demarcation.",
+      "description": "Ten audited TypeSafe jev-1.14.0 System One architectures spanning pedagogical diagnostics, Session routing, symmetry-aware 2Q gate compression, and Companion Noul epistemic demarcation. Replicated in Lane K339 on pinned jev-1.16.0 LTSafe (0 model regressions: 10/10 UC01..UC10 PASS in K316, 100% forward/reverse claim Choice accuracy & Brier 0.0006 in K309; default migrated to jev-1.16.0).",
       "x": 171.2,
       "y": 397.7
     },
@@ -1092,7 +1092,7 @@
       "domain": "stage_optimization",
       "category": "Falsifiable Collective Intelligence",
       "formula": "\\bar{R}_{\\text{Full/NoComm}} = 0.655\\text{--}0.679 \\gg \\bar{R}_{\\text{BestOf48}} = 0.180\\;(3.77\\times), \\; Q_{\\max}^{\\text{BestOf48}} = 0.793",
-      "description": "Zero-hype falsifiable implementation of Pal, Wang, & Buehler (arXiv:2608.26081) across a 12x12 4-biome Session studio arena (0 role prompts, 100% condition-blind policy, live jev-1.14.0 24-state audit at 100% accuracy & 100% order invariance, Git-style SHA-256 SessionControllerAST Merkle lineage up to depth 23.5). Demonstrates 3.64x-3.77x agent-free held-out resilience over matched Best-of-N isolated search alongside candid single-peak parity (0.7925 vs 0.8156), N=96 pure-stigmergy crowding degradation (0.544 -> 0.364), +94.27 pp post-hoc builder/caretaker shift, 97.78%-100% physical-observation first reuse, 99.87%-100% BH-FDR knockout survival, and cross-substrate verification in 200 Hz MuJoCo 4.0.1 G1 QDD physics and DisCoPy 4-qubit Kraus circuits.",
+      "description": "Zero-hype falsifiable implementation of Pal, Wang, & Buehler (arXiv:2608.26081) across a 12x12 4-biome Session studio arena (0 role prompts, 100% condition-blind policy, live jev-1.14.0 24-state audit at 100% accuracy & 100% order invariance, Git-style SHA-256 SessionControllerAST Merkle lineage up to depth 23.5). Demonstrates 3.64x-3.77x agent-free held-out resilience over matched Best-of-N isolated search alongside candid single-peak parity (0.7925 vs 0.8156), N=96 pure-stigmergy crowding degradation (0.544 -> 0.364), +94.27 pp post-hoc builder/caretaker shift, 97.78%-100% physical-observation first reuse, 99.87%-100% BH-FDR knockout survival, and cross-substrate verification in 200 Hz MuJoCo 4.0.1 G1 QDD physics and DisCoPy 4-qubit Kraus circuits. Replicated on pinned jev-1.16.0 LTSafe in Lane K339 (8/8 gates PASS, 100% routing & order invariance, Companion Noul Brier improved 2.88x from 0.0276 to 0.0096, p50 = 153.6 ms).",
       "x": 598.0,
       "y": 658.0
     },
@@ -1122,7 +1122,7 @@
       "domain": "empirical_pedagogy",
       "category": "Distribution-Free & Open-System World Models",
       "formula": "\\text{Cov}_{\\text{ACI}}(45\\%) = 88.67\\%, \\; F_Q^{\\text{SLD}} = 3.88\\;(29.1\\times), \\; E_{\\mathcal{N}} = 1.964\\text{ ebits}",
-      "description": "Second-generation Quantum Krump World Model pairing online Adaptive Conformal Inference (ACI) over live jev-1.14.0 studio utterance sensors (16 live API calls, 100% validity gating, 1.000 Bio-Woo ROC-AUC; maintaining 88.67% coverage under 45% non-stationary learner mismatch vs 3.83% Bayesian and lifting weakest-concept floor +22.3% to 0.3734; N=0 human RCT subjects) with exact 64x64 CPTP Kraus density-matrix Session lookahead (3.8794 true mixed-state SLD-QFI, 29.1x over noise-blind unitary GHZ collapse at 0.1332; 1.9638 ebits partner Logarithmic Negativity; 100% OpenJij collision-free routing).",
+      "description": "Second-generation Quantum Krump World Model pairing online Adaptive Conformal Inference (ACI) over live jev-1.14.0 studio utterance sensors (16 live API calls, 100% validity gating, 1.000 Bio-Woo ROC-AUC; maintaining 88.67% coverage under 45% non-stationary learner mismatch vs 3.83% Bayesian and lifting weakest-concept floor +22.3% to 0.3734; N=0 human RCT subjects) with exact 64x64 CPTP Kraus density-matrix Session lookahead (3.8794 true mixed-state SLD-QFI, 29.1x over noise-blind unitary GHZ collapse at 0.1332; 1.9638 ebits partner Logarithmic Negativity; 100% OpenJij collision-free routing). Replicated on pinned jev-1.16.0 LTSafe in Lane K339 (0 model regressions across all hedged Bio-Woo & ACI checks; mean |Delta p| = 0.0364).",
       "x": 312.0,
       "y": 212.0
     },
@@ -1365,6 +1365,26 @@
       "description": "LeanKrump/BeyondFCILogicalPhysAI.lean (Theorems 107-114, advancing LeanKrump v2.0.0 to 114/114 zero-sorry, zero-native_decide Lean 4.35.0 theorems across 16 files, 5,164 LOC, SHA-256 9f08470aee46c004...): kernel-proves (107) [[6,4,2]] half-hexagon 100% single-fault detection & 15p^2 < 4pS-6p^2 quadratic clash suppression; (108) C(4,2)=6-pair 4-humanoid diamond ensemble CBF forward invariance; (109) universal [CommRing R] degree-8 polynomial simultaneous uniform-field AND linear-spatial-gradient invariance of 4q second-order DFS |0110>+|1001> with 4*delta curvature amplification vs 2q Bell dimer linear-gradient washout; (110) 3-axis DFS vector intent orthogonal ALERT escape Euclidean clearance gain over 1D backward retraction; (111) constructive O(n^2) DP proof of binomDP(28,14)^2 = 1,609,341,595,560,000 > 1.6e15 beyond-FCI determinants & Hermitian quadratic-form symmetry; (112) coupled 13S Nernst bus sag + 88.5C QDD Kt(T) thermal derating torque deficit; (113) 5q mid-circuit flag-ancilla 100% weight-2 CNOT hook-fault detection for logical DFS-MMG; and (114) deterministic NHS DCB0129 / ISO 13482 physical deployment blocking while HAZ-PHYSAI-01..03 remain OPEN.",
       "x": 932.0,
       "y": 516.0
+    },
+    {
+      "id": "node_typesafe_jev_1_16_ltsafe",
+      "name": "TypeSafe Jev 1.16 LTSafe System One Model (jev-1.16.0)",
+      "domain": "epistemic_governance",
+      "category": "LTSafe Calibrated Decision Model",
+      "formula": "\\texttt{jev-1.16.0}\\;(\\text{24-Month LTSafe Guarantee},\\; \\ge 12\\text{-Month Retirement Notice})",
+      "description": "TypeSafe's first long-term-support (LTSafe) System One model released 16 December 2026 with a guaranteed 24-month lifespan through at least 16 December 2028. Explicitly pinned across all Quantum Krump System One benchmarks (avoiding the jev-latest alias lag on jev-1.14.0) with verified TLS TypeSafeClient transport and per-response served-model logging.",
+      "x": 218.0,
+      "y": 358.0
+    },
+    {
+      "id": "node_jev116_version_replication_k339",
+      "name": "Jev 1.14 -> 1.16 LTSafe 6-Lane Version Replication (Lane K339)",
+      "domain": "epistemic_governance",
+      "category": "Dual-Version Replication & Drift Attribution",
+      "formula": "6/6\\text{ lanes migrated},\\; 0\\text{ model regressions},\\; |\\Delta p|_{\\text{mean}}\\in[0.036,0.165],\\; 321{,}633\\text{ tok}",
+      "description": "Dual-version replication benchmark (Lane K339, results/jev116_version_replication_k339_receipt_20261217.json, SHA-256 9b780d2afa723d8c...) re-executing all six live System One lanes (K301, K309, K316, K317, K322, K324) on pinned jev-1.16.0 alongside a same-day jev-1.14.0 control on identical inputs while keeping all 238 pre-existing sealed receipts and figures 100% byte-identical. Certifies 0 model regressions (migrating 6/6 default pins to jev-1.16.0 without threshold re-tuning), separates two non-model findings occurring on both versions today (K309 live-manuscript addition of Dance/Physical-AI quantum-advantage chapters; K324 Jev-free KR-WM-CEM shared-CPU latency 5.50/5.94 ms vs 3.69 ms sealed), and corrects the historical K301/DisCoPy audit provenance label from jev-1.14.0 to jev-1.13.0.",
+      "x": 254.0,
+      "y": 382.0
     }
   ],
   "edges": [
@@ -3203,6 +3223,62 @@
       "target": "node_lean4_ckrump",
       "relation": "advances_leankrump_v2_0_0_to_114_of_114_zero_sorry_theorems",
       "weight": 0.99
+    },
+    {
+      "id": "edge_k339_benchmarks_jev116_ltsafe",
+      "source": "node_jev116_version_replication_k339",
+      "target": "node_typesafe_jev_1_16_ltsafe",
+      "relation": "validates_pinned_ltsafe_upgrade_across_6_lanes_on",
+      "weight": 0.99
+    },
+    {
+      "id": "edge_k339_replicates_k301",
+      "source": "node_jev116_version_replication_k339",
+      "target": "node_gov_typesafe_jev",
+      "relation": "corrects_jev113_label_and_replicates_descriptive_audit",
+      "weight": 0.96
+    },
+    {
+      "id": "edge_k339_replicates_k309_k316",
+      "source": "node_jev116_version_replication_k339",
+      "target": "node_jev_advantage_suite",
+      "relation": "certifies_zero_model_regressions_on_k309_and_10_of_10_k316",
+      "weight": 0.99
+    },
+    {
+      "id": "edge_k339_replicates_k317_arena",
+      "source": "node_jev116_version_replication_k339",
+      "target": "node_qkwm_arena",
+      "relation": "replicates_100pct_order_invariant_session_callout_routing",
+      "weight": 0.98
+    },
+    {
+      "id": "edge_k339_replicates_k317_learner",
+      "source": "node_jev116_version_replication_k339",
+      "target": "node_qkwm_learner",
+      "relation": "replicates_calibrated_qiscit_misconception_sensors",
+      "weight": 0.98
+    },
+    {
+      "id": "edge_k339_replicates_k322_swarmworld",
+      "source": "node_jev116_version_replication_k339",
+      "target": "node_krump_swarmworld_falsifiable",
+      "relation": "replicates_8_of_8_unassigned_deliberation_gates_at_brier_00096",
+      "weight": 0.99
+    },
+    {
+      "id": "edge_k339_replicates_k324_qkwmv2",
+      "source": "node_jev116_version_replication_k339",
+      "target": "node_qkwm_v2_conformal_kraus",
+      "relation": "replicates_hedged_biowoo_and_conformal_aci_sensors_without_retuning",
+      "weight": 0.99
+    },
+    {
+      "id": "edge_jev116_complements_k330_deepmind_lit",
+      "source": "node_typesafe_jev_1_16_ltsafe",
+      "target": "node_deepmind_lit_citation_audit",
+      "relation": "pairs_internal_system_one_hygiene_with_external_pdf_provenance",
+      "weight": 0.95
     }
   ]
 }
