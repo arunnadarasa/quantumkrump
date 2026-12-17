@@ -8,7 +8,7 @@
 
 | Paper | Pages | PDF |
 | :--- | :---: | :--- |
-| Quantum Krump: Master Reference Monograph (10 languages) | 83 | [EN](https://arunnadarasa.github.io/quantumkrump/downloads/quantum-krump-preprint.pdf) |
+| Quantum Krump: Master Reference Monograph (10 languages) | 84 | [EN](https://arunnadarasa.github.io/quantumkrump/downloads/quantum-krump-preprint.pdf) |
 | Global Dance Quantum Advantage (+ EN/FR 1-page briefs) | 24 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/dance-quantum-advantage-paper.pdf) |
 | Toward Physical AI Quantum Advantage (+ 1-page brief) | 21 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/physical-ai-quantum-advantage-paper.pdf) |
 | Functorial Krump: Applied Category Theory | 28 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/categorical-krump-choreography-paper.pdf) |
