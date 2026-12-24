@@ -12,7 +12,7 @@
 | Global Dance Quantum Advantage (+ EN/FR 1-page briefs) | 24 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/dance-quantum-advantage-paper.pdf) |
 | Toward Physical AI Quantum Advantage (+ 1-page brief) | 21 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/physical-ai-quantum-advantage-paper.pdf) |
 | Functorial Krump: Applied Category Theory | 28 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/categorical-krump-choreography-paper.pdf) |
-| KrumpRobot: Humanoid Physical AI (zero quantum circuits) | 37 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/krumprobot-physical-ai-paper.pdf) |
+| KrumpRobot: Humanoid Physical AI (zero quantum circuits) | 41 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/krumprobot-physical-ai-paper.pdf) |
 | Embodied Quantum Pedagogy | 18 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/quantum-krump-pedagogy-paper.pdf) |
 | Krump SwarmWorld: Collective Intelligence | 15 | [PDF](https://arunnadarasa.github.io/quantumkrump/downloads/krump-swarmworld-paper.pdf) |
 
