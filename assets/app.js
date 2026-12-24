@@ -201,7 +201,7 @@ const BIBTEX = {
   author  = {Nadarasa, Arun and Simao, Dakota},
   year    = {2026},
   month   = {December},
-  note    = {84-page Master Reference Monograph in 10 languages; Lean 4.35.0 (114/114 zero-sorry), 538,624 Live 156q IBM Heron r2 Physical QPU Shots (190.0 s across 49 lanes), Global Dance Quantum Advantage, Toward Physical AI Quantum Advantage, TypeSafe Jev 1.16 LTSafe 6-Lane Version Replication (Lane K339), Quantinuum Platform v26.2 \\& Modal Selene, Quantum Picturalism \\& QCM/Actias Trilogy, 5-Line Benesh Movement Notation (BMN), 13 Live Moth API \\& Tessa Lattice Jobs, HiGHS MILP \\& (w, k_T) Classical Ceiling, Krump SwarmWorld, QK-WM-v2, KrumpRobot-v3, and Platonic-KRWM},
+  note    = {84-page Master Reference Monograph in 10 languages; Lean 4.35.0 (114/114 zero-sorry), 538,624 Live 156q IBM Heron r2 Physical QPU Shots (190.0 s across 50 lanes), Global Dance Quantum Advantage, Toward Physical AI Quantum Advantage, TypeSafe Jev 1.16 LTSafe 6-Lane Version Replication (Lane K339), Quantinuum Platform v26.2 \\& Modal Selene, Quantum Picturalism \\& QCM/Actias Trilogy, 5-Line Benesh Movement Notation (BMN), 13 Live Moth API \\& Tessa Lattice Jobs, HiGHS MILP \\& (w, k_T) Classical Ceiling, Krump SwarmWorld, QK-WM-v2, KrumpRobot-v3, Platonic-KRWM, and INTACT-KRWM / INTACT-Zero (Lane K340)},
   url     = {https://arunnadarasa.github.io/quantumkrump/downloads/quantum-krump-preprint.pdf}
 }`,
   physai_quantum: `@article{nadarasa2026physaiquantumpaper,
@@ -249,7 +249,7 @@ const BIBTEX = {
   author  = {Nadarasa, Arun},
   year    = {2026},
   month   = {December},
-  note    = {37-page Standalone Physical AI \\& Humanoid Robotics Preprint (Platonic-KRWM Zero-Pair Bilingual Telemetry Reasoning, KrumpAhead-CFM Streaming Audio, 5-Group Expressive Gating, Contact-UAN 48V Bus-Sag Replay, ALERT/VAPS Safety, Pose2BMN/BMN2G1 Stave Compiler, Split-Chain CBF-QP \\& KR-WM-CEM)},
+  note    = {41-page Standalone Physical AI \\& Humanoid Robotics Preprint (INTACT-KRWM \\& INTACT-Zero Search-Free/Micro-Guarded World-Model Control \\& Uncut 5-Primitive Recovery, Platonic-KRWM Zero-Pair Bilingual Telemetry Reasoning, KrumpAhead-CFM Streaming Audio, 5-Group Expressive Gating, Contact-UAN 48V Bus-Sag Replay, ALERT/VAPS Safety, Pose2BMN/BMN2G1 Stave Compiler, Split-Chain CBF-QP \\& KR-WM-CEM)},
   url     = {https://arunnadarasa.github.io/quantumkrump/downloads/krumprobot-physical-ai-paper.pdf}
 }`
 };
@@ -456,7 +456,9 @@ const PAPER_DOCS = {
       { label: "p.20 KrumpFlow & QDD Plant", page: 20 },
       { label: "p.23 CBF-QP & BMN2G1", page: 23 },
       { label: "p.27 KrumpAhead · UAN · VAPS", page: 27 },
-      { label: "p.30 WebGL & Roadmap", page: 30 },
+      { label: "p.30 Platonic-KRWM (K333)", page: 30 },
+      { label: "p.32 INTACT-KRWM · Zero (K340)", page: 32 },
+      { label: "p.34 WebGL & Roadmap", page: 34 },
       { label: "Refs & End", page: -1 }
     ]
   },

@@ -9,8 +9,8 @@
   },
   "metadata": {
     "name": "Quantum Krump Universal Knowledge Graph",
-    "version": "3.8.0",
-    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology across four global dance pillars (Classical Ballet, Cunningham/Forsythe Contemporary, Bharatanatyam Korvai-Tihai, and Krump Session), anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (114/114 zero-sorry theorems across 16 modules), live three-cryostat 156-qubit IBM Heron r2 physical superconducting QPU validation, Global Dance Quantum Advantage & Toward Physical AI Quantum Advantage (ibm_fez, ibm_kingston & ibm_marrakesh: 538,624 physical shots in 190.0s across Lanes K329, K332, K335, K336, K337 & K338 via Qiskit/skills, Dyson 5,127-prototype search, 96.34% +111.5-sigma Mermin-Peres, 105x 151q depth-3 graph-state win, 85.54% 5-hop if_else stadium relay, 102q/106q 13-hexagon loop verification, 144,806 NIST-verified raw Toeplitz certified random bits for Cunningham 64-hexagram scores & anti-rigging 16-dancer battle brackets, 96/96 zero-SWAP [[4,2,2]] & [[6,4,2]] Iceberg QED raw break-even at Lambda_raw = 2.68x-32.95x, 96q Choi-Bell 100% 1-shot 48-dancer motif learning vs 2^48 single-copy wall, 47/48 mirror-folded 8q-16q W_2/M_2 magic patches, 2-round 1D adaptive CHSH & +98.4-sigma 2q sequential Peres-Mermin memory compression, and 5-line Benesh BMN2G1 Physical AI symbolic firewall: Gate G4 low-level torque null audit, 60/60 zero-SWAP [[6,4,2]] 4x Unitree G1 116-DoF 0/24-collision ensemble coordination, 48/48 2q Bell-MMG & 36/36 3-axis 4q second-order DFS PhysioNet/Zenodo human OPM-MMG gradiometers -> 0/18 MuJoCo 3D orthogonal ALERT breaches, and zero-confounding 16q Li(mu-O)2Co & beyond-exact-FCI 56q CAS(28e,28o) 1.61e15-determinant Li3NiCoO4 NMC + Fe2NiB2 88.5C QDD magnet Dual-Materials PySCF SQD -> 0.064 N*m Contact-UAN), TypeSafe Jev 1.16 LTSafe 6-lane System One version replication (Lane K339: 321,633 tokens, 0 model regressions across K301, K309, K316, K317, K322 & K324, 6/6 defaults migrated to pinned jev-1.16.0 with sealed jev-1.13.0/jev-1.14.0 receipts byte-identical), Google DeepMind Antigravity provenance-verified literature curation & two-tier citation/claim auditing, Quantinuum Platform v26.2 multi-stack closure at 0.00 HQC (Helios-1E-lite 5q flagged DFS-4 92.6x gradient-drift cut, H2-Emulator, H2-1LE, SelenePlus, AerUnitary + serverless Modal eu-west selene_sim 0.3.8 & Tierkreis 3.2.0 DAG, Lanes K334 & K338), live Moth cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot-v3 Physical AI humanoid control, Platonic-KRWM zero-pair bilingual English/French telemetry & 5-line Benesh reasoning (arXiv:2611.41696v1, Lane K333), Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production.",
+    "version": "3.9.0",
+    "description": "Multi-domain interconnected knowledge graph unifying Laban Movement Analysis, 5-line Benesh Movement Notation (BMN) stave choreology across four global dance pillars (Classical Ballet, Cunningham/Forsythe Contemporary, Bharatanatyam Korvai-Tihai, and Krump Session), anatomical Bloch kinesphere biomechanics, DisCoPy applied category theory, Lean 4.35.0 machine-checked formal proofs (114/114 zero-sorry theorems across 16 modules), live three-cryostat 156-qubit IBM Heron r2 physical superconducting QPU validation, Global Dance Quantum Advantage & Toward Physical AI Quantum Advantage (ibm_fez, ibm_kingston & ibm_marrakesh: 538,624 physical shots in 190.0s across Lanes K329, K332, K335, K336, K337 & K338 via Qiskit/skills, Dyson 5,127-prototype search, 96.34% +111.5-sigma Mermin-Peres, 105x 151q depth-3 graph-state win, 85.54% 5-hop if_else stadium relay, 102q/106q 13-hexagon loop verification, 144,806 NIST-verified raw Toeplitz certified random bits for Cunningham 64-hexagram scores & anti-rigging 16-dancer battle brackets, 96/96 zero-SWAP [[4,2,2]] & [[6,4,2]] Iceberg QED raw break-even at Lambda_raw = 2.68x-32.95x, 96q Choi-Bell 100% 1-shot 48-dancer motif learning vs 2^48 single-copy wall, 47/48 mirror-folded 8q-16q W_2/M_2 magic patches, 2-round 1D adaptive CHSH & +98.4-sigma 2q sequential Peres-Mermin memory compression, and 5-line Benesh BMN2G1 Physical AI symbolic firewall: Gate G4 low-level torque null audit, 60/60 zero-SWAP [[6,4,2]] 4x Unitree G1 116-DoF 0/24-collision ensemble coordination, 48/48 2q Bell-MMG & 36/36 3-axis 4q second-order DFS PhysioNet/Zenodo human OPM-MMG gradiometers -> 0/18 MuJoCo 3D orthogonal ALERT breaches, and zero-confounding 16q Li(mu-O)2Co & beyond-exact-FCI 56q CAS(28e,28o) 1.61e15-determinant Li3NiCoO4 NMC + Fe2NiB2 88.5C QDD magnet Dual-Materials PySCF SQD -> 0.064 N*m Contact-UAN), TypeSafe Jev 1.16 LTSafe 6-lane System One version replication (Lane K339: 321,633 tokens, 0 model regressions across K301, K309, K316, K317, K322 & K324, 6/6 defaults migrated to pinned jev-1.16.0 with sealed jev-1.13.0/jev-1.14.0 receipts byte-identical), Google DeepMind Antigravity provenance-verified literature curation & two-tier citation/claim auditing, Quantinuum Platform v26.2 multi-stack closure at 0.00 HQC (Helios-1E-lite 5q flagged DFS-4 92.6x gradient-drift cut, H2-Emulator, H2-1LE, SelenePlus, AerUnitary + serverless Modal eu-west selene_sim 0.3.8 & Tierkreis 3.2.0 DAG, Lanes K334 & K338), live Moth cloud API execution & Tessa checkerboard lattice encoding (arXiv:2611.18440v1), Rosenberg-quadratized QUBO & HiGHS MILP / (w, k_T) classical complexity ceilings, falsifiable Krump SwarmWorld collective intelligence (arXiv:2608.26081 protocol), QK-WM-v2 conformal ACI curriculum belief & 64x64 CPTP Kraus open-system choreography, biophysical neuromuscular grounding, Rhyme symbolic quantum execution, KrumpRobot-v3 Physical AI humanoid control, Platonic-KRWM zero-pair bilingual English/French telemetry & 5-line Benesh reasoning (arXiv:2611.41696v1, Lane K333), INTACT-KRWM & INTACT-Zero search-free/micro-guarded world-model control & uncut 5-primitive recovery (arXiv:2607.26056v2, Lane K340: 0.459ms INTACT-Direct 55.95mm OOD MPJPE & 10/12 uncut medley, 0.952ms INTACT-Guarded A 19/20 OOD & 76.30mm medley MPJPE, +11.37% Platonic-INTACT TypiClust-10 bilingual Benesh upgrade), Pose2BMN/BMN2G1 stave score editing, KrumpFlow-CFM-v2 SO(3) consistency flow matching, Split-Chain Capture-Point CBF-QP, KR-WM-CEM horizon-6 ensemble planning & Unitree G1 nonlinear QDD actuator physics, 10-language publication suite, and 11th Quantum Dimension theatrical production.",
     "author": "Arun Nadarasa & Dakota Simao (Twin Bad Liks / Jr Outrage)",
     "federation": "Angels of Krump Movement Federation",
     "acknowledgment": "This work was supported in part by complimentary access to Google Antigravity and Gemini 4 Argon to accelerate scientific workflows.",
@@ -18,8 +18,8 @@
     "license": "CC-BY-4.0 / Apache-2.0",
     "repository": "https://arunnadarasa.github.io/quantumkrump/",
     "stats": {
-      "nodes_count": 131,
-      "edges_count": 271,
+      "nodes_count": 132,
+      "edges_count": 275,
       "domains_count": 10
     }
   },
@@ -1385,6 +1385,16 @@
       "description": "Dual-version replication benchmark (Lane K339, results/jev116_version_replication_k339_receipt_20261217.json, SHA-256 9b780d2afa723d8c...) re-executing all six live System One lanes (K301, K309, K316, K317, K322, K324) on pinned jev-1.16.0 alongside a same-day jev-1.14.0 control on identical inputs while keeping all 238 pre-existing sealed receipts and figures 100% byte-identical. Certifies 0 model regressions (migrating 6/6 default pins to jev-1.16.0 without threshold re-tuning), separates two non-model findings occurring on both versions today (K309 live-manuscript addition of Dance/Physical-AI quantum-advantage chapters; K324 Jev-free KR-WM-CEM shared-CPU latency 5.50/5.94 ms vs 3.69 ms sealed), and corrects the historical K301/DisCoPy audit provenance label from jev-1.14.0 to jev-1.13.0.",
       "x": 254.0,
       "y": 382.0
+    },
+    {
+      "id": "node_intact_zero_krwm",
+      "name": "INTACT-KRWM & INTACT-Zero Search-Free World-Model Control & Uncut Recovery (Lane K340)",
+      "domain": "biophysical_somatics",
+      "category": "Search-Free World-Model Control & Uncut Bipedal Recovery",
+      "formula": "\\mathbf{x}_s(\\mathbf{m})=[\\mathbf{z}_s;\\mathbf{m};\\tfrac{1}{2}(\\mathbf{z}_s\\odot\\mathbf{m});A_\\omega(\\mathbf{a}_s^-)],\\; p_{50}=0.459\\text{ ms}\\;(55.95\\text{ mm}),\\; 19/20_{\\mathrm{Guarded}},\\; 10/12_{\\mathrm{Uncut}},\\; 45.83\\%_{\\mathrm{TypiClust10}}",
+      "description": "Adapts Isomorphic Intent-to-Action (INTACT, Sun et al. arXiv:2607.26056v2) search-free JEPA world-model learning and INTACT-Zero (roboparty.github.io/INTACT-Zero) pure-simulation multi-skill co-training and closed-loop uncut recovery onto the unpinned 29-DoF Unitree G1 in 200 Hz MuJoCo 4.0.1 (Lane K340, results/krumprobot_intact_zero_receipt_20261224.json, SHA-256 0fcc701f6ca15599...; explicit hardware scope disclosure separating fixed-base AgileX Piper/Luna V3 tabletop manipulation from bipedal locomotion, 0 physical robot trials): (Part A) 3-seed factorial I2A training with spherical LayerNorm_80 and SIGReg=0.42 reaches SRS = 37.13 +/- 1.74 (d_eff = 15.77) and lifts held-out frozen linear action-probe R^2 x 100 from 64.93 -> 71.97 (+7.04 pts, CKA = 0.9055); (Part B) zero-search INTACT-Direct (0 candidates) achieves 55.95 mm lowest whole-body OOD MPJPE (18/20 survival) in p50 = 0.459 ms (3.15x faster than 32-candidate CEM, 8.04x faster than H=6 KR-WM-CEM), while 8-candidate INTACT-Guarded A resolves OOD-1 biphasic ice-whip reversal (5/5) to reach 19/20 (95.0%) OOD survival in 0.952 ms; (Part C) across 12 uncut 8.0s 5-primitive medleys (0 resets) under compound shove-on-slip and 13S 48 V bus sag, INTACT-Direct achieves 10/12 (83.33%) survival (vs 6/12 Open-Loop, 9/12 FSM) and INTACT-Guarded A reaches 76.30 mm lowest whole-medley MPJPE; and (Part D) frozen INTACT-KRWM lifts Platonic TypiClust-10 bilingual (EN/FR) 5-line Benesh alignment by +11.37 pts (34.46% -> 45.83%) and blind counterfactual QA from 46.78 -> 57.34.",
+      "x": 742.0,
+      "y": 548.0
     }
   ],
   "edges": [
@@ -3279,6 +3289,34 @@
       "target": "node_deepmind_lit_citation_audit",
       "relation": "pairs_internal_system_one_hygiene_with_external_pdf_provenance",
       "weight": 0.95
+    },
+    {
+      "id": "edge_k340_replaces_cem_search",
+      "source": "node_intact_zero_krwm",
+      "target": "node_krwm_cem_mpc",
+      "relation": "eliminates_32_candidate_action_shooting_at_0459ms_direct_and_0952ms_guarded_a",
+      "weight": 0.99
+    },
+    {
+      "id": "edge_k340_filters_through_split_cbf",
+      "source": "node_intact_zero_krwm",
+      "target": "node_krumprobot_cbf_closedloop_cfm",
+      "relation": "routes_zero_search_and_8cand_guarded_residuals_through_traction_scaled_cbf_qp",
+      "weight": 0.98
+    },
+    {
+      "id": "edge_k340_tracks_benesh_uncut_medley",
+      "source": "node_intact_zero_krwm",
+      "target": "node_krumprobot_benesh_stave",
+      "relation": "recovers_canonical_5line_benesh_goals_across_uncut_8s_5primitive_medleys",
+      "weight": 0.97
+    },
+    {
+      "id": "edge_k340_upgrades_platonic_krwm_anchor",
+      "source": "node_intact_zero_krwm",
+      "target": "node_platonic_krwm_reasoning",
+      "relation": "lifts_zero_pair_bilingual_typiclust10_benesh_alignment_by_11p37_points_as_frozen_anchor",
+      "weight": 0.99
     }
   ]
 }

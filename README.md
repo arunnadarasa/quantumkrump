@@ -11,9 +11,9 @@ This `gh-pages` branch serves the static open-access research portal for **Quant
 | Machine-checked theorems | **114/114** zero-`sorry` (`Lean 4.35.0`, `LeanKrump v2.0.0`) |
 | Physical superconducting QPU shots | **538,624** in 190.0 s across 156-qubit IBM Heron r2 (`ibm_fez`, `ibm_kingston`, `ibm_marrakesh`) |
 | Trapped-ion work | Quantinuum `Helios-1E-lite` & Modal `selene_sim` emulation (**0 physical trapped-ion shots**) |
-| Audited benchmark lanes | **49** (JSON receipts in [`receipts/`](receipts/), including `Lane K339` `TypeSafe Jev 1.16` LTSafe 6-lane replication) |
-| Robotics | `MuJoCo 4.0.1` Unitree G1 digital twin (**0 physical robot trials to date**) |
-| Knowledge graph | `v3.8.0` — 131 nodes, 271 edges |
+| Audited benchmark lanes | **50** (JSON receipts in [`receipts/`](receipts/), including `Lane K339` `TypeSafe Jev 1.16` LTSafe 6-lane replication & `Lane K340` `INTACT-KRWM` / `INTACT-Zero` search-free humanoid control) |
+| Robotics | `MuJoCo 4.0.1` Unitree G1 digital twin (`0.459 ms` `INTACT-Direct`, `19/20` `INTACT-Guarded A`, `10/12` uncut recovery; **0 physical robot trials to date**) |
+| Knowledge graph | `v3.9.0` — 132 nodes, 275 edges |
 
 All quantum-advantage claims follow a referee-calibrated *"Toward …"* framing with Gate G4 classical baselines (`1D MPS/DMRG`, `Selected-CI`, `Parallel-Tempering MCMC`, `Simulated Annealing`) disclosed alongside every result.
 
@@ -25,7 +25,7 @@ All quantum-advantage claims follow a referee-calibrated *"Toward …"* framing 
 | [Global Dance Quantum Advantage](downloads/dance-quantum-advantage-paper.pdf) | 24 | Zero-cue ensemble coordination, certified chance, logical QED break-even, one-shot motif learning. 1-page briefs: [EN](downloads/dance-quantum-advantage-executive-summary.pdf) · [FR](downloads/dance-quantum-advantage-executive-summary-fr.pdf) |
 | [Toward Physical AI Quantum Advantage](downloads/physical-ai-quantum-advantage-paper.pdf) | 21 | Benesh symbolic safety firewall, `[[6,4,2]]` 4-humanoid QED, 3-axis OPM-MMG sensing, beyond-FCI 56-qubit dual-materials SQD. [1-page brief](downloads/physical-ai-quantum-advantage-executive-summary.pdf) |
 | [Functorial Krump](downloads/categorical-krump-choreography-paper.pdf) | 28 | Dagger-compact Frobenius calculus for multi-track choreography |
-| [KrumpRobot](downloads/krumprobot-physical-ai-paper.pdf) | 37 | Humanoid Physical AI with **zero quantum circuits** |
+| [KrumpRobot](downloads/krumprobot-physical-ai-paper.pdf) | 41 | Humanoid Physical AI with **zero quantum circuits** (`INTACT-KRWM` / `INTACT-Zero`, `Platonic-KRWM`, `KrumpAhead-CFM`, `Contact-UAN`, `ALERT`/`VAPS`, `CBF-QP`) |
 | [Embodied Quantum Pedagogy](downloads/quantum-krump-pedagogy-paper.pdf) | 18 | 90-minute classroom delivery and Benesh rehearsal cards |
 | [Krump SwarmWorld](downloads/krump-swarmworld-paper.pdf) | 15 | Falsifiable stigmergic evolution across Session collectives |
 
@@ -35,11 +35,11 @@ All quantum-advantage claims follow a referee-calibrated *"Toward …"* framing 
 - Laban Effort × Krump × Quantum mapper and 5-line Benesh stave viewer.
 - In-panel PDF reader for every paper, with 10-language monograph selector and BibTeX export.
 - 25 interactive ECharts benchmark figures (`Fig. WM-1` to `Fig. WM-25`) with high-resolution PNG zoom.
-- Interactive knowledge-graph explorer (`v3.8.0`).
+- Interactive knowledge-graph explorer (`v3.9.0`).
 
 ## Provenance Receipts ([`receipts/`](receipts/))
 
-Timestamped JSON receipts for the benchmark lanes (`K301`–`K339`, most SHA-256 sealed), including IBM Heron r2 job IDs, Quantinuum Nexus job IDs, `Lean 4` verification, `PySCF`, `MuJoCo`, and `TypeSafe Jev 1.16` LTSafe replication runs.
+Timestamped JSON receipts for the benchmark lanes (`K301`–`K340`, most SHA-256 sealed), including IBM Heron r2 job IDs, Quantinuum Nexus job IDs, `Lean 4` verification, `PySCF`, `MuJoCo` (`INTACT-KRWM` / `INTACT-Zero`), and `TypeSafe Jev 1.16` LTSafe replication runs.
 
 ## Citation
 

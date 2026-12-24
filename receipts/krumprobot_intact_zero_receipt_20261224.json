@@ -1,0 +1,652 @@
+{
+  "epistemic_demarcation": {
+    "human_rct_subjects_claimed": 0,
+    "intact_zero_hardware_scope_disclosure": "INTACT-Zero physical hardware demonstrations are fixed-base bimanual/single-arm tabletop manipulation (Dual-Arm AgileX Piper, Luna V3); no pre-trained tabletop weights are transferred directly to bipedal locomotion. All Unitree G1 results here adapt INTACT's mathematical I2A operator and INTACT-Zero's pure-simulation multi-skill co-training & closed-loop goal-intent recovery inside MuJoCo 4.0.1.",
+    "physical_robot_trials_claimed": 0,
+    "simulation_engine": "MuJoCo 4.0.1 (200 Hz physics / 50 Hz policy, unpinned 29-DoF Unitree G1 + nonlinear QDD + 13S 48 V Thevenin bus sag)"
+  },
+  "gate_checks": {
+    "intact_cka_beats_forward_only": true,
+    "intact_direct_best_ood_mpjpe_and_beats_no_hadamard": true,
+    "intact_direct_faster_than_cem": true,
+    "intact_direct_latency_under_1ms": true,
+    "intact_guarded_latency_under_1p5ms": true,
+    "intact_guarded_ood_survival_at_least_19_of_20": true,
+    "intact_noncollapsed_srs_above_35": true,
+    "intact_probe_r2_beats_forward_only": true,
+    "platonic_intact_beats_forward_and_paired_ft": true,
+    "uncut_medley_direct_beats_fsm_and_guarded_best_mpjpe": true
+  },
+  "gate_name": "G_KrumpRobot_INTACT_Zero_WorldModel",
+  "headline_summary": {
+    "direct_speedup_vs_cem_x": 3.15,
+    "forward_cem_p50_latency_ms": 1.446,
+    "forward_only_action_probe_r2_x100": 64.93,
+    "forward_only_srs_score": 35.33,
+    "forward_only_stomp_dx_r2": 0.1038,
+    "intact_action_probe_r2_x100": 71.97,
+    "intact_direct_ood_mpjpe_mm": 55.95,
+    "intact_direct_ood_survived": "18/20",
+    "intact_direct_p50_latency_ms": 0.459,
+    "intact_guarded_ood_mpjpe_mm": 57.39,
+    "intact_guarded_ood_survived": "19/20",
+    "intact_guarded_p50_latency_ms": 0.952,
+    "intact_srs_score": 37.13,
+    "intact_stomp_dx_r2": 0.0986,
+    "platonic_forward_typiclust10_pct": 34.46,
+    "platonic_intact_en_to_fr_pct": 29.21,
+    "platonic_intact_typiclust10_pct": 45.83,
+    "uncut_medley_intact_direct_survived": "10/12",
+    "uncut_medley_intact_guarded_survived": "9/12",
+    "uncut_medley_relock_ms": 400.0
+  },
+  "lane_id": "K340",
+  "part_a_factorial_i2a_geometry_3seeds": {
+    "Forward-Only": {
+      "action_cka_mean": 0.8491,
+      "action_o15_mean": 0.0789,
+      "d_eff_mean": 16.86,
+      "dx_r2_overall_mean": 0.1711,
+      "dx_r2_stomp_mean": 0.1038,
+      "dx_r2_stomp_sd": 0.0121,
+      "fall_roc_auc_mean": 0.7504,
+      "per_seed": [
+        {
+          "action_linear_cka": 0.8798,
+          "action_o15_nn": 0.0793,
+          "c_chi": 0.1791,
+          "c_r": 0.1131,
+          "d_eff": 15.828,
+          "dx_r2_overall": 0.1578,
+          "dx_r2_stomp_impacts": 0.091,
+          "fall_brier": 0.0067,
+          "fall_roc_auc": 0.7103,
+          "probe_r2_x100": 67.31,
+          "srs_score": 35.35
+        },
+        {
+          "action_linear_cka": 0.8282,
+          "action_o15_nn": 0.0834,
+          "c_chi": 0.168,
+          "c_r": 0.1062,
+          "d_eff": 17.958,
+          "dx_r2_overall": 0.1873,
+          "dx_r2_stomp_impacts": 0.115,
+          "fall_brier": 0.006,
+          "fall_roc_auc": 0.7167,
+          "probe_r2_x100": 62.71,
+          "srs_score": 37.67
+        },
+        {
+          "action_linear_cka": 0.8393,
+          "action_o15_nn": 0.0739,
+          "c_chi": 0.1738,
+          "c_r": 0.09,
+          "d_eff": 16.796,
+          "dx_r2_overall": 0.1682,
+          "dx_r2_stomp_impacts": 0.1053,
+          "fall_brier": 0.006,
+          "fall_roc_auc": 0.8241,
+          "probe_r2_x100": 64.76,
+          "srs_score": 32.97
+        }
+      ],
+      "probe_r2_x100_mean": 64.93,
+      "probe_r2_x100_sd": 2.3,
+      "srs_score_mean": 35.33,
+      "srs_score_sd": 2.35
+    },
+    "Goal-Only": {
+      "action_cka_mean": 0.8608,
+      "action_o15_mean": 0.076,
+      "d_eff_mean": 18.11,
+      "dx_r2_overall_mean": 0.1853,
+      "dx_r2_stomp_mean": 0.1257,
+      "dx_r2_stomp_sd": 0.0157,
+      "fall_roc_auc_mean": 0.8366,
+      "per_seed": [
+        {
+          "action_linear_cka": 0.8457,
+          "action_o15_nn": 0.0688,
+          "c_chi": 0.1695,
+          "c_r": 0.0998,
+          "d_eff": 17.639,
+          "dx_r2_overall": 0.1739,
+          "dx_r2_stomp_impacts": 0.1171,
+          "fall_brier": 0.0056,
+          "fall_roc_auc": 0.788,
+          "probe_r2_x100": 66.17,
+          "srs_score": 36.04
+        },
+        {
+          "action_linear_cka": 0.88,
+          "action_o15_nn": 0.0815,
+          "c_chi": 0.1643,
+          "c_r": 0.0769,
+          "d_eff": 18.757,
+          "dx_r2_overall": 0.1998,
+          "dx_r2_stomp_impacts": 0.1438,
+          "fall_brier": 0.0062,
+          "fall_roc_auc": 0.897,
+          "probe_r2_x100": 66.64,
+          "srs_score": 33.12
+        },
+        {
+          "action_linear_cka": 0.8568,
+          "action_o15_nn": 0.0777,
+          "c_chi": 0.168,
+          "c_r": 0.0829,
+          "d_eff": 17.947,
+          "dx_r2_overall": 0.1821,
+          "dx_r2_stomp_impacts": 0.1161,
+          "fall_brier": 0.0064,
+          "fall_roc_auc": 0.8247,
+          "probe_r2_x100": 65.87,
+          "srs_score": 33.27
+        }
+      ],
+      "probe_r2_x100_mean": 66.23,
+      "probe_r2_x100_sd": 0.39,
+      "srs_score_mean": 34.14,
+      "srs_score_sd": 1.64
+    },
+    "INTACT-KRWM": {
+      "action_cka_mean": 0.9055,
+      "action_o15_mean": 0.0853,
+      "d_eff_mean": 15.77,
+      "dx_r2_overall_mean": 0.1635,
+      "dx_r2_stomp_mean": 0.0986,
+      "dx_r2_stomp_sd": 0.0178,
+      "fall_roc_auc_mean": 0.576,
+      "per_seed": [
+        {
+          "action_linear_cka": 0.9056,
+          "action_o15_nn": 0.0881,
+          "c_chi": 0.178,
+          "c_r": 0.1349,
+          "d_eff": 16.016,
+          "dx_r2_overall": 0.1591,
+          "dx_r2_stomp_impacts": 0.0908,
+          "fall_brier": 0.0074,
+          "fall_roc_auc": 0.4971,
+          "probe_r2_x100": 71.79,
+          "srs_score": 38.95
+        },
+        {
+          "action_linear_cka": 0.917,
+          "action_o15_nn": 0.0821,
+          "c_chi": 0.1746,
+          "c_r": 0.1146,
+          "d_eff": 16.639,
+          "dx_r2_overall": 0.1771,
+          "dx_r2_stomp_impacts": 0.1189,
+          "fall_brier": 0.0069,
+          "fall_roc_auc": 0.7313,
+          "probe_r2_x100": 73.37,
+          "srs_score": 36.95
+        },
+        {
+          "action_linear_cka": 0.8938,
+          "action_o15_nn": 0.0857,
+          "c_chi": 0.1862,
+          "c_r": 0.128,
+          "d_eff": 14.661,
+          "dx_r2_overall": 0.1543,
+          "dx_r2_stomp_impacts": 0.086,
+          "fall_brier": 0.0066,
+          "fall_roc_auc": 0.4996,
+          "probe_r2_x100": 70.75,
+          "srs_score": 35.49
+        }
+      ],
+      "probe_r2_x100_mean": 71.97,
+      "probe_r2_x100_sd": 1.32,
+      "srs_score_mean": 37.13,
+      "srs_score_sd": 1.74
+    },
+    "Local-Only": {
+      "action_cka_mean": 0.9232,
+      "action_o15_mean": 0.0998,
+      "d_eff_mean": 16.95,
+      "dx_r2_overall_mean": 0.1665,
+      "dx_r2_stomp_mean": 0.1053,
+      "dx_r2_stomp_sd": 0.0235,
+      "fall_roc_auc_mean": 0.752,
+      "per_seed": [
+        {
+          "action_linear_cka": 0.9143,
+          "action_o15_nn": 0.0949,
+          "c_chi": 0.1748,
+          "c_r": 0.0921,
+          "d_eff": 16.606,
+          "dx_r2_overall": 0.1522,
+          "dx_r2_stomp_impacts": 0.0904,
+          "fall_brier": 0.0056,
+          "fall_roc_auc": 0.5652,
+          "probe_r2_x100": 72.22,
+          "srs_score": 33.07
+        },
+        {
+          "action_linear_cka": 0.9251,
+          "action_o15_nn": 0.1067,
+          "c_chi": 0.168,
+          "c_r": 0.0806,
+          "d_eff": 17.965,
+          "dx_r2_overall": 0.1873,
+          "dx_r2_stomp_impacts": 0.1324,
+          "fall_brier": 0.0065,
+          "fall_roc_auc": 0.9018,
+          "probe_r2_x100": 74.2,
+          "srs_score": 32.83
+        },
+        {
+          "action_linear_cka": 0.9301,
+          "action_o15_nn": 0.0979,
+          "c_chi": 0.1766,
+          "c_r": 0.0947,
+          "d_eff": 16.279,
+          "dx_r2_overall": 0.1599,
+          "dx_r2_stomp_impacts": 0.0932,
+          "fall_brier": 0.0056,
+          "fall_roc_auc": 0.7889,
+          "probe_r2_x100": 77.33,
+          "srs_score": 33.03
+        }
+      ],
+      "probe_r2_x100_mean": 74.58,
+      "probe_r2_x100_sd": 2.58,
+      "srs_score_mean": 32.98,
+      "srs_score_sd": 0.13
+    },
+    "No-Hadamard": {
+      "action_cka_mean": 0.895,
+      "action_o15_mean": 0.0852,
+      "d_eff_mean": 15.79,
+      "dx_r2_overall_mean": 0.1652,
+      "dx_r2_stomp_mean": 0.0976,
+      "dx_r2_stomp_sd": 0.0128,
+      "fall_roc_auc_mean": 0.5783,
+      "per_seed": [
+        {
+          "action_linear_cka": 0.8954,
+          "action_o15_nn": 0.0823,
+          "c_chi": 0.179,
+          "c_r": 0.1576,
+          "d_eff": 15.848,
+          "dx_r2_overall": 0.1608,
+          "dx_r2_stomp_impacts": 0.0897,
+          "fall_brier": 0.0096,
+          "fall_roc_auc": 0.5133,
+          "probe_r2_x100": 72.32,
+          "srs_score": 41.76
+        },
+        {
+          "action_linear_cka": 0.9015,
+          "action_o15_nn": 0.0888,
+          "c_chi": 0.176,
+          "c_r": 0.1531,
+          "d_eff": 16.375,
+          "dx_r2_overall": 0.1747,
+          "dx_r2_stomp_impacts": 0.1124,
+          "fall_brier": 0.009,
+          "fall_roc_auc": 0.6627,
+          "probe_r2_x100": 73.52,
+          "srs_score": 42.2
+        },
+        {
+          "action_linear_cka": 0.8882,
+          "action_o15_nn": 0.0845,
+          "c_chi": 0.1831,
+          "c_r": 0.1474,
+          "d_eff": 15.158,
+          "dx_r2_overall": 0.1602,
+          "dx_r2_stomp_impacts": 0.0908,
+          "fall_brier": 0.0076,
+          "fall_roc_auc": 0.5588,
+          "probe_r2_x100": 71.71,
+          "srs_score": 39.05
+        }
+      ],
+      "probe_r2_x100_mean": 72.52,
+      "probe_r2_x100_sd": 0.92,
+      "srs_score_mean": 41.0,
+      "srs_score_sd": 1.71
+    }
+  },
+  "part_b_unseen_ood_20episode_shootout": {
+    "Cartwheel-RL (Base)": {
+      "candidates_per_step": 0,
+      "mean_mpjpe_mm": 58.21,
+      "mean_upper_rmse_deg": 6.96,
+      "p50_plan_latency_ms": 0.016,
+      "p99_plan_latency_ms": 0.042,
+      "per_ood_regime": {
+        "OOD-1_Biphasic_Ice_Whip": {
+          "mean_mpjpe_mm": 84.81,
+          "mean_upper_rmse_deg": 9.06,
+          "survival_pct": 80.0,
+          "survived": "4/5"
+        },
+        "OOD-2_Steep_Slope_7p5deg": {
+          "mean_mpjpe_mm": 45.85,
+          "mean_upper_rmse_deg": 5.9,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-3_Delay_Compliant_Mat": {
+          "mean_mpjpe_mm": 40.86,
+          "mean_upper_rmse_deg": 6.28,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-4_MidStrike_BlackIce_Drop": {
+          "mean_mpjpe_mm": 61.3,
+          "mean_upper_rmse_deg": 6.61,
+          "survival_pct": 80.0,
+          "survived": "4/5"
+        }
+      },
+      "survival_pct": 90.0,
+      "total_survived": "18/20"
+    },
+    "Forward-Only KR-WM-CEM (32 cand.)": {
+      "candidates_per_step": 32,
+      "mean_mpjpe_mm": 57.17,
+      "mean_upper_rmse_deg": 6.62,
+      "p50_plan_latency_ms": 1.446,
+      "p99_plan_latency_ms": 2.16,
+      "per_ood_regime": {
+        "OOD-1_Biphasic_Ice_Whip": {
+          "mean_mpjpe_mm": 79.48,
+          "mean_upper_rmse_deg": 8.61,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-2_Steep_Slope_7p5deg": {
+          "mean_mpjpe_mm": 45.21,
+          "mean_upper_rmse_deg": 5.45,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-3_Delay_Compliant_Mat": {
+          "mean_mpjpe_mm": 40.51,
+          "mean_upper_rmse_deg": 6.01,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-4_MidStrike_BlackIce_Drop": {
+          "mean_mpjpe_mm": 63.47,
+          "mean_upper_rmse_deg": 6.4,
+          "survival_pct": 80.0,
+          "survived": "4/5"
+        }
+      },
+      "survival_pct": 95.0,
+      "total_survived": "19/20"
+    },
+    "Goal-Intent-Only Direct (0 cand.)": {
+      "candidates_per_step": 0,
+      "mean_mpjpe_mm": 56.0,
+      "mean_upper_rmse_deg": 6.06,
+      "p50_plan_latency_ms": 0.437,
+      "p99_plan_latency_ms": 0.788,
+      "per_ood_regime": {
+        "OOD-1_Biphasic_Ice_Whip": {
+          "mean_mpjpe_mm": 74.03,
+          "mean_upper_rmse_deg": 7.3,
+          "survival_pct": 80.0,
+          "survived": "4/5"
+        },
+        "OOD-2_Steep_Slope_7p5deg": {
+          "mean_mpjpe_mm": 45.45,
+          "mean_upper_rmse_deg": 5.22,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-3_Delay_Compliant_Mat": {
+          "mean_mpjpe_mm": 40.13,
+          "mean_upper_rmse_deg": 5.32,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-4_MidStrike_BlackIce_Drop": {
+          "mean_mpjpe_mm": 64.41,
+          "mean_upper_rmse_deg": 6.42,
+          "survival_pct": 80.0,
+          "survived": "4/5"
+        }
+      },
+      "survival_pct": 90.0,
+      "total_survived": "18/20"
+    },
+    "INTACT-Direct + CBF-QP (0 cand., Ours)": {
+      "candidates_per_step": 0,
+      "mean_mpjpe_mm": 55.95,
+      "mean_upper_rmse_deg": 6.57,
+      "p50_plan_latency_ms": 0.459,
+      "p99_plan_latency_ms": 0.774,
+      "per_ood_regime": {
+        "OOD-1_Biphasic_Ice_Whip": {
+          "mean_mpjpe_mm": 70.18,
+          "mean_upper_rmse_deg": 8.13,
+          "survival_pct": 80.0,
+          "survived": "4/5"
+        },
+        "OOD-2_Steep_Slope_7p5deg": {
+          "mean_mpjpe_mm": 46.01,
+          "mean_upper_rmse_deg": 5.37,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-3_Delay_Compliant_Mat": {
+          "mean_mpjpe_mm": 41.4,
+          "mean_upper_rmse_deg": 6.03,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-4_MidStrike_BlackIce_Drop": {
+          "mean_mpjpe_mm": 66.2,
+          "mean_upper_rmse_deg": 6.74,
+          "survival_pct": 80.0,
+          "survived": "4/5"
+        }
+      },
+      "survival_pct": 90.0,
+      "total_survived": "18/20"
+    },
+    "INTACT-Guarded A + CBF-QP (8 cand., Ours)": {
+      "candidates_per_step": 8,
+      "mean_mpjpe_mm": 57.39,
+      "mean_upper_rmse_deg": 6.54,
+      "p50_plan_latency_ms": 0.952,
+      "p99_plan_latency_ms": 1.467,
+      "per_ood_regime": {
+        "OOD-1_Biphasic_Ice_Whip": {
+          "mean_mpjpe_mm": 78.14,
+          "mean_upper_rmse_deg": 8.27,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-2_Steep_Slope_7p5deg": {
+          "mean_mpjpe_mm": 45.94,
+          "mean_upper_rmse_deg": 5.58,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-3_Delay_Compliant_Mat": {
+          "mean_mpjpe_mm": 40.08,
+          "mean_upper_rmse_deg": 5.87,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-4_MidStrike_BlackIce_Drop": {
+          "mean_mpjpe_mm": 65.38,
+          "mean_upper_rmse_deg": 6.42,
+          "survival_pct": 80.0,
+          "survived": "4/5"
+        }
+      },
+      "survival_pct": 95.0,
+      "total_survived": "19/20"
+    },
+    "INTACT-NoHadamard Direct (0 cand.)": {
+      "candidates_per_step": 0,
+      "mean_mpjpe_mm": 61.01,
+      "mean_upper_rmse_deg": 5.58,
+      "p50_plan_latency_ms": 0.42,
+      "p99_plan_latency_ms": 0.756,
+      "per_ood_regime": {
+        "OOD-1_Biphasic_Ice_Whip": {
+          "mean_mpjpe_mm": 93.89,
+          "mean_upper_rmse_deg": 7.24,
+          "survival_pct": 60.0,
+          "survived": "3/5"
+        },
+        "OOD-2_Steep_Slope_7p5deg": {
+          "mean_mpjpe_mm": 46.7,
+          "mean_upper_rmse_deg": 4.82,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-3_Delay_Compliant_Mat": {
+          "mean_mpjpe_mm": 41.47,
+          "mean_upper_rmse_deg": 4.8,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-4_MidStrike_BlackIce_Drop": {
+          "mean_mpjpe_mm": 61.97,
+          "mean_upper_rmse_deg": 5.47,
+          "survival_pct": 80.0,
+          "survived": "4/5"
+        }
+      },
+      "survival_pct": 85.0,
+      "total_survived": "17/20"
+    },
+    "Local-Intent-Only Direct (0 cand.)": {
+      "candidates_per_step": 0,
+      "mean_mpjpe_mm": 57.58,
+      "mean_upper_rmse_deg": 5.29,
+      "p50_plan_latency_ms": 0.469,
+      "p99_plan_latency_ms": 0.833,
+      "per_ood_regime": {
+        "OOD-1_Biphasic_Ice_Whip": {
+          "mean_mpjpe_mm": 79.27,
+          "mean_upper_rmse_deg": 6.15,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-2_Steep_Slope_7p5deg": {
+          "mean_mpjpe_mm": 46.63,
+          "mean_upper_rmse_deg": 4.75,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-3_Delay_Compliant_Mat": {
+          "mean_mpjpe_mm": 41.14,
+          "mean_upper_rmse_deg": 4.78,
+          "survival_pct": 100.0,
+          "survived": "5/5"
+        },
+        "OOD-4_MidStrike_BlackIce_Drop": {
+          "mean_mpjpe_mm": 63.28,
+          "mean_upper_rmse_deg": 5.49,
+          "survival_pct": 80.0,
+          "survived": "4/5"
+        }
+      },
+      "survival_pct": 95.0,
+      "total_survived": "19/20"
+    }
+  },
+  "part_c_intact_zero_uncut_5primitive_medley_12scenarios": {
+    "Forward-Only KR-WM-CEM (32 cand.)": {
+      "mean_mpjpe_mm": 79.19,
+      "mean_post_shove_relock_ms": 400.0,
+      "mean_upper_rmse_deg": 7.92,
+      "min_48v_bus_voltage_v": 43.53,
+      "survival_pct": 83.33,
+      "survived": "10/12"
+    },
+    "Hand-Scripted Recovery FSM": {
+      "mean_mpjpe_mm": 79.51,
+      "mean_post_shove_relock_ms": 328.9,
+      "mean_upper_rmse_deg": 7.32,
+      "min_48v_bus_voltage_v": 43.82,
+      "survival_pct": 75.0,
+      "survived": "9/12"
+    },
+    "INTACT-Direct + CBF-QP (0 cand., Ours)": {
+      "mean_mpjpe_mm": 82.23,
+      "mean_post_shove_relock_ms": 400.0,
+      "mean_upper_rmse_deg": 7.9,
+      "min_48v_bus_voltage_v": 43.82,
+      "survival_pct": 83.33,
+      "survived": "10/12"
+    },
+    "INTACT-Guarded A + CBF-QP (8 cand., Ours)": {
+      "mean_mpjpe_mm": 76.3,
+      "mean_post_shove_relock_ms": 433.3,
+      "mean_upper_rmse_deg": 7.66,
+      "min_48v_bus_voltage_v": 43.37,
+      "survival_pct": 75.0,
+      "survived": "9/12"
+    },
+    "Open-Loop HighGain (No Recovery)": {
+      "mean_mpjpe_mm": 92.19,
+      "mean_post_shove_relock_ms": 0.0,
+      "mean_upper_rmse_deg": 6.53,
+      "min_48v_bus_voltage_v": 43.68,
+      "survival_pct": 50.0,
+      "survived": "6/12"
+    }
+  },
+  "part_d_platonic_intact_bilingual_benesh_upgrade": {
+    "forward_only_anchor": {
+      "counterfactual_qa": 46.78,
+      "paired_ft_10_score_pct": 22.44,
+      "pvs_selected": "imagine",
+      "pvs_state_r1_pct": 20.0,
+      "typiclust_10_score_pct": 34.46,
+      "window_dynamics_qa": 52.31,
+      "zero_pair_en_to_fr_pct": 26.19
+    },
+    "intact_krwm_anchor": {
+      "counterfactual_qa": 57.34,
+      "falsification_controls": {
+        "counterfactual_system_qa": {
+          "control_1_no_input": 23.43,
+          "control_2_five_random_descriptions": 20.49,
+          "control_3_same_regime_random_descriptions": 90.23,
+          "paired_finetuned_typiclust_10": 29.51,
+          "platonic_random_10": 33.01,
+          "platonic_typiclust_10": 57.34
+        },
+        "single_window_dynamics_qa": {
+          "control_1_no_input": 40.5,
+          "control_2_five_random_descriptions": 36.94,
+          "control_3_same_regime_random_descriptions": 64.97,
+          "paired_finetuned_typiclust_10": 40.93,
+          "platonic_random_10": 45.05,
+          "platonic_typiclust_10": 56.21
+        }
+      },
+      "paired_ft_10_score_pct": 16.68,
+      "pvs_selected": "imagine",
+      "pvs_state_r1_pct": 20.48,
+      "typiclust_10_score_pct": 45.83,
+      "window_dynamics_qa": 56.21,
+      "zero_pair_en_to_fr_pct": 29.21
+    }
+  },
+  "primary_references": [
+    "Sun et al. (2026), INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models, arXiv:2607.26056v2, https://github.com/zju3dv/INTACT-JEPA",
+    "RoboParty Lab (2026), INTACT-Zero: Zero-Shot Sim-to-Real Multi-Task Co-Training & Closed-Loop Recovery, https://roboparty.github.io/INTACT-Zero/",
+    "Balestriero & LeCun (2026), Platonic Reasoning, arXiv:2611.41696v1"
+  ],
+  "sha256_seal": "0fcc701f6ca15599ceb6674e4c01c759b1d19ea42bd84121419cb52147d24035",
+  "status": "VERIFIED (PASS)",
+  "timestamp_utc": "2026-12-24T01:52:03Z",
+  "wall_time_s": 298.83
+}
