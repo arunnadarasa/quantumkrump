@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KrumpRobot × MimicNow Live — Unitree G1 MuJoCo WebAssembly Lab</title>
+<meta name="description" content="Self-colliding 29-DoF Unitree G1 humanoid tracking 140 BPM Krump choreography live in your browser: MimicNow equivariant policy in JavaScript, 200 Hz MuJoCo physics in WebAssembly.">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="view" aria-label="3D view of the simulated Unitree G1 humanoid"></canvas>
+
+  <header class="brand panel">
+    <div>
+      <div class="title">KrumpRobot × MimicNow <span class="live">live</span></div>
+      <div class="sub">29-DoF Unitree G1 · 140 BPM Krump &amp; 5-Line Benesh · Policy in JS · MuJoCo in WebAssembly</div>
+      <div class="kr-links">
+        <a href="../index.html" class="kr-pill">← Back to Research Portal</a>
+        <a href="../downloads/krumprobot-physical-ai-paper.pdf" target="_blank" rel="noopener" class="kr-pill">KrumpRobot Preprint (PDF)</a>
+        <a href="https://arxiv.org/abs/2612.39768" target="_blank" rel="noopener" class="kr-pill">MimicNow (arXiv:2612.39768 · Apache-2.0)</a>
+      </div>
+    </div>
+  </header>
+
+  <aside id="side" class="panel" aria-label="Controls">
+    <button id="side-close" class="icon-btn only-mobile" aria-label="Close controls">✕</button>
+    <section class="motion">
+      <h2>Krump Choreography</h2>
+      <input id="filter" type="search" placeholder="Filter Krump &amp; Benesh clips  ( / )" autocomplete="off" spellcheck="false">
+      <div id="clips" role="listbox" aria-label="Motions"></div>
+    </section>
+    <details class="group" id="grp-sim" open>
+      <summary><h2>Simulation &amp; Perturbations</h2></summary>
+      <label class="toggle"><input type="checkbox" id="opt-ghost" checked><span></span>Show reference dancer <kbd>G</kbd></label>
+      <label class="toggle"><input type="checkbox" id="opt-policy" checked><span></span>Equivariant policy on <kbd>P</kbd></label>
+      <label class="toggle"><input type="checkbox" id="opt-restart" checked><span></span>Restart after a fall</label>
+      <label class="toggle"><input type="checkbox" id="opt-loop" checked><span></span>Loop the phrase <kbd>L</kbd></label>
+      <label class="toggle"><input type="checkbox" id="opt-follow" checked><span></span>Camera follows <kbd>F</kbd></label>
+      <div class="slider"><div class="slider-head"><span>Action noise</span><output id="out-noise">0.00</output></div>
+        <input type="range" id="opt-noise" min="0" max="1" step="0.01" value="0"></div>
+      <div class="slider"><div class="slider-head"><span>Ground friction (μ)</span><output id="out-friction">1.00</output></div>
+        <input type="range" id="opt-friction" min="0.1" max="1.5" step="0.05" value="1"></div>
+      <div class="slider"><div class="slider-head"><span>Playback speed</span><output id="out-speed">1×</output></div>
+        <input type="range" id="opt-speed" min="0" max="4" step="1" value="4"></div>
+    </details>
+    <details class="group hints" id="grp-hints" open>
+      <summary><h2>Interactive Push &amp; Controls</h2></summary>
+      <p><b>Click &amp; drag the robot</b> to shove any limb in real time, or drop ground friction to <code>0.20</code> for slick-stage stress tests. Right-drag or background-drag to orbit; scroll to zoom.</p>
+      <p><kbd>Space</kbd> play / pause · <kbd>R</kbd> restart · <kbd>.</kbd> single-step · <kbd>N</kbd> / <kbd>B</kbd> next / previous clip</p>
+      <p class="about" id="about"></p>
+      <p class="about kr-credit">Runtime &amp; pre-trained <code>mimicnow_seed0.pt</code> weights by Wang et al. (<a href="https://github.com/wangyenjen/MimicNow" target="_blank" rel="noopener">MimicNow</a>, Apache-2.0); 100% original <i>Fractured Cosmos</i> &amp; 5-line Benesh (<code>BMN2G1</code>) choreography clips (Lane K341, Pure Physical AI).</p>
+    </details>
+  </aside>
+
+  <button id="side-open" class="panel icon-btn only-mobile" aria-label="Open controls">Krump clips &amp; physics</button>
+
+  <div id="dock" class="panel">
+    <button id="btn-play" class="icon-btn" aria-label="Pause" title="Play / pause (Space)">
+      <svg viewBox="0 0 24 24" class="i-pause"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+      <svg viewBox="0 0 24 24" class="i-play"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+    </button>
+    <button id="btn-restart" class="icon-btn" aria-label="Restart" title="Restart (R)">
+      <svg viewBox="0 0 24 24"><path d="M12 5a7 7 0 1 1-6.6 4.7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M4 4v5.5h5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="clipinfo">
+      <div class="clipname" id="clip-name">Loading…</div>
+      <div class="progress"><div id="clip-progress"></div></div>
+      <div class="cliptime"><span id="clip-time">0.0 / 0.0 s</span><span id="clip-phase"></span></div>
+    </div>
+    <div class="meter" title="Termination margin: max(|root height error| / 0.25 m, tilt error / 0.8). A fall is counted above 1.0.">
+      <div class="meter-head"><span>Margin</span><output id="margin-val">0.00</output></div>
+      <div class="meter-bar"><div id="margin-fill"></div><div class="meter-limit"></div></div>
+      <div class="meter-foot"><span id="fall-state">tracking</span><span id="fall-count">0 falls</span></div>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <div id="loading" class="panel" role="status" aria-live="polite">
+    <div class="title" id="load-title">KrumpRobot × MimicNow</div>
+    <div class="sub" id="load-sub">Loading MuJoCo WebAssembly, 29-DoF Unitree G1 &amp; equivariant JS policy</div>
+    <div class="bar"><div id="load-bar"></div></div>
+    <div class="load-text" id="load-text">Starting…</div>
+    <button class="retry" id="load-retry" type="button" hidden>Retry</button>
+  </div>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var done = false, last = Date.now(), step = 'loading the page scripts';
+  function fail(title, text) {
+    if (done) return;
+    done = true;
+    window.demoBoot.failed = true;
+    var card = $('loading');
+    card.classList.remove('done');
+    card.classList.add('error');
+    $('load-title').textContent = title;
+    $('load-sub').textContent = '';
+    $('load-text').textContent = text;
+    $('load-retry').hidden = false;
+    console.error('[KrumpRobot x MimicNow Live] ' + title + ': ' + text);
+  }
+  $('load-retry').onclick = function () { location.reload(); };
+  window.demoBoot = {
+    step: function (s) { step = s; last = Date.now(); },
+    alive: function () { last = Date.now(); },
+    done: function () { done = true; },
+    failed: false,
+    fail: function (s, message) { fail('The demo could not start', 'Failed while ' + (s || step) + ':\n' + message); },
+  };
+  window.addEventListener('error', function (e) {
+    var t = e.target;
+    if (t && t !== window && (t.tagName === 'SCRIPT' || t.tagName === 'LINK')) window.demoBoot.fail(step, 'could not load ' + (t.src || t.href));
+    else if (!done && e.message) window.demoBoot.fail(step, e.message);
+  }, true);
+  window.addEventListener('unhandledrejection', function (e) { if (!done) window.demoBoot.fail(step, String(e.reason && e.reason.message || e.reason)); });
+  var timer = setInterval(function () {
+    if (done) return clearInterval(timer);
+    if (Date.now() - last > 30000) {
+      window.demoBoot.fail(step, 'no progress for 30 s. Check the network connection, or try a recent Chrome, Edge, Firefox or Safari.');
+      clearInterval(timer);
+    }
+  }, 1000);
+})();
+</script>
+<script src="js/sim.js"></script>
+<script src="js/demo.js"></script>
+</body>
+</html>

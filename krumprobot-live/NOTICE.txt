@@ -1,0 +1,26 @@
+KrumpRobot x MimicNow Live — Open-Source Licenses & Provenance Notice
+=======================================================================
+
+1. MimicNow Browser Runtime & Pre-Trained G1 Policy Weights (`mimicnow_seed0.pt`)
+   - Upstream: Yen-Jen Wang, Shuying Deng, Haozhe Jiang, S. Shankar Sastry, Haozhi Qi,
+     and Pieter Abbeel (2026), "MimicNow: Full-Coverage, Large-Scale Motion Tracking in
+     Minutes via World-Model Curricula" (arXiv:2612.39768, https://github.com/wangyenjen/MimicNow)
+   - License: Apache License, Version 2.0
+
+2. MuJoCo WebAssembly Physics Engine (`mujoco.wasm`, v3.15.0)
+   - Upstream: Google DeepMind MuJoCo (https://github.com/google-deepmind/mujoco)
+   - License: Apache License, Version 2.0
+
+3. Unitree G1 29-DoF Robot Description & Collision Meshes (`g1_29dof_rev_1_0`)
+   - Upstream: Unitree Robotics (`unitree_ros` / `g1_description`)
+   - License: BSD 3-Clause License
+
+4. Three.js WebGL Renderer (bundled inside `js/demo.js`) & Typography (`vendor/fonts/`)
+   - Three.js: MIT License
+   - Inter, Inter Tight & JetBrains Mono fonts: SIL Open Font License 1.1
+
+5. Bundled Choreography Motion Clips (`assets/motions/*.js`)
+   - 100% original KrumpRobot 50 Hz trajectories retargeted from Arun Nadarasa's live
+     140 BPM capture (*Fractured Cosmos*), 5-line Benesh (`BMN2G1`) stave compilations,
+     and `KrumpFlow-CFM-v2` generated routines (Lane K341).
+   - Zero `BONES-SEED` motion capture dataset clips are included or redistributed.

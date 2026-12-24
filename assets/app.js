@@ -249,7 +249,7 @@ const BIBTEX = {
   author  = {Nadarasa, Arun},
   year    = {2026},
   month   = {December},
-  note    = {41-page Standalone Physical AI \\& Humanoid Robotics Preprint (INTACT-KRWM \\& INTACT-Zero Search-Free/Micro-Guarded World-Model Control \\& Uncut 5-Primitive Recovery, Platonic-KRWM Zero-Pair Bilingual Telemetry Reasoning, KrumpAhead-CFM Streaming Audio, 5-Group Expressive Gating, Contact-UAN 48V Bus-Sag Replay, ALERT/VAPS Safety, Pose2BMN/BMN2G1 Stave Compiler, Split-Chain CBF-QP \\& KR-WM-CEM)},
+  note    = {44-page Standalone Physical AI \\& Humanoid Robotics Preprint (MimicNow x KrumpRobot Equivariant Self-Colliding G1 Tracking, GapNet Self-Clearance CBF-QP, 678.6x WM Curricula \\& Client-Side MuJoCo WebAssembly Lab, INTACT-KRWM \\& INTACT-Zero Search-Free/Micro-Guarded Control \\& Uncut Recovery, Platonic-KRWM Zero-Pair Bilingual Telemetry Reasoning, KrumpAhead-CFM Streaming Audio, 5-Group Expressive Gating, Contact-UAN 48V Bus-Sag Replay, ALERT/VAPS Safety, Pose2BMN/BMN2G1 Stave Compiler, Split-Chain CBF-QP \\& KR-WM-CEM)},
   url     = {https://arunnadarasa.github.io/quantumkrump/downloads/krumprobot-physical-ai-paper.pdf}
 }`
 };
@@ -458,7 +458,8 @@ const PAPER_DOCS = {
       { label: "p.27 KrumpAhead · UAN · VAPS", page: 27 },
       { label: "p.30 Platonic-KRWM (K333)", page: 30 },
       { label: "p.32 INTACT-KRWM · Zero (K340)", page: 32 },
-      { label: "p.34 WebGL & Roadmap", page: 34 },
+      { label: "p.35 MimicNow × G1 & WASM (K341)", page: 35 },
+      { label: "p.37 WebGL & WASM Lab", page: 37 },
       { label: "Refs & End", page: -1 }
     ]
   },
